@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="params" label="COM_SELLACIOUS_FIELDSET_ADDITIONAL">
+			<field
+				name="uploadLimit"
+				type="number"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_UPLOAD_LIMIT_LABEL"
+				min="1"
+				max="50"
+				default="1"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_UPLOAD_LIMIT_DESC"
+				message="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_UPLOAD_LIMIT_MSG"
+				class="inputbox small-input"
+			/>
+			<field
+				name="maxSize"
+				type="text"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_MAX_SIZE_LABEL"
+				default="5 MB"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_MAX_SIZE_DESC"
+				class="inputbox small-input"
+			/>
+			<field
+				name="showRename"
+				type="radioswitch"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHOW_RENAME_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHOW_RENAME_DESC"
+				default="false"
+				trueValue="true"
+				falseValue="false"
+			/>
+			<field
+				name="showPreview"
+				type="radioswitch"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHOW_PREVIEW_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHOW_PREVIEW_DESC"
+				default="true"
+				trueValue="true"
+				falseValue="false"
+			/>
+			<field
+				name="showExtensionsTip"
+				type="radioswitch"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHOW_EXTENSIONS_TIP_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHOW_EXTENSIONS_TIP_DESC"
+				default="false"
+				trueValue="true"
+				falseValue="false"
+			/>
+			<field
+				name="extensions"
+				type="tagsInputList"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_EXTENSIONS_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_EXTENSIONS_DESC"
+				message="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_EXTENSIONS_MSG"
+				class="inputbox w100p"
+				required="true"
+			/>
+			<field
+				name="uploadBtnLabel"
+				type="text"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_UPLOAD_BTN_LABEL_LABEL"
+				default=""
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_UPLOAD_BTN_LABEL_DESC"
+				message="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_UPLOAD_BTN_LABEL_MSG"
+				class="inputbox medium-input"
+			/>
+			<field
+				type="hidden"
+				name="tableName"
+				default="rma_requests"
+				readonly="true"
+			/>
+			<field
+				type="hidden"
+				name="context"
+				default="uploader"
+				readonly="true"
+			/>
+			<field
+				type="hidden"
+				name="recordId"
+				default="0"
+				readonly="true"
+			/>
+		</fieldset>
+	</fields>
+</form>

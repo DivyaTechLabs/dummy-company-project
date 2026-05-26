@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<elementtable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xmlns="urn:joomla.org"
+              xsi:schemaLocation="urn:joomla.org metatagtable.xsd">
+	<context>seller</context>
+	<options>
+		<option value="shop_name" label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PAGE_OPTION_SHOP_NAME"
+		        example="com_sellacious.shop_name"/>
+		<option value="seller_name" example="ABC Corp."
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_SELLER_PAGE_OPTION_SELLER_NAME"/>
+		<option value="seller_company_name" example="ABC sellers"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_SELLER_PAGE_OPTION_SELLER_COMPANY_NAME"/>
+		<option value="total_listings" example="50"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_SELLER_PAGE_OPTION_SELLER_TOTAL_LISTINGS"/>
+	</options>
+</elementtable>

@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../sellacious/schema/schema.xsd" version="2.6.2">
+	<table name="#__distyman_seo_urls" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="unique_key" type="varchar(255)" null="true" default="NULL"/>
+		<column name="context" type="varchar(255)" null="true" default="NULL"/>
+		<column name="non_sef_url" type="varchar(255)" null="true" default="NULL"/>
+		<column name="sef_url" type="varchar(255)" null="true" default="NULL"/>
+		<column name="sitemap_id" type="int" default="0"/>
+		<column name="noindex" type="int" default="0"/>
+		<column name="paginated" type="int" default="0"/>
+		<column name="items_count" type="int" default="0"/>
+		<column name="state" type="int" default="1"/>
+		<column name="expired" type="int" default="0"/>
+		<column name="created_at" type="timestamp" null="true" default="NULL"/>
+		<column name="updated_at" type="timestamp" null="true" default="NULL"/>
+		<column name="expired_at" type="timestamp" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_context_unique_key_expired" type="BTREE">
+			<column>context</column>
+			<column>unique_key</column>
+			<column>expired</column>
+		</index>
+	</table>
+	<table name="#__distyman_seo_sitemaps" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="filename" type="varchar(255)" null="true" default="NULL"/>
+		<column name="filesize" type="int" default="0"/>
+		<column name="taxonomies" type="text" null="true" default="NULL"/>
+		<column name="urls_count" type="int" default="0"/>
+		<column name="created_at" type="timestamp" null="true" default="NULL"/>
+		<column name="updated_at" type="timestamp" null="true" default="NULL"/>
+		<column name="modified_at" type="timestamp" null="true" default="NULL"/>
+		<column name="expired" type="int" default="0"/>
+		<column name="expired_at" type="timestamp" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__distyman_seo_sitemap_submissions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="sitemap_id" type="int"/>
+		<column name="path" type="varchar(255)"/>
+		<column name="status" type="varchar(50)"/>
+		<column name="errors" type="int" null="true" default="0"/>
+		<column name="warnings" type="int" null="true" default="0"/>
+		<column name="submitted_status" type="int" default="1"/>
+		<column name="submitted_at" type="timestamp" null="true" default="NULL"/>
+		<column name="last_synced_at" type="timestamp" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__distyman_seo_unknown_urls" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="url" type="varchar(255)"/>
+		<column name="accessed_at" type="timestamp" null="true" default="NULL"/>
+		<column name="last_updated_at" type="timestamp" default="CURRENT_TIMESTAMP" extra="ON UPDATE CURRENT_TIMESTAMP"/>
+		<column name="access_count" type="int" default="1"/>
+		<column name="state" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_url" unique="true" type="BTREE">
+			<column>url</column>
+		</index>
+	</table>
+</schema>

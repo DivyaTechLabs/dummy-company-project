@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset
+		name="rsfirewall_logging_utility"
+		label="COM_DISTYMAN_RSFIREWALL_FIELDSET_LOGGING_UTILITY">
+		<fields name="rsf_error_messages">
+			<field
+				name="rsfirewall_missing_logging_utility"
+				type="note"
+				label=""
+				description="COM_DISTYMAN_RSFIREWALL_ERROR_MISSING_COMPONENT"
+				class="alert alert-error"
+				heading="div"
+			/>
+		</fields>
+		<fields name="com_rsfirewall">
+			<field
+				type="fieldgroup"
+				label="COM_DISTYMAN_RSFIREWALL_FIELDSET_LOGGING_UTILITY"
+				description="COM_DISTYMAN_RSFIREWALL_FIELDSET_LOGGING_UTILITY_DESC"
+			/>
+			<field
+				name="log_emails"
+				type="textarea"
+				label="COM_RSFIREWALL_SEND_EMAILS"
+				description="COM_RSFIREWALL_SEND_EMAILS_DESC"
+				class="inputbox medium-input"
+				filter="raw"
+				cols="60"
+				rows="3"
+			/>
+			<field
+				name="log_alert_level"
+				type="list"
+				multiple="multiple"
+				class="advancedSelect inputbox w40p"
+				label="COM_RSFIREWALL_ALERT_LEVELS"
+				description="COM_RSFIREWALL_ALERT_LEVELS_DESC"
+			>
+				<option value="low">COM_RSFIREWALL_LEVEL_LOW</option>
+				<option value="medium">COM_RSFIREWALL_LEVEL_MEDIUM</option>
+				<option value="high">COM_RSFIREWALL_LEVEL_HIGH</option>
+				<option value="critical">COM_RSFIREWALL_LEVEL_CRITICAL</option>
+			</field>
+			<field
+				name="log_history"
+				type="text"
+				description="COM_RSFIREWALL_DAYS_LOG_HISTORY_DESC"
+				label="COM_RSFIREWALL_DAYS_LOG_HISTORY"
+				class="inputbox"
+				size="30"
+			/>
+			<field
+				name="log_hour_limit"
+				type="text"
+				description="COM_RSFIREWALL_LOG_HOUR_LIMIT_DESC"
+				label="COM_RSFIREWALL_LOG_HOUR_LIMIT"
+				class="inputbox"
+				size="30"
+			/>
+			<field
+				name="log_overview"
+				type="text"
+				description="COM_RSFIREWALL_NUMBER_EVENTS_SYSTEM_OVERVIEW_DESC"
+				label="COM_RSFIREWALL_NUMBER_EVENTS_SYSTEM_OVERVIEW"
+				class="inputbox"
+				size="30"
+			/>
+			<field
+				name="ipv4_whois"
+				type="text"
+				description="COM_RSFIREWALL_IPV4_WHOIS_DESC"
+				label="COM_RSFIREWALL_IPV4_WHOIS"
+				class="inputbox"
+				size="30"
+			/>
+			<field
+				name="ipv6_whois"
+				type="text"
+				description="COM_RSFIREWALL_IPV6_WHOIS_DESC"
+				label="COM_RSFIREWALL_IPV6_WHOIS"
+				class="inputbox"
+				size="30"
+			/>
+		</fields>
+	</fieldset>
+</form>

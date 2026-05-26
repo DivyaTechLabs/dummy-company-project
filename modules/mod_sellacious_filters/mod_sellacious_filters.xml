@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="3.0" client="site" method="upgrade">
+	<name>mod_sellacious_filters</name>
+	<author>Izhar Aazmi</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<description>MOD_SELLACIOUS_FILTERS_DESC</description>
+	<scriptfile>script.php</scriptfile>
+	<files>
+		<filename module="mod_sellacious_filters">mod_sellacious_filters.php</filename>
+		<folder>language</folder>
+		<folder>filters</folder>
+		<folder>tmpl</folder>
+		<filename>config.xml</filename>
+		<filename>helper.php</filename>
+		<filename>module.php</filename>
+		<filename>observer.php</filename>
+	</files>
+	<media folder="media" destination="mod_sellacious_filters">
+		<folder>css</folder>
+		<folder>less</folder>
+		<folder>js</folder>
+	</media>
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field
+					name="moduleclass_sfx"
+					type="text"
+					label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL"
+					description="COM_MODULES_FIELD_MODULECLASS_SFX_DESC"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+	<updateservers>
+		<server type="extension" name="Sellacious Updates - mod_sellacious_filters">https://www.sellacious.com/release/updates/v1.6/mod_sellacious_filters.xml</server>
+	</updateservers>
+</extension>

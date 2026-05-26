@@ -1,0 +1,4 @@
+plugins/captcha/turnstile/language/en-GB/en-GB.plg_captcha_turnstile.ini
+plugins/captcha/turnstile/language/en-GB/en-GB.plg_captcha_turnstile.sys.ini
+plugins/captcha/turnstile/turnstile.php
+plugins/captcha/turnstile/turnstile.xml

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.4" type="plugin" group="captcha" method="upgrade">
+	<name>plg_captcha_turnstile</name>
+	<author>Aditya Chakraborty</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<description>PLG_CAPTCHA_TURNSTILE_XML_DESCRIPTION</description>
+	<files>
+		<folder>language</folder>
+		<filename plugin="turnstile">turnstile.php</filename>
+	</files>
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field
+					name="note_for_keys"
+					type="note"
+					class="alert alert-info"
+					label=""
+					description="PLG_CAPTCHA_TURNSTILE_NOTE_FOR_KEYS"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

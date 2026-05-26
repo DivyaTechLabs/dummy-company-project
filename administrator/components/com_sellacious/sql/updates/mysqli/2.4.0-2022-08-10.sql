@@ -1,0 +1,1 @@
+UPDATE #__sellacious_field_values AS v LEFT JOIN #__sellacious_fields AS f ON f.id = v.field_id  SET `is_json` = 1, `field_value` = CONCAT ("[\"", field_value, "\"]") WHERE f.type = "list" AND v.is_json = 0;

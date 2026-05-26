@@ -1,0 +1,13 @@
+plugins/system/sellacioustemplateorder/sellacioustemplateorder.php
+plugins/system/sellacioustemplateorder/language/en-GB/en-GB.plg_system_sellacioustemplateorder.ini
+plugins/system/sellacioustemplateorder/language/en-GB/en-GB.plg_system_sellacioustemplateorder.sys.ini
+plugins/system/sellacioustemplateorder/libraries/src/Template/InvoiceTemplate.php
+plugins/system/sellacioustemplateorder/forms/order.xml
+plugins/system/sellacioustemplateorder/tmpl/checkout_form.php
+plugins/system/sellacioustemplateorder/tmpl/item_shoprules.php
+plugins/system/sellacioustemplateorder/tmpl/item_statuses.php
+plugins/system/sellacioustemplateorder/tmpl/payment_form.php
+plugins/system/sellacioustemplateorder/tmpl/shipper_field_shortcode.php
+plugins/system/sellacioustemplateorder/tmpl/shipping_params.php
+plugins/system/sellacioustemplateorder/tmpl/status_details.php
+plugins/system/sellacioustemplateorder/sellacioustemplateorder.xml

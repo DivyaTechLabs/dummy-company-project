@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="filter">
+		<field
+			name="search"
+			type="text"
+			hint="JSEARCH_FILTER"
+			class="js-stools-search-string inputbox"
+		/>
+		<field
+			name="state"
+			type="list"
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="">JOPTION_SELECT_PUBLISHED</option>
+			<option value="-2">COM_SELLACIOUS_PRODUCTS_FILTER_STATE_TRASHED</option>
+			<option value="0">COM_SELLACIOUS_PRODUCTS_FILTER_STATE_UNPUBLISHED</option>
+			<option value="1">COM_SELLACIOUS_PRODUCTS_FILTER_STATE_PUBLISHED</option>
+			<option value="-1">COM_SELLACIOUS_PRODUCTS_FILTER_STATE_APPROVAL_PENDING</option>
+			<option value="-3">COM_SELLACIOUS_PRODUCTS_FILTER_STATE_DISAPPROVED</option>
+			<option value="*">COM_SELLACIOUS_PRODUCTS_FILTER_STATE_ALL</option>
+		</field>
+		<field
+			name="type"
+			type="productType"
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="">COM_SELLACIOUS_OPTION_PRODUCT_LISTING_SELECT_TYPE</option>
+		</field>
+		<field
+			name="category"
+			type="categoryautocomplete"
+			ajax_url="index.php?option=com_sellacious&amp;task=category.autoComplete&amp;format=json"
+			info_url="index.php?option=com_sellacious&amp;task=category.getInfoAjax&amp;format=json"
+			group="product/physical;product/electronic"
+			onchange="this.form.submit();"
+			class=""
+			show_all="true"
+			translate="true"
+			limit="20"
+			hint="COM_SELLACIOUS_PRODUCT_CATEGORY_OPTION_SELECT"
+		>
+			<option value="1">COM_SELLACIOUS_OPTION_SELECT_UNCATEGORIZED</option>
+		</field>
+		<field
+			name="category_status"
+			type="list"
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="">COM_SELLACIOUS_OPTION_SELECT_CATEGORY_STATUS</option>
+			<option value="has_trashed">COM_SELLACIOUS_OPTION_SELECT_CATEGORY_STATUS_TRASHED</option>
+			<option value="has_deleted">COM_SELLACIOUS_OPTION_SELECT_CATEGORY_STATUS_DELETED</option>
+			<option value="has_unpublished">COM_SELLACIOUS_OPTION_SELECT_CATEGORY_STATUS_UNPUBLISHED</option>
+		</field>
+		<field
+			name="manufacturer"
+			type="manufacturer"
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="">COM_SELLACIOUS_OPTION_PRODUCT_LISTING_SELECT_MANUFACTURER</option>
+			<option value="0">COM_SELLACIOUS_OPTION_PRODUCT_LISTING_NO_MANUFACTURER</option>
+		</field>
+		<field
+			name="visibility"
+			type="list"
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="">COM_SELLACIOUS_OPTION_SELECT_VISIBLITY</option>
+			<option value="visible">COM_SELLACIOUS_OPTION_SELECT_VISIBLITY_VISIBLE</option>
+			<option value="hidden">COM_SELLACIOUS_OPTION_SELECT_VISIBLITY_HIDDEN_ALL</option>
+			<option value="hidden_out_of_stock">COM_SELLACIOUS_OPTION_SELECT_VISIBLITY_HIDDEN_OUT_OF_STOCK</option>
+			<option value="hidden_insufficient_stock">COM_SELLACIOUS_OPTION_SELECT_VISIBLITY_HIDDEN_INSUFFICIENT_STOCK</option>
+			<option value="hidden_not_listed">COM_SELLACIOUS_OPTION_SELECT_VISIBLITY_HIDDEN_NOT_LISTED</option>
+		</field>
+		<field
+			name="language"
+			type="ProductLanguages"
+			onchange="this.form.submit();"
+			class="small-input combobox-list-md"
+		>
+			<option value="">COM_SELLACIOUS_OPTION_PRODUCT_LISTING_SELECT_LANGUAGE</option>
+			<option value="*">COM_SELLACIOUS_OPTION_PRODUCT_LISTING_SELECT_LANGUAGE_ALL</option>
+		</field>
+	</fields>
+
+	<fields name="list">
+		<field
+			name="fullordering"
+			type="groupedList"
+			onchange="this.form.submit();"
+			default="listing_start ASC"
+			class="inputbox"
+		>
+			<option value="">JGLOBAL_SORT_BY</option>
+			<group name="ASC" label="COM_SELLACIOUS_SORT_ASCENDING">
+				<option value="product_active ASC">JSTATUS_ASC</option>
+				<option value="product_title ASC">JGLOBAL_TITLE_ASC</option>
+				<option value="manufacturer_company ASC">COM_SELLACIOUS_PRODUCT_HEADING_MANUFACTURER_COMPANY_ASC</option>
+				<option value="variant_count ASC">COM_SELLACIOUS_PRODUCT_HEADING_VARIANT_COUNT_ASC</option>
+				<option value="seller_count ASC">COM_SELLACIOUS_PRODUCT_HEADING_SELLER_COUNT_ASC</option>
+				<option value="product_created ASC">COM_SELLACIOUS_PRODUCT_HEADING_PRODUCT_CREATED_ASC</option>
+				<option value="total_stock_capacity ASC">COM_SELLACIOUS_PRODUCT_HEADING_STOCK_ASC</option>
+				<option value="total_order_count ASC">COM_SELLACIOUS_PRODUCT_HEADING_ORDER_COUNT_ASC</option>
+				<option value="product_min_price_fx ASC">COM_SELLACIOUS_PRODUCT_HEADING_SELLING_PRICE_ASC</option>
+				<option value="owner_name ASC">COM_SELLACIOUS_PRODUCT_HEADING_OWNER_ASC</option>
+				<option value="product_id ASC">JGRID_HEADING_ID_ASC</option>
+			</group>
+			<group name="DESC" label="COM_SELLACIOUS_SORT_DESCENDING">
+				<option value="product_active DESC">JSTATUS_DESC</option>
+				<option value="product_title DESC">JGLOBAL_TITLE_DESC</option>
+				<option value="manufacturer_company DESC">COM_SELLACIOUS_PRODUCT_HEADING_MANUFACTURER_COMPANY_DESC</option>
+				<option value="variant_count DESC">COM_SELLACIOUS_PRODUCT_HEADING_VARIANT_COUNT_DESC</option>
+				<option value="seller_count DESC">COM_SELLACIOUS_PRODUCT_HEADING_SELLER_COUNT_DESC</option>
+				<option value="product_created DESC">COM_SELLACIOUS_PRODUCT_HEADING_PRODUCT_CREATED_DESC</option>
+				<option value="total_stock_capacity DESC">COM_SELLACIOUS_PRODUCT_HEADING_STOCK_DESC</option>
+				<option value="total_order_count DESC">COM_SELLACIOUS_PRODUCT_HEADING_ORDER_COUNT_DESC</option>
+				<option value="product_min_price_fx DESC">COM_SELLACIOUS_PRODUCT_HEADING_SELLING_PRICE_DESC</option>
+				<option value="owner_name DESC">COM_SELLACIOUS_PRODUCT_HEADING_OWNER_DESC</option>
+				<option value="product_id DESC">JGRID_HEADING_ID_DESC</option>
+			</group>
+		</field>
+		<field
+			name="limit"
+			type="limitbox"
+			class="inputbox input-mini inputbox"
+			default="20"
+			onchange="this.form.submit();"
+		/>
+	</fields>
+
+	<fields name="batch">
+		<field
+			name="action"
+			type="hidden"
+			default="set_owner"
+		/>
+		<field
+			name="owner_type"
+			type="radio"
+			label="COM_SELLACIOUS_PRODUCTS_BATCH_OWNER_CHANGE_LABEL"
+			class="input-medium w100p"
+			default="1"
+			buttons="no"
+		>
+			<option value="1">COM_SELLACIOUS_PRODUCTS_BATCH_CLEAR_OWNERSHIP</option>
+			<option value="2">COM_SELLACIOUS_PRODUCTS_BATCH_SET_OWNER_USER</option>
+		</field>
+
+		<field
+			name="user_id"
+			type="ajaxUser"
+			label="COM_SELLACIOUS_PRODUCTS_BATCH_FIELD_USERID_LABEL"
+			description="COM_SELLACIOUS_PRODUCTS_BATCH_FIELD_USERID_DESC"
+			class="inputbox required"
+			required="true"
+			showon="batch.owner_type:2"
+		/>
+	</fields>
+</form>

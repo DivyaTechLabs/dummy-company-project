@@ -1,0 +1,5 @@
+plugins/content/sellaciousbuttons/language/en-GB/en-GB.plg_content_sellaciousbuttons.ini
+plugins/content/sellaciousbuttons/language/en-GB/en-GB.plg_content_sellaciousbuttons.sys.ini
+plugins/content/sellaciousbuttons/tmpl/default.php
+plugins/content/sellaciousbuttons/sellaciousbuttons.php
+plugins/content/sellaciousbuttons/sellaciousbuttons.xml

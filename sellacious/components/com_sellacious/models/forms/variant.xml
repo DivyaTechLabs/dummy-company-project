@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="variant" label="COM_SELLACIOUS_PRODUCT_FIELDSET_VARIANT">
+		<field
+			name="id"
+			type="text"
+			label="COM_SELLACIOUS_VARIANT_FIELD_ID_LABEL"
+			description="COM_SELLACIOUS_VARIANT_FIELD_ID_DESC"
+			default="0"
+			readonly="true"
+			class="input-disabled"
+			/>
+		<field
+			name="product_id"
+			type="hidden"
+			default="0"
+			readonly="true"
+			/>
+		<field
+			name="variant_id"
+			type="hidden"
+			default="0"
+			readonly="true"
+			/>
+		<field
+			name="title"
+			type="text"
+			label="COM_SELLACIOUS_VARIANT_FIELD_TITLE_LABEL"
+			description="COM_SELLACIOUS_VARIANT_FIELD_TITLE_DESC"
+			class="form-control w50p"
+			required="true"
+			autocomplete="off"
+			/>
+		<field
+			name="alias"
+			type="text"
+			label="COM_SELLACIOUS_VARIANT_FIELD_ALIAS_LABEL"
+			description="COM_SELLACIOUS_VARIANT_FIELD_ALIAS_DESC"
+			class="form-control w50p"
+			autocomplete="off"
+			/>
+		<field
+			name="local_sku"
+			type="text"
+			label="COM_SELLACIOUS_VARIANT_FIELD_SKU_LABEL"
+			description="COM_SELLACIOUS_VARIANT_FIELD_SKU_DESC"
+			class="form-control w50p"
+			required="true"
+			validate="sku"
+			/>
+		<field
+			name="features"
+			type="textboxes"
+			label="COM_SELLACIOUS_VARIANT_FIELD_FEATURES_LABEL"
+			description="COM_SELLACIOUS_VARIANT_FIELD_FEATURES_DESC"
+			rows="5"
+			class="form-control w50p"
+			/>
+		<field
+			name="images"
+			type="uploader"
+			label="COM_SELLACIOUS_PRODUCT_FIELD_IMAGES_VARIANT_LABEL"
+			description="COM_SELLACIOUS_PRODUCT_FIELD_IMAGES_VARIANT_DESC"
+			class="form-control"
+			context="images"
+			tableName="variants"
+			recordId="0"
+			uploadLimit="0"
+			maxSize="5 MB"
+			extensions="jpg,png,jpeg,gif,webp,svg"
+			showPublish="false"
+			showRename="true"
+			showRemove="true"
+			/>
+		<field
+			name="eproduct"
+			type="productmedia"
+			label="COM_SELLACIOUS_PRODUCT_FIELD_EPRODUCT_LABEL"
+			description="COM_SELLACIOUS_PRODUCT_FIELD_EPRODUCT_DESC"
+			class="inputbox"
+			record_id=""
+			filter="unset"
+		/>
+		<field
+			name="state"
+			type="radioswitch"
+			label="COM_SELLACIOUS_PRODUCT_FIELD_STATUS_LABEL"
+			description="COM_SELLACIOUS_PRODUCT_FIELD_STATUS_DESC"
+			required="true"
+			default="1"
+		>
+			<option value="1">JPUBLISHED</option>
+			<option value="0">JUNPUBLISHED</option>
+		</field>
+		<field
+			name="tags"
+			type="tagsInputList"
+			label="COM_SELLACIOUS_PRODUCT_FIELD_TAGS_LABEL"
+			description="COM_SELLACIOUS_PRODUCT_FIELD_TAGS_DESC"
+			class="inputbox"
+		/>
+		<fields name="barcodes">
+			<field
+				name="barcode"
+				type="barcode"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_BARCODE_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_BARCODE_DESC"
+				class="inputbox w40p"
+			/>
+			<field
+				name="ean13"
+				type="barcode"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_EAN13_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_EAN13_DESC"
+				class="inputbox w40p"
+				barcode="ean13"
+			/>
+			<field
+				name="ean8"
+				type="barcode"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_EAN8_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_EAN8_DESC"
+				class="inputbox w40p"
+				barcode="ean8"
+			/>
+			<field
+				name="jan13"
+				type="barcode"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_JAN13_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_JAN13_DESC"
+				class="inputbox w40p"
+				barcode="jan"
+			/>
+			<field
+				name="isbn"
+				type="barcode"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ISBN_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ISBN_DESC"
+				class="inputbox w40p"
+				barcode="isbn"
+			/>
+			<field
+				name="issn"
+				type="barcode"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ISSN_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ISSN_DESC"
+				class="inputbox w40p"
+				barcode="issn"
+			/>
+			<field
+				name="upca"
+				type="barcode"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_UPCA_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_UPCA_DESC"
+				class="inputbox w40p"
+				barcode="upc"
+			/>
+			<field
+				name="upce"
+				type="barcode"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_UPCE_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_UPCE_DESC"
+				class="inputbox w40p"
+				barcode="upc"
+			/>
+			<field
+				name="itf14"
+				type="barcode"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ITF14_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ITF14_DESC"
+				class="inputbox w40p"
+				barcode="itf"
+			/>
+		</fields>
+	</fieldset>
+</form>

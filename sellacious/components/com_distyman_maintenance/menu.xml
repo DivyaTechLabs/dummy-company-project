@@ -1,0 +1,22 @@
+<menu>
+	<attributes>
+		<title>COM_DISTYMAN_MAINTENANCE_MENU_LINK_LABEL</title>
+		<alias>list</alias>
+		<link>#</link>
+		<type>heading</type>
+		<component>com_distyman_maintenance</component>
+		<published>1</published>
+		<params>{"menu-anchor_title":"","menu-anchor_css":"exchange","menu_image":"","menu_text":1}</params>
+	</attributes>
+	<menu>
+		<attributes>
+			<title>COM_DISTYMAN_MAINTENANCE_DATABASE_MENU_LABEL</title>
+			<alias>database</alias>
+			<link>index.php?option=com_distyman_maintenance&amp;view=database</link>
+			<type>component</type>
+			<component>com_distyman_maintenance</component>
+			<published>1</published>
+			<params>{"menu-anchor_title":"","menu-anchor_css":"list","menu_image":"","menu_text":1}</params>
+		</attributes>
+	</menu>
+</menu>

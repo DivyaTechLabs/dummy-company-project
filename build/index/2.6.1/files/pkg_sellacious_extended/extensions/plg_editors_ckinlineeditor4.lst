@@ -1,0 +1,5 @@
+plugins/editors/ckinlineeditor4/ckinlineeditor4.php
+plugins/editors/ckinlineeditor4/language/en-GB/en-GB.plg_editors_ckinlineeditor4.ini
+plugins/editors/ckinlineeditor4/language/en-GB/en-GB.plg_editors_ckinlineeditor4.sys.ini
+plugins/editors/ckinlineeditor4/tmpl/default.php
+plugins/editors/ckinlineeditor4/ckinlineeditor4.xml

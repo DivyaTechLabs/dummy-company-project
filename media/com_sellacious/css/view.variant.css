@@ -1,0 +1,34 @@
+.variant-edit-form {
+	padding: 6px 15px 6px 6px;
+}
+
+#system-message-container {
+	padding: 10px 17px 0 10px;
+}
+
+.minicolors.minicolors-theme-bootstrap.minicolors-position-default input[type="text"].minicolors-input:read-only {
+	background-color: #eee;
+	opacity: 1;
+	pointer-events: none;
+	border: 1px solid #e2e5ec;
+}
+.inputbox[readonly] {
+	cursor: not-allowed;
+	background-color: #eee;
+	opacity: 1;
+	border: 1px solid #e2e5ec;
+}
+.validate-unique {
+	float: left;
+}
+.unique-field-status {
+	margin-left: 5px;
+	font-size: 18px;
+	cursor: pointer;
+}
+.unique-field-status.success {
+	color: #219221;
+}
+.unique-field-status.failed {
+	color: #dc3545;
+}

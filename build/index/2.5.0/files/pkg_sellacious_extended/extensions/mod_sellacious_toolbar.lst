@@ -1,0 +1,10 @@
+modules/mod_sellacious_toolbar/mod_sellacious_toolbar.php
+modules/mod_sellacious_toolbar/helper.php
+modules/mod_sellacious_toolbar/language/en-GB/en-GB.mod_sellacious_toolbar.ini
+modules/mod_sellacious_toolbar/language/en-GB/en-GB.mod_sellacious_toolbar.sys.ini
+modules/mod_sellacious_toolbar/tmpl/default.php
+media/mod_sellacious_toolbar/css/default.css
+media/mod_sellacious_toolbar/js/default.js
+media/mod_sellacious_toolbar/images/no-profile-image-big.png
+media/mod_sellacious_toolbar/images/no-profile-image.png
+modules/mod_sellacious_toolbar/mod_sellacious_toolbar.xml

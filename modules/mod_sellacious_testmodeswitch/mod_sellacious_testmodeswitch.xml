@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="3.0" method="upgrade">
+	<name>mod_sellacious_testmodeswitch</name>
+	<author>Aditya Chakraborty</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<description>MOD_SELLACIOUS_TESTMODESWITCH_DESC</description>
+	<files>
+		<filename module="mod_sellacious_testmodeswitch">mod_sellacious_testmodeswitch.php</filename>
+		<folder>language</folder>
+		<folder>tmpl</folder>
+	</files>
+	<media folder="media" destination="mod_sellacious_testmodeswitch">
+		<folder>css</folder>
+	</media>
+</extension>

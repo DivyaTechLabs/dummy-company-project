@@ -1,0 +1,42 @@
+.seller_listing {
+    background: #3276b1;
+    color: #fff;
+    display: block;
+    margin: 3px auto;
+    width: fit-content;
+    padding: .2em .6em .3em;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: .25em;
+}
+.seller_listing .popup-listings{
+    cursor: pointer;
+}
+.seller_listing .popover.popover-seller-listing {
+    color: #333;
+}
+.popover.popover-seller-listing .popover-content {
+    padding: 6px;
+}
+.popover.popover-seller-listing{
+    max-width: 100%;
+}
+.popover.popover-seller-listing.bottom, .popover.popover-seller-listing.top {
+    background: #fff;
+}
+.btn.btn-add-listing {
+    padding: 6px;
+}
+.btn.btn-add-listing.manage-listing {
+    background: #219221;
+}
+.table-striped > tbody > tr.full_match > td {
+    background-color: #e2ecf1 !important;
+}
+.guide_full_match {
+    background: #e2ecf1;
+    width: 25px;
+    display: inline-block;
+}

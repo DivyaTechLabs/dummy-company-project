@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="basic"
+	          label="COM_SELLACIOUS_ADDRESS_PRESET_FIELDSET_BASIC">
+		<field
+			name="id"
+			type="hidden"
+			default="0"
+			readonly="true"
+		/>
+		<field
+			name="title"
+			type="text"
+			label="COM_SELLACIOUS_ADDRESS_PRESET_FIELD_TITLE_LABEL"
+			description="COM_SELLACIOUS_ADDRESS_PRESET_FIELD_TITLE_DESC"
+			class="inputbox"
+			size="40"
+			required="true"
+		/>
+		<field
+			name="country_ids"
+			type="location"
+			label="COM_SELLACIOUS_ADDRESS_PRESET_FIELD_COUNTRY_IDS_LABEL"
+			description="COM_SELLACIOUS_ADDRESS_PRESET_FIELD_COUNTRY_IDS_DESC"
+			class="w50p"
+			required="true"
+			autocomplete="off"
+			gl_type="country"
+			rel=""
+			multiple="true"
+		/>
+		<field
+			name="fg_form_config"
+			type="fieldgroup"
+			label="COM_SELLACIOUS_ADDRESS_PRESET_FIELDGROUP_FORM_CONFIG_LABEL"
+			description="COM_SELLACIOUS_ADDRESS_PRESET_FIELDGROUP_FORM_CONFIG_DESC"
+		/>
+		<field
+			name="form_config"
+			type="addressfields"
+			label="COM_SELLACIOUS_ADDRESS_PRESET_FIELD_FORM_CONFIG_LABEL"
+			description="COM_SELLACIOUS_ADDRESS_PRESET_FIELD_FORM_CONFIG_DESC"
+			show_lang_keys="true"
+		>
+			<option name="name" type="context" context="name" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_NAME_LABEL" class="address-name">
+				<option name="register" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_CONTEXT_REGISTRATION_LABEL"/>
+				<option name="address" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_CONTEXT_ADDRESSES_LABEL"/>
+			</option>
+			<option name="first_name" type="context" context="name" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_FIRST_NAME_LABEL" class="address-first_name">
+				<option name="register" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_CONTEXT_REGISTRATION_LABEL"/>
+				<option name="address" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_CONTEXT_ADDRESSES_LABEL"/>
+			</option>
+			<option name="middle_name" type="context" context="name" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_MIDDLE_NAME_LABEL" class="address-middle_name">
+				<option name="register" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_CONTEXT_REGISTRATION_LABEL"/>
+				<option name="address" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_CONTEXT_ADDRESSES_LABEL"/>
+			</option>
+			<option name="last_name" type="context" context="name" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_LAST_NAME_LABEL" class="address-last_name">
+				<option name="register" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_CONTEXT_REGISTRATION_LABEL"/>
+				<option name="address" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_CONTEXT_ADDRESSES_LABEL"/>
+			</option>
+			<option name="company" type="text" context="company" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_COMPANY_LABEL" class="address-company"/>
+			<option name="po_box" type="text" context="po_box" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_PO_BOX_LABEL" class="address-po_box"/>
+			<option name="address" type="address" context="address" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_ADDRESS_LABEL" class="address-address"/>
+			<option name="landmark" type="text" context="landmark" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_LANDMARK_LABEL" class="address-landmark"/>
+			<option name="state_loc" type="location" context="location" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_STATE_LOC_LABEL" class="address-state_loc"/>
+			<option name="district" type="location" context="location" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_DISTRICT_LABEL" class="address-district"/>
+			<option name="city" type="text" context="location" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_CITY_LABEL" class="address-city"/>
+			<option name="zip" type="text" context="zip" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_ZIP_LABEL" class="address-zip"/>
+			<option name="mobile" type="text" context="mobile" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_MOBILE_LABEL" class="address-mobile"/>
+			<option name="province" type="text" context="province" show="0" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_PROVINCE_LABEL" class="address-province"/>
+			<option name="street" type="text" context="street" show="0" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_STREET_LABEL" class="address-street"/>
+			<option name="locality" type="text" context="locality" show="0" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_LOCALITY_LABEL" class="address-locality"/>
+			<option name="settlement" type="text" context="settlement" show="0" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_SETTLEMENT_LABEL" class="address-settlement"/>
+			<option name="municipality" type="text" context="municipality" show="0" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_MUNICIPALITY_LABEL" class="address-municipality"/>
+			<option name="federal_entity" type="text" context="federal_entity" show="0" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_FEDERAL_ENTITY_LABEL" class="address-federal_entity"/>
+			<option name="residential" type="text" context="address_type" label="COM_SELLACIOUS_ADDRESS_FORM_FIELD_RESIDENTIAL_LABEL" class="address-residential"/>
+		</field>
+		<field
+			name="fg_shortcodes"
+			type="fieldgroup"
+			label="COM_SELLACIOUS_ADDRESS_PRESET_FIELDGROUP_SHORTCODES_LABEL"
+			description="COM_SELLACIOUS_ADDRESS_PRESET_FIELDGROUP_SHORTCODES_DESC"
+		/>
+		<field
+			name="short_codes"
+			type="TemplateVariables"
+			class="padding-10"
+			template_class="Sellacious\Template\AddressFormatTemplate"
+			layout="sellacious.form.field.templatevariables_nodesc"
+		/>
+		<field
+			name="address_config"
+			type="textarea"
+			label="COM_SELLACIOUS_ADDRESS_PRESET_FIELD_ADDRESS_CONFIG_LABEL"
+			description="COM_SELLACIOUS_ADDRESS_PRESET_FIELD_ADDRESS_CONFIG_DESC"
+			rows="5"
+			cols="30"
+		/>
+	</fieldset>
+</form>

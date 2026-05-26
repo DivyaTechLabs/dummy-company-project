@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="basic" label="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELDSET_TAB_BASIC">
+		<fields name="params">
+			<field
+				name="days"
+				type="tagsInputText"
+				filter="string"
+				label="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_ACTIVATION_DAYS_LABEL"
+				description="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_ACTIVATION_DAYS_DESC"
+				class="inputbox"
+			/>
+		</fields>
+		<fields type="spacer"/>
+	</fieldset>
+	<fieldset name="short_codes" label="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELDSET_TAB_SHORTCODES_LABEL">
+		<field
+			type="note"
+			class="padding-10"
+			heading="h5"
+			label="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELDSET_SHORTCODES_LABEL"
+			description=""
+		/>
+	</fieldset>
+</form>

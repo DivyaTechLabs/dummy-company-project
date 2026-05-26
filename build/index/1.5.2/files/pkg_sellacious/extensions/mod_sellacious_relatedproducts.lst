@@ -1,0 +1,12 @@
+modules/mod_sellacious_relatedproducts/mod_sellacious_relatedproducts.php
+modules/mod_sellacious_relatedproducts/helper.php
+modules/mod_sellacious_relatedproducts/language/en-GB/en-GB.mod_sellacious_relatedproducts.ini
+modules/mod_sellacious_relatedproducts/language/en-GB/en-GB.mod_sellacious_relatedproducts.sys.ini
+modules/mod_sellacious_relatedproducts/tmpl/carousel.php
+modules/mod_sellacious_relatedproducts/tmpl/default.php
+modules/mod_sellacious_relatedproducts/tmpl/grid.php
+modules/mod_sellacious_relatedproducts/tmpl/list.php
+modules/mod_sellacious_relatedproducts/assets/css/owl.carousel.min.css
+modules/mod_sellacious_relatedproducts/assets/js/owl.carousel.js
+media/mod_sellacious_relatedproducts/css/style.css
+modules/mod_sellacious_relatedproducts/mod_sellacious_relatedproducts.xml

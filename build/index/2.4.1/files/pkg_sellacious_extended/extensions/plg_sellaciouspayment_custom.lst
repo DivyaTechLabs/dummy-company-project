@@ -1,0 +1,5 @@
+plugins/sellaciouspayment/custom/forms/custom.xml
+plugins/sellaciouspayment/custom/language/en-GB/en-GB.plg_sellaciouspayment_custom.ini
+plugins/sellaciouspayment/custom/language/en-GB/en-GB.plg_sellaciouspayment_custom.sys.ini
+plugins/sellaciouspayment/custom/custom.php
+plugins/sellaciouspayment/custom/custom.xml

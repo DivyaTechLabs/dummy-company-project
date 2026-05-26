@@ -1,0 +1,383 @@
+.mod-sellacious-filters {
+
+	.clear-filters {
+		font-size: 12px;
+		font-weight: bold;
+		float: right;
+		cursor: pointer;
+	}
+
+	.mod-filter-section {
+		border-radius: 0;
+		width: 100%;
+		display: block;
+		margin: 2px 0 4px 0;
+
+		.toggler {
+			width: 10px;
+			display: inline-block;
+			cursor: pointer;
+		}
+	}
+
+	.filter-search-field {
+		display: flex;
+
+		> input {
+			border-radius: 0;
+			border: 1px solid #cecece;
+			padding: 4px 4px;
+			margin-bottom: 0;
+			height: 32px;
+			box-sizing: border-box;
+			width: 100%;
+		}
+
+		> button {
+			border-radius: 0;
+			border: 1px solid #dedede;
+			height: 32px;
+			padding: 2px 8px;
+		}
+	}
+
+	.filter-title {
+		line-height: 16px;
+		font-size: 14px;
+		color: #212121;
+		border: 0;
+		padding: 5px;
+		background: #dedede;
+		user-select: none;
+
+		.show-all-btn {
+			border-radius: 0;
+			font-size: 9px;
+			font-weight: bold;
+			padding: 3px;
+			float: right;
+			display: block;
+			margin-top: -2px;
+		}
+	}
+
+	.filter-element-body {
+		border: 1px solid #f0f0f0;
+		background-color: #f6f6f6;
+
+		> ul {
+			margin-bottom: 6px;
+			max-height: 175px;
+			overflow-x: scroll;
+		}
+
+		ul {
+
+			list-style: none;
+			margin-left: 8px;
+			margin-top: 3px;
+			margin-bottom: 3px;
+
+			.expand-icon {
+				font-size: 10px;
+				width: 16px;
+				color: #6c6c6c;
+				cursor: pointer;
+				user-select: none;
+			}
+
+			li {
+
+				ul {
+					list-style: none;
+					margin-left: 16px;
+				}
+
+				a {
+					font-size: 13px;
+					display: inline;
+					line-height: 20px;
+					text-decoration: none;
+					color: #4e4d4d;
+					white-space: nowrap;
+					overflow: hidden;
+					text-overflow: ellipsis;
+					padding: 0;
+
+					&:hover {
+						-webkit-box-shadow: none;
+						-moz-box-shadow: none;
+						color: #242323;
+						box-shadow: none;
+					}
+				}
+
+				.list-item {
+					font-size: 13px;
+					display: inline;
+					line-height: 20px;
+					text-decoration: none;
+					color: #4e4d4d;
+					white-space: nowrap;
+					overflow: hidden;
+					text-overflow: ellipsis;
+				}
+			}
+		}
+
+		ul.suggest-list {
+			background: #ffffff;
+			border: 1px solid #c5c3c3;
+			margin: -3px 4px 3px 5px;
+			padding: 2px 8px;
+			max-height: 150px;
+			overflow-y: auto;
+
+			li.suggest-option {
+				line-height: 24px;
+				border-bottom: 1px solid #dedede;
+			}
+
+			li.suggest-option.active {
+				background: #eeeeee;
+			}
+		}
+
+		input[type="radio"] {
+			margin: -2px 3px 0 0;
+		}
+
+		input[type="text"] {
+			font-size: 13px;
+			height: 32px;
+		}
+
+		input[type="checkbox"] {
+			margin: -2px 3px 0 0;
+		}
+
+		.filter-element-lookup {
+			width: 100%;
+			height: 32px;
+			padding: 2px 3px 3px 2px;
+
+			> input[type="text"] {
+				border: 1px #dedede solid;
+				position: relative;
+				left: 1px;
+				right: 1px;
+				height: 28px;
+				width: 100%;
+			}
+		}
+	}
+
+	.filter-snap-in {
+		display: block;
+		border-top: 1px solid #ececec;
+	}
+
+	label.radio {
+		color: #757575;
+		width: 100%;
+
+		input {
+			position: unset;
+		}
+	}
+
+}
+
+[dir=ltr] {
+	.mod-sellacious-filters {
+
+		label.radio {
+			input {
+				margin: 0 6px 0 0;
+			}
+		}
+
+		.filter-snap-in {
+			.radio {
+				padding-left: 0;
+			}
+
+			.checkbox {
+				padding-left: 0;
+			}
+		}
+	}
+}
+
+[dir=rtl] {
+	.mod-sellacious-filters {
+
+		label.radio {
+			input {
+				margin: 0 0 0 6px;
+			}
+		}
+
+		.filter-snap-in {
+			.radio {
+				padding-right: 0;
+			}
+
+			.checkbox {
+				padding-right: 0;
+			}
+		}
+	}
+}
+
+@media (max-width: 767px) {
+
+	.mod-sellacious-filters {
+		padding: 2px;
+		margin-bottom: 10px;
+
+		.filter-head {
+			margin: 0;
+		}
+
+		.filter-snap-in {
+			margin: 8px 0;
+		}
+	}
+
+}
+
+@media (min-width: 1024px) {
+
+	.mod-sellacious-filters {
+		display: block;
+
+		.filter-head {
+			display: none;
+		}
+	}
+
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+
+	.mod-sellacious-filters {
+		width: 60vw !important;
+	}
+
+}
+
+@media (max-width: 1024px) {
+
+	.mod-sellacious-filters {
+		position: fixed;
+		top: 0;
+		transition: 0.5s;
+		z-index: 1000;
+		height: 100vh;
+		background: #ffffff;
+
+		.sellacious-filters-wrapper {
+			overflow-y: auto;
+			overflow-x: hidden;
+			height: calc(100vh - 40px);
+			position: relative;
+			padding: 10px 20px;
+		}
+	}
+
+	[dir=ltr] {
+
+		.mod-sellacious-filters {
+			right: 0;
+			transform: translateX(100%);
+		}
+
+		.filter-backdrop {
+			left: 0;
+			right: 0;
+		}
+
+		.filter-backdrop.hide-backdrop {
+			-webkit-transform: translateX(-100%);
+			-moz-transform: translateX(-100%);
+			-ms-transform: translateX(-100%);
+			-o-transform: translateX(-100%);
+			transform: translateX(-100%);
+		}
+	}
+
+	[dir=rtl] {
+		.mod-sellacious-filters {
+			left: 0;
+			transform: translateX(-100%);
+		}
+
+		.filter-backdrop {
+			right: 0;
+			left: 0;
+		}
+
+		.filter-backdrop.hide-backdrop {
+			-webkit-transform: translateX(100%);
+			-moz-transform: translateX(100%);
+			-ms-transform: translateX(100%);
+			-o-transform: translateX(100%);
+			transform: translateX(100%);
+		}
+	}
+
+	.mod-sellacious-filters.push-done {
+		height: calc(100vh - 30px);
+
+		.sellacious-filters-wrapper {
+			height: calc(100vh - 70px);
+		}
+	}
+
+	.mod-sellacious-filters.slide {
+		display: block;
+		-webkit-transform: translateX(0%);
+		-moz-transform: translateX(0%);
+		-ms-transform: translateX(0%);
+		-o-transform: translateX(0%);
+		transform: translateX(0%);
+	}
+
+	.filter-backdrop {
+		overflow: hidden;
+		top: 0;
+		bottom: 0;
+		position: fixed;
+		height: 100%;
+		width: 100vw;
+		-webkit-transform: translateX(0%);
+		-moz-transform: translateX(0%);
+		-ms-transform: translateX(0%);
+		-o-transform: translateX(0%);
+		-moz-transition: transform 0.5s;
+		-ms-transition: transform 0.5s;
+		-o-transition: transform 0.5s;
+		transition: transform 0.5s;
+		z-index: 999;
+		background: rgba(0, 0, 0, 0.36);
+		border: 0;
+		transform: translateX(0%);
+		-webkit-transition: transform 0.5s;
+	}
+
+	.close-filters {
+		padding: 10px;
+		border-bottom: 1px solid #ececec;
+	}
+
+	#filters-close {
+		font-size: 20px;
+	}
+}
+
+@media (max-width: 768px) {
+	.mod-sellacious-filters {
+		width: 98vw !important;
+	}
+}

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="manufacturer" label="COM_SELLACIOUS_CATEGORY_FIELDSET_MANUFACTURER">
+	</fieldset>
+
+	<fieldset name="params" label="COM_SELLACIOUS_CATEGORY_FIELDSET_PARAMS">
+		<field
+			name="global_fields"
+			type="formFields"
+			label="COM_SELLACIOUS_USER_FIELD_GLOBAL_FIELDS_LABEL"
+			description="COM_SELLACIOUS_USER_FIELD_GLOBAL_FIELDS_DESC"
+			context="user"
+			multiple="true"
+			showall="false"
+			readonly="true"
+			global="true"
+		/>
+		<field
+			name="core_fields"
+			type="formfieldsautocomplete"
+			label="COM_SELLACIOUS_USER_FIELD_PROFILE_FIELDS_LABEL"
+			description="COM_SELLACIOUS_USER_FIELD_PROFILE_FIELDS_DESC"
+			context="user"
+			multiple="true"
+			showall="false"
+			ajax_url="index.php?option=com_sellacious&amp;task=field.autoComplete&amp;format=json"
+			info_url="index.php?option=com_sellacious&amp;task=field.getInfoAjax&amp;format=json"
+			limit="20"
+			class="small-input"
+		/>
+
+		<field
+			type="fieldgroup"
+			label="COM_SELLACIOUS_PROFILE_FIELD_HIDE_SHOW_GROUP_LABEL"
+			description="COM_SELLACIOUS_PROFILE_FIELD_HIDE_SHOW_GROUP_DESC"
+		/>
+
+		<fields name="params">
+			<field
+				name="profile_fields"
+				type="CheckMatrix"
+				label="COM_SELLACIOUS_PROFILE_FIELD_HIDE_SHOW_GROUP_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_HIDE_SHOW_GROUP_DESC"
+				pivot="column"
+			>
+				<column value="profile">COM_SELLACIOUS_PROFILE_HIDE_SHOW_OPTION_PROFILE</column>
+				<column value="admin">COM_SELLACIOUS_PROFILE_HIDE_SHOW_OPTION_ADMIN</column>
+
+				<row value="username">COM_SELLACIOUS_PROFILE_USER_FIELD_USERNAME_LABEL</row>
+				<row value="name">COM_SELLACIOUS_PROFILE_USER_FIELD_NAME_LABEL</row>
+				<row value="params.timezone">COM_SELLACIOUS_PROFILE_USER_FIELD_TIMEZONE_LABEL</row>
+				<row value="profile.avatar">COM_SELLACIOUS_PROFILE_FIELD_CLIENT_AVATAR_LABEL</row>
+				<row value="profile.website">COM_SELLACIOUS_PROFILE_FIELD_WEBSITE_LABEL</row>
+				<row value="profile.currency">COM_SELLACIOUS_PROFILE_FIELD_CURRENCY_LABEL</row>
+				<row value="manufacturer.title">COM_SELLACIOUS_PROFILE_FIELD_MANUFACTURER_TITLE_LABEL</row>
+				<row value="manufacturer.code">COM_SELLACIOUS_PROFILE_FIELD_MANUFACTURER_CODE_LABEL</row>
+				<row value="manufacturer.alias" selected="profile,admin">COM_SELLACIOUS_PROFILE_FIELD_MANUFACTURER_ALIAS_LABEL</row>
+				<row value="manufacturer.logo">COM_SELLACIOUS_PROFILE_FIELD_MANUFACTURER_LOGO_LABEL</row>
+				<row value="manufacturer.description">COM_SELLACIOUS_PROFILE_FIELD_MANUFACTURER_DESCRIPTION_LABEL</row>
+				<row value="manufacturer.address">COM_SELLACIOUS_PROFILE_FIELD_MANUFACTURER_ADDRESS_LABEL</row>
+			</field>
+		</fields>
+	</fieldset>
+</form>

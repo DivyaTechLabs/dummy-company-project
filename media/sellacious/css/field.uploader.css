@@ -1,0 +1,94 @@
+.jff-uploader-wrapper {
+	float: left;
+}
+.jff-uploader-wrapper.jff-has-items {
+	min-width: 350px;
+}
+.jff-uploader-wrapper input[type="file"] {
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	float: right !important;
+}
+.jff-uploader-list .jff-uploader-row input[type="text"].jff-filename.form-control {
+	margin-bottom: 0;
+}
+.jff-uploader-wrapper .jff-uploader-remove {
+	display: none;
+}
+.jff-uploader-wrapper .btn-remove {
+	padding: 4px 10px;
+}
+.jff-uploader-wrapper .jff-uploader-list {
+	margin: 0;
+	list-style: none;
+	max-width: 380px;
+	width: auto;
+	border-collapse: separate;
+	border-spacing: 0 5px;
+}
+.jff-uploader-wrapper .jff-uploader-list tbody tr.jff-uploader-row td {
+	padding: 5px 10px;
+	vertical-align: middle;
+	background: #E9F0FF;
+}
+.jff-uploader-wrapper .jff-uploader-list tbody tr.jff-uploader-row td:first-child {
+	border-top-left-radius: 6px;
+	border-bottom-left-radius: 6px;
+}
+.jff-uploader-wrapper .jff-uploader-list tbody tr.jff-uploader-row td:last-child {
+	border-top-right-radius: 6px;
+	border-bottom-right-radius: 6px;
+}
+.jff-uploader-wrapper .jff-uploader-list td span.hasTooltip {
+	cursor: pointer;
+}
+.jff-uploader-wrapper .info-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.jff-uploader-wrapper .jff-uploader-list .jff-url-title,
+.jff-uploader-wrapper .jff-uploader-list .jff-url-groupname,
+.jff-uploader-wrapper .jff-uploader-list .jff-uploader-filename,
+.jff-uploader-wrapper .jff-uploader-list .jff-uploader-title,
+.jff-uploader-wrapper .jff-uploader-list .jff-uploader-groupname {
+	margin-top: 4px;
+}
+.jff-uploader-wrapper .jff-uploader-list .jff-uploader-filename.readonly {
+	border: 1px solid #eeeeee;
+	background-color: #ffffff;
+}
+.jff-uploader-wrapper .jff-uploader-preview-box {
+	position: relative;
+	padding-left: 3px;
+	padding-right: 3px;
+	height: 30px;
+}
+.jff-uploader-wrapper .jff-uploader-preview-sm {
+	max-height: 28px;
+	max-width: 32px;
+	border: 1px solid #eeeeee;
+	height: 32px;
+	float: right;
+}
+.jff-uploader-wrapper .jff-uploader-preview-lg {
+	position: absolute;
+	display: none;
+}
+.jff-uploader-wrapper .jff-uploader-preview-sm:hover ~ .jff-uploader-preview-lg {
+	width: 320px;
+	position: absolute;
+	display: block;
+	z-index: 1999;
+	right: 0;
+	bottom: 30px;
+	border: 1px solid #cccccc;
+}
+.jff-uploader-premium > .premium-input-pre:after {
+	margin-left: -15px;
+	line-height: 2.3;
+}
+.jff-uploader-note-box {
+	font-size: 11px;
+}

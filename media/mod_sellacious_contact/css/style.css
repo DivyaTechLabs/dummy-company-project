@@ -1,0 +1,17 @@
+/**
+ * @version     2.6.2
+ * @package     Sellacious Cart Module
+ *
+ * @copyright   Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.
+ * @license     GNU General Public License version 2 or later; see LICENSE.txt
+ * @author      Saurabh Sabharwal <hello@codeacious.tech> - https://www.codeacious.tech
+ */
+
+.mod-contact-group {
+	margin-bottom: 5px;
+	font-size: 14px;
+}
+
+.mod-contact-group .fa {
+	width: 20px;
+}

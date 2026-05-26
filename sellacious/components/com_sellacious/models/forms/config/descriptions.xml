@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="com_sellacious">
+        <fieldset name="com_sellacious_descriptions"
+            label="COM_SELLACIOUS_CONFIG_FIELDSET_DESCRIPTIONS_LABEL">
+            <fields name="descriptions">
+                <field
+                    type="fieldgroup"
+                    name="products"
+                    label="COM_SELLACIOUS_CONFIG_PRODUCTS_GROUP_LABEL"
+                    description="COM_SELLACIOUS_CONFIG_PRODUCTS_GROUP_DESC"
+                />
+                <field
+                    type="note"
+                    class="alert alert-info"
+                    heading="p"
+                    label="COM_SELLACIOUS_CONFIG_PRODUCTS_GROUP_NOTE"
+                />
+                <field
+                    name="introtext"
+                    type="textarea"
+                    label="COM_SELLACIOUS_CONFIG_FIELD_GLOBAL_INTROTEXT_LABEL"
+                    description="COM_SELLACIOUS_CONFIG_FIELD_GLOBAL_INTROTEXT_DESC"
+                    rows="6"
+                    class="textarea w75p"
+                    filter="string"
+                />
+                <field
+                    name="description"
+                    type="editor"
+                    label="COM_SELLACIOUS_PRODUCT_CONFIG_GLOBAL_DESCRIPTION_LABEL"
+                    description="COM_SELLACIOUS_PRODUCT_CONFIG_GLOBAL_DESCRIPTION_DESC"
+                    class="textarea w75p"
+                    filter="raw"
+                    height="250"
+                />
+                <field
+                    name="variant_description"
+                    type="editor"
+                    label="COM_SELLACIOUS_PRODUCT_CONFIG_GLOBAL_VARIANT_DESCRIPTION_LABEL"
+                    description="COM_SELLACIOUS_PRODUCT_CONFIG_GLOBAL_VARIANT_DESCRIPTION_DESC"
+                    class="textarea w75p"
+                    filter="raw"
+                    height="250"
+                />
+            </fields>
+        </fieldset>
+    </fields>
+</form>

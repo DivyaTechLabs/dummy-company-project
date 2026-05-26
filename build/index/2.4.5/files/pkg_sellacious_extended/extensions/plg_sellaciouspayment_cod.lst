@@ -1,0 +1,5 @@
+plugins/sellaciouspayment/cod/forms/cod.xml
+plugins/sellaciouspayment/cod/language/en-GB/en-GB.plg_sellaciouspayment_cod.ini
+plugins/sellaciouspayment/cod/language/en-GB/en-GB.plg_sellaciouspayment_cod.sys.ini
+plugins/sellaciouspayment/cod/cod.php
+plugins/sellaciouspayment/cod/cod.xml

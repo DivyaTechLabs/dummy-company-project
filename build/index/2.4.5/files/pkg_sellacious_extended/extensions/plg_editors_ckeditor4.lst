@@ -1,0 +1,5 @@
+plugins/editors/ckeditor4/ckeditor4.php
+plugins/editors/ckeditor4/language/en-GB/en-GB.plg_editors_ckeditor4.ini
+plugins/editors/ckeditor4/language/en-GB/en-GB.plg_editors_ckeditor4.sys.ini
+plugins/editors/ckeditor4/tmpl/default.php
+plugins/editors/ckeditor4/ckeditor4.xml

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../sellacious/schema/schema.xsd" version="2.6.2">
+	<table name="#__sellacious_reports" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(255)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(255)" null="true" default="NULL"/>
+		<column name="handler" type="varchar(255)" null="true" default="NULL"/>
+		<column name="columns" type="text" null="true" default="NULL"/>
+		<column name="filter" type="text" null="true" default="NULL"/>
+		<column name="state" type="int" default="1"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_reports_permissions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="report_id" type="int" default="0"/>
+		<column name="user_cat_id" type="int" default="0"/>
+		<column name="permission_type" type="varchar(255)" null="true" default="NULL"/>
+	</table>
+</schema>

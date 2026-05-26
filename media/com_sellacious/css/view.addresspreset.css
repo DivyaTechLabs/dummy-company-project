@@ -1,0 +1,17 @@
+.template-variable {
+    min-width: 20px;
+    width: auto;
+    white-space: nowrap;
+    margin: 3px;
+}
+
+.template-variable pre {
+    padding: 3px 5px;
+    margin: 0;
+    font-weight: bold;
+    font-family: "Open Sans",Arial,Helvetica,Sans-Serif;
+}
+
+.input-row .controls .select2-container.w50p {
+    width: 50% !important;
+}

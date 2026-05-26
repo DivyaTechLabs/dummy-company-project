@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="login">
+		<field
+			id="modslgn-username"
+			name="identity"
+			type="text"
+			label="MOD_LOGIN_VALUE_USERNAME"
+			description=""
+			hint="MOD_LOGIN_VALUE_USERNAME"
+			size="18"
+			class="ctech-form-control ctech-input-small msl-username ctech-form-control-sm"
+			labelclass=""
+		/>
+		<field
+			id="modslgn-passwd"
+			name="passkey"
+			type="password"
+			label="JGLOBAL_PASSWORD"
+			description=""
+			hint="MOD_SELLACIOUS_LOGIN_PLACEHOLDER_PW"
+			class="ctech-form-control input-small msl-password ctech-form-control-sm"
+			labelclass="msl-password-label"
+			filter="raw"
+			autocomplete="off"
+			size="18"
+		/>
+	</fieldset>
+	<fieldset name="security">
+		<fields name="mod_sellacious_login">
+			<field
+				name="captcha"
+				type="captcha"
+				validate="sellaciouscaptcha"
+				label=""
+				description=""
+				message="MOD_SELLACIOUS_LOGIN_FIELD_CAPTCHA_MESSAGE"
+			/>
+		</fields>
+	</fieldset>
+</form>

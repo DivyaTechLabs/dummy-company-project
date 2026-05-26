@@ -1,0 +1,21 @@
+<form>
+	<fieldset name="message">
+		<field
+			name="attachment"
+			type="uploader"
+			label=""
+			description=""
+			uploadBtnLabel="COM_SELLACIOUS_MESSAGE_ADD_ATTACHMENT_TITLE"
+			tableName="messages"
+			context="attachments"
+			recordId="0"
+			uploadLimit="1"
+			maxSize="5 MB"
+			extensions="jpg,png,jpeg,pdf"
+			showPublish="false"
+			showRename="true"
+			showRemove="true"
+			showExtensionsTip="true"
+		/>
+	</fieldset>
+</form>

@@ -1,0 +1,36 @@
+.field-relatedproductgroups .table tr th, .field-relatedproductgroups .table tr td {
+    padding: 5px;
+}
+.field-relatedproductgroups .group-inactive td a, .field-relatedproductgroups .group-inactive td .select2-container {
+    opacity: 0.5;
+}
+.field-relatedproductgroups .group-inactive td .select2-container {
+    pointer-events:none;
+}
+.field-relatedproductgroups .group-selections .btn-action {
+    margin-left: 10px;
+    vertical-align: text-top;
+}
+.field-relatedproductgroups .group_product {
+    float: left;
+    min-width: 250px;
+}
+.field-relatedproductgroups .btn-remove-group {
+    color: #dc3545;
+    float: right;
+}
+.field-relatedproductgroups .tab-related-product-groups {
+    margin-top: 15px;
+}
+.field-relatedproductgroups .table-parent-products tbody {
+    background: #fff;
+}
+.field-relatedproductgroups .table-parent-products tbody tr:nth-child(odd) {
+    background: #fefef1;
+}
+.field-relatedproductgroups .table-parent-products tbody tr:nth-child(even) {
+    background: #fafaf1;
+}
+.field-relatedproductgroups .table.tab-related-product-groups tr td {
+    vertical-align: top;
+}

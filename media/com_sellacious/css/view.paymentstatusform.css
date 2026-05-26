@@ -1,0 +1,74 @@
+.paymentstatus-form {
+    border: 1px solid #eeeeee;
+    padding: 14px 21px;
+    margin: 0 10px;
+}
+.paymentstatus h1.page-title {
+    margin-left: 8px;
+}
+
+table.payment-status-form-table > * > tr > td, table.payment-status-form-table > * > tr:hover > td {
+    background: #ffffff !important;
+}
+table.payment-status-form-table .form-label {
+    margin-top: 0;
+}
+.payment-status-form-table .btn.btn-warning.btn-paid.active, .payment-status-form-table .btn.btn-warning.btn-paid:hover {
+    box-shadow: 0 0 0 0.25rem rgb(164 120 27 / 50%);
+    background-color: #c79121;
+}
+.payment-status-form-table .btn.btn-success.btn-approved.active, .payment-status-form-table .btn.btn-success.btn-approved:hover {
+    box-shadow: 0 0 0 0.25rem rgb(11 119 11 / 50%);
+    background-color: #0b770b;
+}
+.payment-status-form-table .btn.btn-danger.btn-failed.active, .payment-status-form-table .btn.btn-danger.btn-failed:hover {
+    box-shadow: 0 0 0 0.25rem rgb(220 53 69 / 50%);
+    background-color: #c82333;
+}
+.payment-status-form-table > * > tr > td.label-column {
+    width: 25%;
+}
+.payment-status-form-table > * > tr > td.input-column {
+    width: 75%;
+}
+.payment-status-form-table .form-label .row,
+.payment-status-form-table .form-input .input-row {
+    margin-bottom: 10px;
+}
+.payment-status-form-table .field-payment_status .form-input .input-row {
+    margin-bottom: 15px;
+}
+.payment-status-form-table .field-payment_status .form-label .row {
+    margin-top: 8px;
+}
+.payment-status-form-table .field-payment_status .form-input .input-row .btn-group {
+    margin-left: -8px;
+}
+.payment-status-form-table .field-payment_status .form-input .input-row .btn-group.btn:active {
+    box-shadow: none;
+    -webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    -o-box-shadow: none;
+    top: 0;
+    left: 0;
+}
+.payment-timeline h2 {
+    margin: 15px 8px 0;
+}
+.form-label label.status-paid {
+    color: #c79121;
+}
+.form-label label.status-approved {
+    color: #0b770b;
+}
+.form-label label.status-payment_failed {
+    color: #c82333;
+}
+.payment-status-form-table input.form-control.order-info[readonly] {
+    background: none;
+    border: none;
+    padding: 0;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: default;
+}

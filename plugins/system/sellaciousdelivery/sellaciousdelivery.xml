@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.1" type="plugin" group="system" method="upgrade">
+	<name>PLG_SYSTEM_SELLACIOUSDELIVERY</name>
+	<author>Aditya Chakraborty</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>(C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU/GPL V2+</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<description>PLG_SYSTEM_SELLACIOUSDELIVERY_DESC</description>
+	<files>
+		<filename plugin="sellaciousdelivery">sellaciousdelivery.php</filename>
+		<filename>config.xml</filename>
+		<folder>language</folder>
+		<folder>forms</folder>
+		<folder>tables</folder>
+		<folder>libraries</folder>
+		<folder>tmpl</folder>
+	</files>
+	<media folder="media" destination="plg_system_sellaciousdelivery">
+		<folder>js</folder>
+		<folder>css</folder>
+		<folder>fonts</folder>
+	</media>
+	<config>
+		<fields name="com_sellacious">
+			<fieldset name="sellertimings" label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELDSET_CONFIG">
+				<field
+					name="delivery_pickup"
+					type="fieldgroup"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELDGROUP_DELIVERY_PICKUP_LABEL"
+					description=""
+				/>
+				<field
+					name="enable_delivery_availability"
+					type="radioswitch"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_ENABLE_DELIVERY_AVAILABILITY_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_ENABLE_DELIVERY_AVAILABILITY_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+				/>
+				<field
+					name="show_delivery_availability"
+					type="radioswitch"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_DELIVERY_AVAILABILITY_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_DELIVERY_AVAILABILITY_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+					showon="enable_delivery_availability:1"
+				/>
+
+				<field
+					name="enable_pickup_availability"
+					type="radioswitch"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_ENABLE_PICKUP_AVAILABILITY_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_ENABLE_PICKUP_AVAILABILITY_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+				/>
+
+				<field
+					name="show_pickup_availability"
+					type="radioswitch"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_PICKUP_AVAILABILITY_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_PICKUP_AVAILABILITY_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+					showon="enable_pickup_availability:1"
+				/>
+
+				<field
+					name="enable_delivery_timings"
+					type="radioswitch"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_ENABLE_DELIVERY_TIMINGS_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_ENABLE_DELIVERY_TIMINGS_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+				/>
+				<field
+					name="show_delivery_timings"
+					type="radioswitch"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_DELIVERY_TIMINGS_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_DELIVERY_TIMINGS_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+					showon="enable_delivery_timings:1"
+				/>
+
+				<field
+					name="enable_pickup_timings"
+					type="radioswitch"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_ENABLE_PICKUP_TIMINGS_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_ENABLE_PICKUP_TIMINGS_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+				/>
+				<field
+					name="show_pickup_timings"
+					type="radioswitch"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_PICKUP_TIMINGS_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_PICKUP_TIMINGS_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+					showon="enable_pickup_timings:1"
+				/>
+
+				<field
+					name="delivery_time_scope_note"
+					type="note"
+					class="alert alert-warning"
+					heading="div"
+				/>
+				<field
+					name="delivery_time_scope"
+					type="radio"
+					class="btn-group"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_DELIVERY_TIME_SCOPE_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_DELIVERY_TIME_SCOPE_DESC"
+					default="product"
+				>
+					<option value="product">PLG_SYSTEM_SELLACIOUSDELIVERY_DELIVERY_TIME_SCOPE_PRODUCT</option>
+					<option value="shipping">PLG_SYSTEM_SELLACIOUSDELIVERY_DELIVERY_TIME_SCOPE_SHIPPING</option>
+				</field>
+				<field
+					name="delivery_time_selection"
+					type="radio"
+					class="btn-group"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_DELIVERY_TIME_SELECTION_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_DELIVERY_TIME_SELECTION_DESC"
+					default="0"
+				>
+					<option value="0">PLG_SYSTEM_SELLACIOUSDELIVERY_DELIVERY_TIME_SELECTION_NONE</option>
+					<option value="1">PLG_SYSTEM_SELLACIOUSDELIVERY_DELIVERY_TIME_SELECTION_DAY</option>
+					<option value="2">PLG_SYSTEM_SELLACIOUSDELIVERY_DELIVERY_TIME_SELECTION_DATE_N_TIME</option>
+					<option value="3">PLG_SYSTEM_SELLACIOUSDELIVERY_DELIVERY_TIME_SELECTION_DATE_N_TIME_DROPDOWN</option>
+				</field>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

@@ -1,0 +1,13 @@
+modules/mod_sellacious_finder_for_category/mod_sellacious_finder_for_category.php
+modules/mod_sellacious_finder_for_category/language/en-GB/en-GB.mod_sellacious_finder_for_category.ini
+modules/mod_sellacious_finder_for_category/language/en-GB/en-GB.mod_sellacious_finder_for_category.sys.ini
+modules/mod_sellacious_finder_for_category/language/index.html
+modules/mod_sellacious_finder_for_category/tmpl/default.php
+modules/mod_sellacious_finder_for_category/tmpl/dropdown.php
+modules/mod_sellacious_finder_for_category/tmpl/overlay.php
+modules/mod_sellacious_finder_for_category/helper.php
+media/mod_sellacious_finder_for_category/css/default.css
+media/mod_sellacious_finder_for_category/css/dropdown.css
+media/mod_sellacious_finder_for_category/css/overlay.css
+media/mod_sellacious_finder_for_category/css/template.css
+modules/mod_sellacious_finder_for_category/mod_sellacious_finder_for_category.xml

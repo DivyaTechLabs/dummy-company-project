@@ -1,0 +1,9 @@
+.mod-sellacious-testmodeswitch .jff-testmodeswitch.jff-radioswitch .radio-switch > input ~ span {
+    float: left;
+}
+.mod-sellacious-testmodeswitch .jff-testmodeswitch.jff-radioswitch .radio-switch > input:checked ~ span:before {
+    background-color: red;
+}
+.mod-sellacious-testmodeswitch .jff-testmodeswitch.jff-radioswitch .radioswitch-label {
+    float: left;
+}

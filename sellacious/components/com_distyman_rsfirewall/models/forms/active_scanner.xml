@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset
+		name="rsfirewall_active_scanner"
+		label="COM_DISTYMAN_RSFIREWALL_FIELDSET_ACTIVE_SCANNER">
+		<fields name="rsf_error_messages">
+			<field
+				name="rsfirewall_missing_active_scanner"
+				type="note"
+				label=""
+				description="COM_DISTYMAN_RSFIREWALL_ERROR_MISSING_COMPONENT"
+				class="alert alert-error"
+				heading="div"
+			/>
+		</fields>
+		<fields name="com_rsfirewall">
+			<field
+				type="fieldgroup"
+				label="COM_DISTYMAN_RSFIREWALL_FIELDSET_ACTIVE_SCANNER"
+				description="COM_DISTYMAN_RSFIREWALL_FIELDSET_ACTIVE_SCANNER_DESC"
+			/>
+			<field
+				name="active_scanner_enabled"
+				type="note"
+				label=""
+				description="COM_RSFIREWALL_ACTIVE_SCANNER_IS_ENABLED"
+				class="alert alert-success"
+				heading="div"
+			/>
+			<field
+				name="active_scanner_disabled"
+				type="note"
+				label=""
+				description="COM_RSFIREWALL_ACTIVE_SCANNER_IS_DISABLED"
+				class="alert alert-error"
+				heading="div"
+			/>
+			<field
+				name="active_scanner_status"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_ENABLE_ACTIVE_SCANNER_DESC"
+				label="COM_RSFIREWALL_ENABLE_ACTIVE_SCANNER"
+			/>
+			<field
+				name="active_scanner_status_backend"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_ENABLE_ACTIVE_SCANNER_BACKEND_DESC"
+				label="COM_RSFIREWALL_ENABLE_ACTIVE_SCANNER_BACKEND"
+			/>
+			<field
+				name="enable_extra_logging"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_ENABLE_EXTRA_LOGGING_DESC"
+				label="COM_RSFIREWALL_ENABLE_EXTRA_LOGGING"
+			/>
+			<field
+				name="verify_generator"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_VERIFY_GENERATOR_DESC"
+				label="COM_RSFIREWALL_VERIFY_GENERATOR"
+			/>
+			<field
+				name="verify_emails"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_VERIFY_EMAILS_DESC"
+				label="COM_RSFIREWALL_VERIFY_EMAILS"
+			/>
+			<field
+				name="email_text_color"
+				type="color"
+				format="hex"
+				description="COM_RSFIREWALL_EMAIL_TEXT_COLOR_DESC"
+				label="COM_RSFIREWALL_EMAIL_TEXT_COLOR"
+				class="inputbox"
+			/>
+			<field
+				name="check_user_password"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_CHECK_USER_PASSWORD_DESC"
+				label="COM_RSFIREWALL_CHECK_USER_PASSWORD"
+			/>
+			<field
+				name="monitor_core"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_MONITOR_CORE_DESC"
+				label="COM_RSFIREWALL_MONITOR_CORE" size="1"
+			/>
+			<field
+				name="monitor_files"
+				type="RsFirewallFileManager"
+				button="COM_RSFIREWALL_OPEN_FILE_MANAGER"
+				allowfiles="1"
+				description="COM_RSFIREWALL_MONITOR_FILES_DESC"
+				label="COM_RSFIREWALL_MONITOR_FILES"
+				filter="raw"
+				cols="20"
+				rows="10"
+				class="form-control"
+			/>
+			<field
+				name="use_joomla_ip"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_USE_JOOMLA_IP_DESC"
+				label="COM_RSFIREWALL_USE_JOOMLA_IP"
+			/>
+			<field
+				name="check_proxy_ip_headers"
+				type="list"
+				multiple="multiple"
+				class="advancedSelect"
+				description="COM_RSFIREWALL_CHECK_PROXY_IP_HEADERS_DESC"
+				label="COM_RSFIREWALL_CHECK_PROXY_IP_HEADERS"
+				showon="use_joomla_ip:0"
+			>
+				<option value="HTTP_X_REAL_IP">HTTP_X_REAL_IP</option>
+				<option value="HTTP_CLIENT_IP">HTTP_CLIENT_IP</option>
+				<option value="HTTP_TRUE_CLIENT_IP">HTTP_TRUE_CLIENT_IP</option>
+				<option value="HTTP_X_FWD_IP_ADDR">HTTP_X_FWD_IP_ADDR</option>
+				<option value="HTTP_X_FORWARDED_FOR">HTTP_X_FORWARDED_FOR</option>
+				<option value="HTTP_X_FORWARDED">HTTP_X_FORWARDED</option>
+				<option value="HTTP_FORWARDED_FOR">HTTP_FORWARDED_FOR</option>
+				<option value="HTTP_FORWARDED">HTTP_FORWARDED</option>
+				<option value="HTTP_VIA">HTTP_VIA</option>
+				<option value="HTTP_X_COMING_FROM">HTTP_X_COMING_FROM</option>
+				<option value="HTTP_COMING_FROM">HTTP_COMING_FROM</option>
+				<option value="HTTP_CF_CONNECTING_IP">HTTP_CF_CONNECTING_IP</option>
+				<option value="HTTP_INCAP_CLIENT_IP">HTTP_INCAP_CLIENT_IP</option>
+			</field>
+			<field
+				name="spacer_php"
+				type="fieldgroup"
+				label="COM_RSFIREWALL_PHP_PROTECTIONS"
+			/>
+			<field
+				name="lfi"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_LFI_INCLUSION_DESC"
+				label="COM_RSFIREWALL_LFI_INCLUSION"
+			/>
+			<field
+				name="rfi"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_RFI_INCLUSION_DESC"
+				label="COM_RSFIREWALL_RFI_INCLUSION"
+			/>
+			<field
+				name="enable_php_for"
+				type="list"
+				multiple="multiple"
+				class="advancedSelect"
+				description="COM_RSFIREWALL_ENABLE_PROTECTIONS_FOR_DESC"
+				label="COM_RSFIREWALL_ENABLE_PROTECTIONS_FOR"
+			>
+				<option value="post">COM_RSFIREWALL_POST_DATA</option>
+				<option value="get">COM_RSFIREWALL_GET_DATA</option>
+			</field>
+			<field
+				name="spacer_sql"
+				type="fieldgroup"
+				label="COM_RSFIREWALL_SQL_PROTECTIONS"
+			/>
+			<field
+				name="enable_sql_for"
+				type="list"
+				multiple="multiple"
+				class="advancedSelect"
+				description="COM_RSFIREWALL_ENABLE_PROTECTIONS_FOR_DESC"
+				label="COM_RSFIREWALL_ENABLE_PROTECTIONS_FOR"
+			>
+				<option value="post">COM_RSFIREWALL_POST_DATA</option>
+				<option value="get">COM_RSFIREWALL_GET_DATA</option>
+			</field>
+			<field
+				name="spacer_js"
+				type="fieldgroup"
+				label="COM_RSFIREWALL_JS_PROTECTIONS"
+			/>
+			<field
+				name="filter_js"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_FILTER_JS_DESC"
+				label="COM_RSFIREWALL_FILTER_JS"
+			/>
+			<field
+				name="enable_js_for"
+				type="list"
+				multiple="multiple"
+				class="advancedSelect"
+				description="COM_RSFIREWALL_ENABLE_PROTECTIONS_FOR_DESC"
+				label="COM_RSFIREWALL_ENABLE_PROTECTIONS_FOR"
+			>
+				<option value="post">COM_RSFIREWALL_POST_DATA</option>
+				<option value="get">COM_RSFIREWALL_GET_DATA</option>
+			</field>
+			<field
+				name="spacer_dos"
+				type="fieldgroup"
+				label="COM_RSFIREWALL_DOS"
+			/>
+			<field
+				name="verify_agents"
+				type="list"
+				multiple="multiple"
+				class="advancedSelect"
+				description="COM_RSFIREWALL_VERIFY_USER_AGENTS_DESC"
+				label="COM_RSFIREWALL_VERIFY_USER_AGENTS"
+			>
+				<option value="empty">COM_RSFIREWALL_EMPTY_USER_AGENTS</option>
+				<option value="perl">perl</option>
+				<option value="curl">cURL</option>
+				<option value="java">Java</option>
+				<option value="mozilla">COM_RSFIREWALL_MOZILLA_IMPERSONATOR</option>
+			</field>
+			<field
+				name="abusive_ips"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				default="0"
+				description="COM_RSFIREWALL_ABUSIVE_IPS_DESC"
+				label="COM_RSFIREWALL_ABUSIVE_IPS"
+			/>
+			<field
+				name="abusive_ips_checks"
+				type="list"
+				multiple="multiple"
+				class="advancedSelect"
+				description="COM_RSFIREWALL_ABUSIVE_IPS_CHECKS_DESC"
+				label="COM_RSFIREWALL_ABUSIVE_IPS_CHECKS"
+			>
+				<option value="dnsbl.tornevall.org">COM_RSFIREWALL_TORNEVALL</option>
+				<option value="sbl-xbl.spamhaus.org">COM_RSFIREWALL_SPAMHAUS</option>
+				<option value="dnsbl.justspam.org">COM_RSFIREWALL_JUSTSPAM</option>
+			</field>
+			<field
+				name="deny_referer"
+				type="textarea"
+				description="COM_RSFIREWALL_DENY_REFERER_DESC"
+				label="COM_RSFIREWALL_DENY_REFERER"
+				filter="raw"
+				cols="20"
+				rows="10"
+			/>
+			<field
+				name="spacer_automatic_blacklisting"
+				type="fieldgroup"
+				label="COM_RSFIREWALL_AUTOMATIC_BLACKLISTING"
+			/>
+			<field
+				name="enable_autoban"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_ENABLE_AUTOBAN_DESC"
+				label="COM_RSFIREWALL_ENABLE_AUTOBAN"
+			/>
+			<field
+				name="enable_autoban_login"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_ENABLE_AUTOBAN_LOGIN_DESC"
+				label="COM_RSFIREWALL_ENABLE_AUTOBAN_LOGIN"
+			/>
+			<field
+				name="autoban_attempts"
+				type="text"
+				description="COM_RSFIREWALL_AUTOBAN_ATTEMPTS_DESC"
+				label="COM_RSFIREWALL_AUTOBAN_ATTEMPTS"
+				class="inputbox"
+			/>
+			<field
+				name="spacer_captcha"
+				type="fieldgroup"
+				label="COM_RSFIREWALL_CAPTCHA"
+			/>
+			<field
+				name="enable_backend_captcha"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_ENABLE_BACKEND_CAPTCHA_DESC"
+				label="COM_RSFIREWALL_ENABLE_BACKEND_CAPTCHA"
+			/>
+			<field
+				name="backend_captcha_font_size"
+				type="number"
+				label="COM_RSFIREWALL_CAPTCHA_FONT_SIZE"
+				description="COM_RSFIREWALL_CAPTCHA_FONT_SIZE_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="recaptcha_v2_disabled_note"
+				type="note"
+				label=""
+				description="COM_DISTYMAN_RSFIREWALL_NOTE_RECAPTCHA_V2_DISABLED_NOTE_DESC"
+				class="alert alert-warning"
+			/>
+			<field
+				name="enable_sellacious_captcha"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_DISTYMAN_RSFIREWALL_FIELD_ENABLE_BACKEND_CAPTCHA_DESC"
+				label="COM_DISTYMAN_RSFIREWALL_FIELD_ENABLE_BACKEND_CAPTCHA_LABEL"
+			/>
+			<field
+				name="spacer_backend_login"
+				type="fieldgroup"
+				label="COM_RSFIREWALL_BACKEND_LOGIN"
+			/>
+			<field
+				name="capture_backend_login"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_CAPTURE_BACKEND_LOGIN_ATTEMPTS_DESC"
+				label="COM_RSFIREWALL_CAPTURE_BACKEND_LOGIN_ATTEMPTS"
+			/>
+			<field
+				name="capture_backend_password"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_STORE_USERNAME_PASSWORD_ATTEMPT_DESC"
+				label="COM_RSFIREWALL_STORE_USERNAME_PASSWORD_ATTEMPT"
+			/>
+			<field
+				name="spacer_uploads"
+				type="fieldgroup"
+				label="COM_RSFIREWALL_UPLOADS"
+			/>
+			<field
+				name="filter_uploads"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_FILTER_UPLOADS_DESC"
+				label="COM_RSFIREWALL_FILTER_UPLOADS"
+			/>
+			<field
+				name="verify_multiple_exts"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_VERIFY_MULTIPLE_EXTS_DESC"
+				label="COM_RSFIREWALL_VERIFY_MULTIPLE_EXTS"
+			/>
+			<field
+				name="verify_upload"
+				type="radioswitch"
+				class="btn-group btn-group-yesno"
+				description="COM_RSFIREWALL_VERIFY_FILES_DESC"
+				label="COM_RSFIREWALL_VERIFY_FILES"
+			/>
+			<field
+				name="verify_upload_blacklist_exts"
+				type="textarea"
+				description="COM_RSFIREWALL_DENY_EXTENSIONS_DESC"
+				label="COM_RSFIREWALL_DENY_EXTENSIONS"
+				filter="raw"
+				cols="20"
+				rows="10"
+			/>
+		</fields>
+	</fieldset>
+</form>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="product_quantity" label="COM_SELLACIOUS_CATEGORY_FIELDSET_PRODUCT_QUANTITY_OPTIONS">
+		<fields name="params">
+			<field
+				name="product_qty_title"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_DESC"
+				type="QuantityTitle"
+				class="small-input"
+				default="global"
+			>
+				<option value="global">COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_SELECTION_OPTION_GLOBAL</option>
+				<option value="default">COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_OPTION_DEFAULT</option>
+			</field>
+			<field
+				name="product_qty_title_other"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_OTHER_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_OTHER_DESC"
+				class="inputbox small-input"
+				showon="product_qty_title:Other"
+				default="Qty"
+			/>
+			<field
+				name="product_qty_product_override"
+				type="radioswitch"
+				default="1"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_PRODUCT_OVERRIDE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_PRODUCT_OVERRIDE_DESC">
+			</field>
+			<field
+				name="allow_other_qty_title_in_product"
+				type="radioswitch"
+				default="1"
+				label="COM_SELLACIOUS_CONFIG_FIELD_ALLOW_OTHER_QTY_TITLE_IN_PRODUCT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_ALLOW_OTHER_QTY_TITLE_IN_PRODUCT_DESC"
+				showon="product_qty_product_override:1">
+				<option value="1">JYES</option>
+				<option value="0">JNO</option>
+			</field>
+		</fields>
+	</fieldset>
+</form>

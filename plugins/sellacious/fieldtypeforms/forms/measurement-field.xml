@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="params" label="COM_SELLACIOUS_FIELDSET_ADDITIONAL">
+			<field
+				name="filter"
+				type="hidden"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_CONTENT_FILTER_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_CONTENT_FILTER_DESC"
+				default="string"
+			/>
+			<field
+				name="unittype"
+				type="unitgroup"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_UNITS_TYPE_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_UNITS_TYPE_DESC"
+				class="w100p"
+				required="true"
+			/>
+		</fieldset>
+	</fields>
+</form>

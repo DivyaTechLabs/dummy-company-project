@@ -1,0 +1,6 @@
+modules/mod_sellacious_testmodeswitch/mod_sellacious_testmodeswitch.php
+modules/mod_sellacious_testmodeswitch/language/en-GB/en-GB.mod_sellacious_testmodeswitch.ini
+modules/mod_sellacious_testmodeswitch/language/en-GB/en-GB.mod_sellacious_testmodeswitch.sys.ini
+modules/mod_sellacious_testmodeswitch/tmpl/default.php
+media/mod_sellacious_testmodeswitch/css/module.css
+modules/mod_sellacious_testmodeswitch/mod_sellacious_testmodeswitch.xml

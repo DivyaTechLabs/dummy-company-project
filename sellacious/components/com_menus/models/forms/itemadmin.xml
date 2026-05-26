@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="basic" label="COM_MENUS_VIEW_ITEM_TITLE">
+		<field
+			name="id"
+			type="hidden"
+			label="JGLOBAL_FIELD_ID_LABEL"
+			description="JGLOBAL_FIELD_ID_DESC"
+			class="readonly"
+			default="0"
+			filter="int"
+			readonly="true"
+		/>
+		<field
+			name="menutype"
+			type="menu"
+			label="COM_MENUS_ITEM_FIELD_ASSIGNED_LABEL"
+			description="COM_MENUS_ITEM_FIELD_ASSIGNED_DESC"
+			required="true"
+			clientid="2"
+			class="w30p"
+		>
+			<option value="">COM_MENUS_SELECT_MENU</option>
+		</field>
+		<field
+			name="type"
+			type="menutype"
+			label="COM_MENUS_ITEM_FIELD_TYPE_LABEL"
+			description="COM_MENUS_ITEM_FIELD_TYPE_DESC"
+			required="true"
+		    class="medium-input inputbox"
+		/>
+		<field
+			name="title"
+			type="text"
+			label="COM_MENUS_ITEM_FIELD_TITLE_LABEL"
+			description="COM_MENUS_ITEM_FIELD_TITLE_DESC"
+			class="inputbox"
+			required="true"
+			size="80"
+		/>
+		<field
+			name="alias"
+			type="alias"
+			label="JFIELD_ALIAS_LABEL"
+			description="JFIELD_ALIAS_DESC"
+			hint="JFIELD_ALIAS_PLACEHOLDER"
+			class="inputbox"
+			size="80"
+		/>
+		<field
+			name="note"
+			type="text"
+			label="JFIELD_NOTE_LABEL"
+			description="COM_MENUS_ITEM_FIELD_NOTE_DESC"
+			maxlength="255"
+			class="inputbox"
+			size="80"
+		/>
+		<field
+			name="link"
+			type="link"
+			label="COM_MENUS_ITEM_FIELD_LINK_LABEL"
+			description="COM_MENUS_ITEM_FIELD_LINK_DESC"
+			readonly="true"
+			class="inputbox"
+			size="80"
+		/>
+		<field
+			name="parent_id"
+			type="menuparent"
+			label="COM_MENUS_ITEM_FIELD_PARENT_LABEL"
+			description="COM_MENUS_ITEM_FIELD_PARENT_DESC"
+			default="1"
+			filter="int"
+			clientid="2"
+			size="1"
+			class="w40p"
+			>
+			<option value="1">COM_MENUS_ITEM_ROOT</option>
+		</field>
+		<field
+			name="browserNav"
+			type="radio"
+			label="COM_MENUS_ITEM_FIELD_BROWSERNAV_LABEL"
+			description="COM_MENUS_ITEM_FIELD_BROWSERNAV_DESC"
+			default="0"
+			filter="int"
+			>
+			<option value="0">COM_MENUS_FIELD_VALUE_PARENT</option>
+			<option value="1">COM_MENUS_FIELD_VALUE_NEW_WITH_NAV</option>
+			<option value="2">COM_MENUS_FIELD_VALUE_DRAWER</option>
+		</field>
+		<field
+			name="published"
+			type="radio"
+			label="JSTATUS"
+			description="JFIELD_PUBLISHED_DESC"
+			default="1"
+			filter="integer"
+		>
+			<option value="1">JPUBLISHED</option>
+			<option value="0">JUNPUBLISHED</option>
+			<option value="-2">JTRASHED</option>
+		</field>
+		<field
+			name="menuordering"
+			type="hidden"
+			filter="unset"
+		/>
+		<field
+			name="component_id"
+			type="hidden"
+			filter="int"
+		/>
+		<field
+			name="access"
+			type="hidden"
+			filter="unset"
+		/>
+		<field
+			name="template_style_id"
+			type="hidden"
+			filter="unset"
+		/>
+		<field
+			name="home"
+			type="hidden"
+			default="0"
+			filter="unset"
+		/>
+		<field
+			name="language"
+			type="hidden"
+			default="*"
+		/>
+		<field
+			name="path"
+			type="hidden"
+			filter="unset"
+		/>
+		<field
+			name="level"
+			type="hidden"
+			filter="unset"
+		/>
+		<field
+			name="checked_out"
+			type="hidden"
+			filter="unset"
+		/>
+		<field
+			name="checked_out_time"
+			type="hidden"
+			filter="unset"
+		/>
+		<field
+			name="lft"
+			type="hidden"
+			filter="unset"
+		/>
+		<field
+			name="rgt"
+			type="hidden"
+			filter="unset"
+		/>
+	</fieldset>
+
+	<fieldset name="access" label="COM_MENUS_VIEW_ACCESS_TITLE">
+		<fields name="params">
+			<field
+				name="menu_image"
+				type="text"
+				label="COM_MENUS_ITEM_FIELD_MENU_IMAGE_PATH_LABEL"
+				description="COM_MENUS_ITEM_FIELD_MENU_IMAGE_PATH_DESC"
+				class="inputbox"
+				filter="string"
+				size="80"
+			/>
+			<field
+				name="menu-anchor_css"
+				type="text"
+				label="COM_MENUS_ITEM_FIELD_ANCHOR_CSS_LABEL"
+				description="COM_MENUS_ITEM_FIELD_ANCHOR_CSS_DESC"
+				class="inputbox"
+				size="80"
+				maxlength="50"
+			/>
+			<field
+				name="menu-access"
+				type="SellaciousPermissions"
+				label="COM_MENUS_FIELD_SELLACIOUS_ACCESS_LABEL"
+				description="COM_MENUS_FIELD_SELLACIOUS_ACCESS_DESC"
+				multiple="true"
+				class="w80p"
+				addfieldpath="components/com_sellacious/models/fields"
+			/>
+			<field
+				name="user_categories"
+				type="radio"
+				label="COM_MENUS_ITEM_FIELD_USER_CATEGORIES_LABEL"
+				description="COM_MENUS_ITEM_FIELD_USER_CATEGORIES_DESC"
+				group="seller,manufacturer,staff"
+				class="medium-input"
+			>
+				<option value="">JALL</option>
+				<option value="selected">COM_MENUS_ITEM_FIELD_USER_CATEGORIES_SELECTED_LABEL</option>
+				<option value="except">COM_MENUS_ITEM_FIELD_USER_CATEGORIES_EXCEPT_LABEL</option>
+			</field>
+			<field
+				name="user_categories_choices"
+				type="groupedCategoryList"
+				label="COM_MENUS_ITEM_FIELD_USER_CATEGORIES_CHOICE_LABEL"
+				description="COM_MENUS_ITEM_FIELD_USER_CATEGORIES_CHOICE_DESC"
+				types="seller|manufacturer|staff"
+				class="w80p"
+				show_all="true"
+				multiple="true"
+				showon="user_categories:selected,except">
+				<option value="root">COM_MENUS_ITEM_FIELD_USER_CATEGORIES_CHOICE_SU_LABEL</option>
+			</field>
+		</fields>
+	</fieldset>
+
+	<fieldset name="request" label="COM_MENUS_LINKTYPE_OPTIONS_LABEL">
+	</fieldset>
+
+	<fieldset name="menu-options" label="COM_MENUS_ITEM_OPTIONS_LABEL">
+	</fieldset>
+</form>

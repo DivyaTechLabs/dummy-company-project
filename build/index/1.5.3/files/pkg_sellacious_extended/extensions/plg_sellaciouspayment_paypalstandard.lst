@@ -1,0 +1,9 @@
+plugins/sellaciouspayment/paypalstandard/forms/paypalstandard.xml
+plugins/sellaciouspayment/paypalstandard/images/loader.gif
+plugins/sellaciouspayment/paypalstandard/images/logo.png
+plugins/sellaciouspayment/paypalstandard/images/paypalstandard.png
+plugins/sellaciouspayment/paypalstandard/language/en-GB/en-GB.plg_sellaciouspayment_paypalstandard.ini
+plugins/sellaciouspayment/paypalstandard/language/en-GB/en-GB.plg_sellaciouspayment_paypalstandard.sys.ini
+plugins/sellaciouspayment/paypalstandard/layout/paypalstandard.php
+plugins/sellaciouspayment/paypalstandard/paypalstandard.php
+plugins/sellaciouspayment/paypalstandard/paypalstandard.xml

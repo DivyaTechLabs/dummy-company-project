@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="store">
+		<field
+			name="store_name"
+			type="text"
+			label="INSTL_STORE_NAME_LABEL"
+			description="INSTL_STORE_NAME_DESC"
+			id="site_name"
+			class="inputbox"
+			required="true"
+			default="My Awesome Store"
+		/>
+
+		<field
+			name="multi_seller"
+			type="radio"
+			label="INSTL_MULTI_SELLER_LABEL"
+			description="INSTL_MULTI_SELLER_DESC"
+			id="multi_seller"
+			class="btn-group"
+			default="1"
+			filter="uint"
+			required="true"
+		>
+			<option value="1">JENABLED</option>
+			<option value="0">JDISABLED</option>
+		</field>
+
+		<field
+			name="store_email"
+			type="email"
+			label="INSTL_STORE_EMAIL_LABEL"
+			description="INSTL_STORE_EMAIL_DESC"
+			id="store_email"
+			class="inputbox"
+			validate="email"
+			required="true"
+		/>
+
+		<field
+			name="store_phone"
+			type="text"
+			label="INSTL_STORE_PHONE_LABEL"
+			description="INSTL_STORE_PHONE_DESC"
+			id="store_phone"
+			class="inputbox"
+			default="+19999999999"
+		/>
+
+		<field
+			name="store_currency"
+			type="installation.currency"
+			label="INSTL_STORE_CURRENCY_LABEL"
+			description="INSTL_STORE_CURRENCY_DESC"
+			id="store_currency"
+			default="USD"
+		/>
+
+		<field
+			name="store_country"
+			type="installation.country"
+			label="INSTL_STORE_COUNTRY_LABEL"
+			description="INSTL_STORE_COUNTRY_DESC"
+			id="store_country"
+			default="216"
+		/>
+
+		<field
+			name="store_address"
+			type="textarea"
+			label="INSTL_STORE_ADDRESS_LABEL"
+			description="INSTL_STORE_ADDRESS_DESC"
+			id="store_address"
+			class="textarea"
+			rows="4"
+			default="My Awesome Store Address"
+		/>
+	</fieldset>
+
+	<fieldset name="admin">
+		<field
+			name="admin_user"
+			type="text"
+			label="INSTL_ADMIN_USER_LABEL"
+			description="INSTL_ADMIN_USER_DESC"
+			id="admin_user"
+			class="inputbox"
+			required="true"
+			default="admin"
+			validate="installation.username"
+			size="30"
+		/>
+
+		<field
+			name="admin_password"
+			type="password"
+			label="INSTL_ADMIN_PASSWORD_LABEL"
+			description="INSTL_ADMIN_PASSWORD_DESC"
+			id="admin_password"
+			class="inputbox"
+			required="true"
+			filter="raw"
+			autocomplete="new-password"
+			layout="sellacious.form.field.password"
+			strengthmeter="true"
+		/>
+
+		<field
+			name="admin_password2"
+			type="password"
+			label="INSTL_ADMIN_PASSWORD2_LABEL"
+			description="INSTL_ADMIN_PASSWORD2_DESC"
+			id="admin_password2"
+			class="inputbox"
+			required="true"
+			filter="raw"
+			validate="equals"
+			field="admin_password"
+			autocomplete="new-password"
+			layout="sellacious.form.field.password"
+		/>
+	</fieldset>
+</form>

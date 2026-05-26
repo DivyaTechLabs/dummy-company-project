@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="list">
+        <field
+            name="fullordering"
+            type="groupedList"
+            label="JGLOBAL_SORT_BY"
+            description="JGLOBAL_SORT_BY"
+            onchange="this.form.submit();"
+            default="record_id ASC"
+        >
+            <option value="">JGLOBAL_SORT_BY</option>
+            <group name="ASC" label="COM_SELLACIOUS_SORT_ASCENDING">
+                <option value="filename ASC">COM_DISTYMAN_SEO_SITEMAPS_FILTER_ORDERING_OPTION_NAME_ASC</option>
+                <option value="urls_count ASC">COM_DISTYMAN_SEO_SITEMAPS_FILTER_ORDERING_OPTION_URLS_COUNT_ASC</option>
+                <option value="filesize ASC">COM_DISTYMAN_SEO_SITEMAPS_FILTER_ORDERING_OPTION_FILESIZE_ASC</option>
+                <option value="modified_at ASC">COM_DISTYMAN_SEO_SITEMAPS_FILTER_ORDERING_OPTION_MODIFIED_AT_ASC</option>
+            </group>
+            <group name="DESC" label="COM_SELLACIOUS_SORT_DESCENDING">
+                <option value="filename DESC">COM_DISTYMAN_SEO_SITEMAPS_FILTER_ORDERING_OPTION_NAME_DESC</option>
+                <option value="urls_count DESC">COM_DISTYMAN_SEO_SITEMAPS_FILTER_ORDERING_OPTION_URLS_COUNT_DESC</option>
+                <option value="filesize DESC">COM_DISTYMAN_SEO_SITEMAPS_FILTER_ORDERING_OPTION_FILESIZE_DESC</option>
+                <option value="modified_at DESC">COM_DISTYMAN_SEO_SITEMAPS_FILTER_ORDERING_OPTION_MODIFIED_AT_DESC</option>
+            </group>
+        </field>
+        <field
+            name="limit"
+            type="limitbox"
+            label="JGLOBAL_LIMIT"
+            description="JGLOBAL_LIMIT"
+            class="input-mini"
+            default="25"
+            onchange="this.form.submit();"
+        />
+    </fields>
+</form>

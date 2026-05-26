@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="com_sellacious">
+		<fieldset name="com_sellacious_search"
+		          label="COM_SELLACIOUS_CONFIG_FIELDSET_SEARCH_LABEL">
+			<field
+				name="search_keyword_match_product"
+				type="filterableField"
+				label="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_KEYWORD_MATCH_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_KEYWORD_MATCH_DESC"
+				context="product"
+				multiple="true"
+			>
+				<option value="title">COM_SELLACIOUS_SEARCH_FIELD_PRODUCT_TITLE</option>
+				<option value="local_sku">COM_SELLACIOUS_SEARCH_FIELD_PRODUCT_SKU</option>
+				<option value="manufacturer_sku">COM_SELLACIOUS_SEARCH_FIELD_MANUFACTURER_SKU</option>
+				<option value="metakey">COM_SELLACIOUS_SEARCH_FIELD_PRODUCT_META_KEYWORDS</option>
+				<option value="tags">COM_SELLACIOUS_SEARCH_FIELD_PRODUCT_TAGS</option>
+				<option value="product_barcode">COM_SELLACIOUS_SEARCH_FIELD_PRODUCT_BARCODE</option>
+				<option value="variant_title" class="variant-search-keyword">COM_SELLACIOUS_SEARCH_FIELD_VARIANT_TITLE</option>
+				<option value="variant_local_sku" class="variant-search-keyword">COM_SELLACIOUS_SEARCH_FIELD_VARIANT_SKU</option>
+				<option value="variant_tags" class="variant-search-keyword">COM_SELLACIOUS_SEARCH_FIELD_VARIANT_TAGS</option>
+				<option value="variant_barcode" class="variant-search-keyword">COM_SELLACIOUS_SEARCH_FIELD_VARIANT_BARCODE</option>
+			</field>
+			<field
+				name="search_keyword_result"
+				type="list"
+				label="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_KEYWORD_RESULT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_KEYWORD_RESULT_DESC"
+				default="both"
+			>
+				<option value="both">COM_SELLACIOUS_SEARCH_FIELD_RESULT_BOTH</option>
+				<option value="product_only">COM_SELLACIOUS_SEARCH_FIELD_RESULT_PRODUCT_ONLY</option>
+				<option value="variant_only">COM_SELLACIOUS_SEARCH_FIELD_RESULT_VARIANT_ONLY</option>
+				<option value="best_match">COM_SELLACIOUS_SEARCH_FIELD_RESULT_BEST_MATCH</option>
+			</field>
+			<field
+				name="search_partial_word"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_PARTIAL_WORD_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_PARTIAL_WORD_DESC"
+				buttons="no"
+				default="0"
+			>
+				<option value="0">COM_SELLACIOUS_CONFIG_FIELD_SEARCH_PARTIAL_WORD_OPTION_0</option>
+				<option value="1">COM_SELLACIOUS_CONFIG_FIELD_SEARCH_PARTIAL_WORD_OPTION_1</option>
+			</field>
+			<field
+				name="search_keyword_min_chars"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_KEYWORD_MIN_CHARS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_KEYWORD_MIN_CHARS_DESC"
+				default="3"
+				min="1"
+				class="inputbox"
+				showon="search_partial_word:1"
+			>
+			</field>
+			<field
+				name="search_ignore_chars"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_IGNORE_CHARS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_IGNORE_CHARS_DESC"
+				class="inputbox medium-input"
+				default=""
+			/>
+			<field
+				name="search_space_chars"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_SPACE_CHARS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_SEARCH_SPACE_CHARS_DESC"
+				class="inputbox medium-input"
+				default=""
+			/>
+		</fieldset>
+	</fields>
+</form>

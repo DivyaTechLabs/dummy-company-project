@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.2" type="plugin" group="editors" method="upgrade">
+	<name>PLG_EDITORS_CKEDITOR4</name>
+	<version>2.6.2</version>
+	<creationDate>July 17, 2025</creationDate>
+	<author>Izhar Aazmi</author>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<copyright>Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<description>PLG_EDITORS_CKEDITOR4_XML_DESCRIPTION</description>
+
+	<files>
+		<filename plugin="ckeditor4">ckeditor4.php</filename>
+		<folder>language</folder>
+		<folder>tmpl</folder>
+	</files>
+
+	<config>
+		<fields name="params">
+		</fields>
+	</config>
+</extension>

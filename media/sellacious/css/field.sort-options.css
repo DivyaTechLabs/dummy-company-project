@@ -1,0 +1,75 @@
+/**
+ * @version     2.6.2
+ * @package     sellacious
+ *
+ * @copyright   Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.
+ * @license     SPL Sellacious Private License; see https://www.sellacious.com/spl.html
+ * @author      Izhar Aazmi <hello@codeacious.tech> - https://www.codeacious.tech
+ */
+
+.sff-sort-options-container {
+	background: #ffffff;
+	padding-bottom: 10px;
+}
+.sff-sort-options-container p {
+	padding: 5px 10px 0;
+}
+
+ul.sff-sort-options-sortable {
+	display: block;
+	list-style: none;
+	background: #f7f7f7;
+	border: 1px solid #9c9c9c;
+	border-radius: 4px;
+	margin: 1px;
+	padding: 2px 2px 20px;
+	min-height: 60px;
+}
+
+ul.sff-sort-options-sortable > li {
+	display: block;
+	margin: 3px;
+	padding: 4px 8px;
+	border-radius: 4px;
+	border: 1px dashed #9c9c9c;
+	cursor: move;
+	background: #ffffff;
+}
+
+ul.sff-sort-options-sortable > li:hover {
+	background: #ffffe0;
+}
+
+ul.sff-sort-options-sortable > li.active {
+	background: #cccccc;
+}
+
+ul.sff-sort-options-sortable > li.dragging {
+	background: #e0ffff;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+	opacity: 0.5;
+}
+
+.sff-remove-sort-option {
+	color: #dd0000;
+}
+
+.sff-section-field {
+	margin-top: 6px;
+}
+
+.select2-sff-suggest-field .select2-results .select2-disabled {
+	display: none;
+}
+
+.sff-sort-fields ul.sff-sort-options-sortable > li {
+	min-width: 300px;
+}
+
+.sff-sort-fields ul.sff-sort-options-sortable {
+	display: inline-block;
+}
+
+.sff-sort-fields ul.sff-sort-options-sortable:empty {
+	display: none;
+}

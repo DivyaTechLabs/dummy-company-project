@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="com_sellacious">
+		<fieldset name="com_sellacious_log"
+				  label="COM_SELLACIOUS_CONFIG_FIELDSET_LOGS_LABEL">
+			<field
+				name="cache_purge_cron_note"
+				type="Note"
+				label=""
+				description="COM_SELLACIOUS_CONFIG_LOGS_CACHE_LOG_PURGE_CRON_NOTE_DESC"
+				class="alert alert-info"
+			/>
+			<field
+				name="cache_log_retention_period"
+				type="numberAppend"
+				label="COM_SELLACIOUS_CONFIG_LOGS_CACHE_LOG_RETENTION_PERIOD_LABEL"
+				description="COM_SELLACIOUS_CONFIG_LOGS_CACHE_LOG_RETENTION_PERIOD_DESC"
+				class="inputbox medium-input logs_retention_period_input"
+				suffix="days"
+				default="30"
+				append_text="days"
+				min="1"
+				filter="int"
+			/>
+		</fieldset>
+	</fields>
+</form>

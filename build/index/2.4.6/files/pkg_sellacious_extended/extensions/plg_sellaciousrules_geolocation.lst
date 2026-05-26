@@ -1,0 +1,6 @@
+plugins/sellaciousrules/geolocation/forms/geolocation.xml
+plugins/sellaciousrules/geolocation/language/en-GB/en-GB.plg_sellaciousrules_geolocation.ini
+plugins/sellaciousrules/geolocation/language/en-GB/en-GB.plg_sellaciousrules_geolocation.sys.ini
+plugins/sellaciousrules/geolocation/geolocation.php
+media/plg_sellaciousrules_geolocation/js/default.js
+plugins/sellaciousrules/geolocation/geolocation.xml

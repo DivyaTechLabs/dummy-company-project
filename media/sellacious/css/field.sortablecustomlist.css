@@ -1,0 +1,64 @@
+.scl-fields-wrapper {
+    width: 100%;
+    margin-top: 5px;
+}
+.scl-fields-wrapper .row {
+    margin-left: -6px;
+}
+.scl-fields-wrapper .field-header-row,
+.sortable-custom-list-container .scl-field-row {
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+.scl-fields-wrapper .field-row-col {
+    width: 100%;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.scl-field-header .field-header-row {
+    font-weight: bold;
+}
+.scl-fields-wrapper .row.scl-field-row {
+    padding: 5px;
+    margin-left: -13px;
+    transition: all 100ms ease-out;
+}
+.sortable-custom-list-container .sortable-custom-list-dropdown .scl-suggest-field {
+    width: 300px;
+    margin-right: 10px;
+}
+.sortable-custom-list-container .scl-fields-wrapper .drag-icon {
+    float: left;
+    width: 20px;
+    text-align: center;
+    padding-right: 5px;
+    margin-top: 5px;
+    cursor: all-scroll;
+}
+.sortable-custom-list-container .scl-fields-wrapper .scl-field-name .field-name-input {
+    width: 90%;
+}
+.sortable-custom-list-container .vs__selected-options {
+    overflow: hidden;
+    flex-wrap: nowrap;
+}
+.sortable-custom-list-container .scl-fields-wrapper .field-list-select {
+    float: left;
+    width: 65%;
+    margin-right: 8px;
+}
+.sortable-custom-list-container .scl-fields-wrapper .field-name-input.field-text {
+    float: left;
+    width: 65%;
+    margin-right: 8px;
+}
+.sortable-custom-list-container .sortable-custom-list-draggable,
+.sortable-custom-list-container .scl-preview {
+    width: 50%;
+    float: left;
+    margin-bottom: 15px;
+}
+.sortable-custom-list-container .scl-preview h3.scl-preview-header {
+    margin-top: 0;
+}

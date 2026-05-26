@@ -1,0 +1,36 @@
+<form>
+	<field
+		name="category"
+		type="categoryautocomplete"
+		ajax_url="index.php?option=com_sellacious&amp;task=category.autoComplete&amp;format=json"
+		info_url="index.php?option=com_sellacious&amp;task=category.getInfoAjax&amp;format=json"
+		label="MOD_SELLACIOUS_CATEGORIES_CATEGORY_LABEL"
+		description="MOD_SELLACIOUS_CATEGORIES_CATEGORY_DESC"
+		group="product/physical;product/electronic"
+		class="input-large"
+		multiple="false"
+		show_all="true"
+		translate="true"
+		limit="20"
+		hideon="display_layout:collage"
+		default=""
+	/>
+	<field
+		name="cat_image"
+		type="media"
+		label="MOD_SELLACIOUS_CATEGORIES_IMAGE_LABEL"
+		description="MOD_SELLACIOUS_CATEGORIES_IMAGE_DESC"
+	/>
+	<field
+		name="cat_name"
+		type="text"
+		label="MOD_SELLACIOUS_CATEGORIES_NAME_LABEL"
+		description="MOD_SELLACIOUS_CATEGORIES_NAME_DESC"
+	/>
+	<field
+		name="starting_price"
+		type="text"
+		label="MOD_SELLACIOUS_CATEGORIES_STARTING_PRICE_TITLE"
+		description="MOD_SELLACIOUS_CATEGORIES_STARTING_PRICE_DESC"
+	/>
+</form>

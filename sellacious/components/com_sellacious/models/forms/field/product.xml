@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="params" label="COM_SELLACIOUS_FIELDSET_ADDITIONAL">
+			<field
+				name="fieldgroup_display"
+				type="fieldgroup"
+				label="COM_SELLACIOUS_FIELD_OPTIONS_FIELDGROUP_DISPLAY"
+			/>
+			<field
+				name="value_prefix"
+				type="text"
+				label="COM_SELLACIOUS_FIELD_OPTIONS_VALUE_PREFIX_LABEL"
+				description="COM_SELLACIOUS_FIELD_OPTIONS_VALUE_PREFIX_DESC"
+				default=""
+				class="inputbox tiny-input"
+			/>
+			<field
+				name="value_suffix"
+				type="text"
+				label="COM_SELLACIOUS_FIELD_OPTIONS_VALUE_SUFFIX_LABEL"
+				description="COM_SELLACIOUS_FIELD_OPTIONS_VALUE_SUFFIX_DESC"
+				default=""
+				class="inputbox tiny-input"
+			/>
+		</fieldset>
+	</fields>
+</form>

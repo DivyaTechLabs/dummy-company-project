@@ -1,0 +1,10 @@
+modules/mod_sellacious_categories/mod_sellacious_categories.php
+modules/mod_sellacious_categories/helper.php
+modules/mod_sellacious_categories/language/en-GB/en-GB.mod_sellacious_categories.ini
+modules/mod_sellacious_categories/language/en-GB/en-GB.mod_sellacious_categories.sys.ini
+modules/mod_sellacious_categories/tmpl/style1.php
+modules/mod_sellacious_categories/tmpl/style2.php
+modules/mod_sellacious_categories/tmpl/style3.php
+modules/mod_sellacious_categories/tmpl/style4.php
+media/mod_sellacious_categories/css/style.css
+modules/mod_sellacious_categories/mod_sellacious_categories.xml

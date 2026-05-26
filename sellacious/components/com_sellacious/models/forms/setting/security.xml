@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset
+		name="view_security_users"
+		label="COM_SELLACIOUS_SETTING_FIELDSET_VIEW_SECURITY_USERS_LABEL">
+		<fields name="users">
+			<field
+				name="allow_user_login"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_ALLOW_USER_LOGIN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_ALLOW_USER_LOGIN_DESC"
+				default="1"
+			/>
+			<field
+				name="users_allowed_login"
+				label="COM_SELLACIOUS_CONFIG_FIELD_USERS_ALLOWED_LOGIN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_USERS_ALLOWED_LOGIN_DESC"
+				type="userautocomplete"
+				ajax_url="index.php?option=com_sellacious&amp;task=user.autoComplete&amp;format=json"
+				info_url="index.php?option=com_sellacious&amp;task=user.getInfoAjax&amp;format=json"
+				default=""
+				group="seller,client,staff"
+				skip_superusers="true"
+				class="w60p"
+				multiple="true"
+				limit="20"
+				showon="allow_user_login:0"
+			/>
+			<field
+				name="allow_user_registration"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_ALLOW_USER_REGISTRATION_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_ALLOW_USER_REGISTRATION_DESC"
+				default="1"
+			/>
+			<field
+				name="registration_url"
+				type="url"
+				label="COM_SELLACIOUS_CONFIG_FIELD_REGISTRATION_URL_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_REGISTRATION_URL_DESC"
+				filter="url"
+				validate="url"
+				size="50"
+				class="inputbox"
+				showon="allow_user_registration:0"
+			/>
+			<field
+				name="domains"
+				type="subform"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DOMAINS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DOMAINS_DESC"
+				multiple="true"
+				layout="joomla.form.field.subform.repeatable-table"
+				formsource="setting/security/config_domain"
+				buttons="add,remove"
+			/>
+		</fields>
+	</fieldset>
+	<fieldset
+		name="view_security_captcha"
+		label="COM_SELLACIOUS_SETTING_FIELDSET_VIEW_SECURITY_CAPTCHA_LABEL">
+		<fields name="captcha">
+			<field
+				name="display_captcha"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_SECURITY_DISPLAY_CAPTCHA_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_SECURITY_DISPLAY_CAPTCHA_DESC"
+				default="0"
+			/>
+			<fields name="recaptcha_invisible">
+				<field
+					type="fieldgroup"
+					label="COM_SELLACIOUS_CONFIG_FIELDSET_RECAPTCHA_INVISIBLE_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELDSET_RECAPTCHA_INVISIBLE_DESC"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="display_on_all"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_INVISIBLE_DISPLAY_ON_ALL_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_INVISIBLE_DISPLAY_ON_ALL_DESC"
+					default="0"
+					showon="captcha.display_captcha:1"
+					onchange="this.form.submit();"
+				/>
+				<field
+					name="recaptcha_invisible_disabled_note"
+					type="note"
+					label="COM_SELLACIOUS_CONFIG_FIELDSET_RECAPTCHA_INVISIBLE_DISABLED_NOTE_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELDSET_RECAPTCHA_INVISIBLE_DISABLED_NOTE_DESC"
+					class="alert alert-warning"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="public_key"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_INVISIBLE_PUBLIC_KEY_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_INVISIBLE_PUBLIC_KEY_DESC"
+					default=""
+					filter="string"
+					class="inputbox w60p"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="private_key"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_INVISIBLE_PRIVATE_KEY_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_INVISIBLE_PRIVATE_KEY_DESC"
+					default=""
+					filter="string"
+					class="inputbox w60p"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="recaptcha_invisible_on_forms"
+					type="list"
+					label="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_INVISIBLE_ON_FORMS_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_INVISIBLE_ON_FORMS_DESC"
+					showon="captcha.display_captcha:1"
+					multiple="true"
+					class="w60p"
+				>
+					<option value="mod_sellacious_login">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_MOD_SELLACIOUS_LOGIN</option>
+					<option value="client_register">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_CLIENT_REGISTER</option>
+					<option value="seller_register">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_SELLER_REGISTER</option>
+					<option value="question">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_QUESTION</option>
+					<option value="review">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_REVIEW</option>
+					<option value="cart_login">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_CART_LOGIN</option>
+					<option value="cart_register">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_CART_REGISTER</option>
+				</field>
+			</fields>
+			<fields name="recaptcha">
+				<field
+					type="fieldgroup"
+					label="COM_SELLACIOUS_CONFIG_FIELDSET_RECAPTCHA_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELDSET_RECAPTCHA_DESC"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="recaptcha_disabled_note"
+					type="note"
+					label="COM_SELLACIOUS_CONFIG_FIELDSET_RECAPTCHA_DISABLED_NOTE_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELDSET_RECAPTCHA_DISABLED_NOTE_DESC"
+					class="alert alert-warning"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="public_key"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_PUBLIC_KEY_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_PUBLIC_KEY_DESC"
+					default=""
+					filter="string"
+					class="inputbox w60p"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="private_key"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_PRIVATE_KEY_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_PRIVATE_KEY_DESC"
+					default=""
+					filter="string"
+					class="inputbox w60p"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="recaptcha_on_forms"
+					type="list"
+					label="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_ON_FORMS_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_RECAPTCHA_ON_FORMS_DESC"
+					showon="captcha.display_captcha:1"
+					multiple="true"
+					class="w60p"
+				>
+					<option value="mod_sellacious_login">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_MOD_SELLACIOUS_LOGIN</option>
+					<option value="client_register">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_CLIENT_REGISTER</option>
+					<option value="seller_register">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_SELLER_REGISTER</option>
+					<option value="question">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_QUESTION</option>
+					<option value="review">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_REVIEW</option>
+					<option value="cart_login">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_CART_LOGIN</option>
+					<option value="cart_register">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_CART_REGISTER</option>
+				</field>
+			</fields>
+		</fields>
+	</fieldset>
+	<fieldset
+		name="view_security_templates"
+		label="COM_SELLACIOUS_SETTING_FIELDSET_VIEW_SECURITY_TEMPLATES_LABEL">
+		<!-- Config copied from com_templates -->
+		<fields name="com_templates">
+			<field
+				name="template_positions_display"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_TEMPLATE_POSITIONS_DISPLAY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_TEMPLATE_POSITIONS_DISPLAY_DESC"
+				default="0"
+			/>
+		</fields>
+		<!-- Config outside com_templates -->
+		<fields name="templates">
+			<field
+				name="template_preview"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_TEMPLATE_PREVIEW_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_TEMPLATE_PREVIEW_DESC"
+				default="0"
+			/>
+		</fields>
+	</fieldset>
+</form>

@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<elementtable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xmlns="urn:joomla.org"
+              xsi:schemaLocation="urn:joomla.org metatagtable.xsd">
+	<context>product</context>
+	<options>
+		<option value="shop_name" label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PAGE_OPTION_SHOP_NAME"
+		        example="com_sellacious.shop_name"/>
+		<option value="product_title" example="Dell Inspiron 15"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_PRODUCT_TITLE"/>
+		<option value="product_sku" example="DRF1456GH78"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_PRODUCT_SKU"/>
+		<option value="manufacturer_name" example="Dell Inc."
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_MANUFACTURER_NAME"/>
+		<option value="category" example="Dell"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_CATEGORY"/>
+		<option value="parent_category" example="Laptops"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_PARENT_CATEGORY"/>
+		<option value="root_category" example="Computers and Accessories"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_ROOT_CATEGORY"/>
+		<option value="category_path" example="Computers and Accessories|Laptops|Dell"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_CATEGORY_PATH"/>
+		<option value="actual_stock" example="1560"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_ACTUAL_STOCK"/>
+		<option value="virtual_stock" example="1231231231"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_VIRTUAL_STOCK"/>
+		<option value="instock_status" example="In Stock"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_INSTOCK_STATUS"/>
+		<option value="outofstock_status" example="Out of Stock"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_OUTOFSTOCK_STATUS"/>
+		<option value="short_desc" example="This is an example."
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PRODUCT_PAGE_OPTION_SHORT_DESC"/>
+	</options>
+</elementtable>

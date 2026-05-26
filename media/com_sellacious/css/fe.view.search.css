@@ -1,0 +1,8 @@
+.ctech-wrapper .ctech-form-group .ctech-form-control.search-box {
+    width: calc(100% - 120px);
+    float: left;
+    height: 38px;
+}
+.search-btn {
+    float: left;
+}

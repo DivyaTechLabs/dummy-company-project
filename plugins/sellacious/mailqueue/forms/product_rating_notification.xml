@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="basic" label="PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_FIELDSET_TAB_BASIC">
+		<fields name="params">
+			<field
+				name="days"
+				type="tagsInputText"
+				filter="string"
+				label="PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_ACTIVATION_DAYS_LABEL"
+				description="PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_ACTIVATION_DAYS_DESC"
+				class="inputbox"
+			/>
+		</fields>
+	</fieldset>
+</form>

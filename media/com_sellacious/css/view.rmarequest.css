@@ -1,0 +1,23 @@
+.rma-item-box {
+    border: 1px solid #eeeeee;
+    padding: 14px 21px;
+    margin: 0 10px;
+}
+table.rma-request-form-table > * > tr > td, table.rma-request-form-table > * > tr:hover > td {
+    background: #ffffff !important;
+    padding: 3px;
+}
+.response_title {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 16px;
+}
+.rma-request-form-table .order_item_cancellation {
+    color: red;
+}
+.rma-request-form-table table tr td ul {
+    margin: 0;
+}
+table.rma-request-details ul {
+    margin-bottom: 0;
+}

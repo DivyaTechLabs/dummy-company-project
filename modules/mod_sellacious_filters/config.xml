@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="com_sellacious">
+		<fields name="sellacious_filters">
+			<fieldset name="mod_sellacious_filters" label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELDSET_FILTER_OPTIONS_LABEL">
+				<field
+					name="sections"
+					type="sellacious.sortOptions"
+					label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_LABEL"
+					description="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_DESC"
+				>
+					<column name="enabled" label="JENABLED">
+						<option value="search">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_SEARCH_LABEL</option>
+						<option value="seller">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_STORE_NAME_LABEL</option>
+						<option value="manufacturer">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_MANUFACTURER_NAME_LABEL</option>
+						<option value="category">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_CATEGORY_LABEL</option>
+
+						<option value="attributes">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_ATTRIBUTES_LABEL</option>
+						<option value="core_attributes">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_CORE_ATTRIBUTES_LABEL</option>
+						<option value="variant_attributes">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_VARIANT_ATTRIBUTES_LABEL</option>
+						<option value="global_attributes">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_GLOBAL_ATTRIBUTES_LABEL</option>
+
+						<option value="free_shipping">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_FREE_SHIPPING_LABEL</option>
+						<option value="price">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_PRICE_LABEL</option>
+						<option value="item_condition">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_ITEM_CONDITION_LABEL</option>
+						<option value="stock">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_STOCK_LABEL</option>
+						<option value="special_category">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_SPECIAL_CATEGORY_LABEL</option>
+						<option value="shippable_location">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_FILTER_SECTIONS_SHIPPABLE_LOCATION_LABEL</option>
+					</column>
+					<column name="disabled" label="JDISABLED">
+					</column>
+				</field>
+				<field
+					name="categories_levels"
+					type="number"
+					label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_CATEGORIES_LEVELS_LABEL"
+					description="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_CATEGORIES_LEVELS_DESC"
+					min="1"
+					default="2"
+					class="inputbox"
+				/>
+				<field
+					name="categories_limit"
+					type="number"
+					label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_CATEGORIES_LIMIT_LABEL"
+					description="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_CATEGORIES_LIMIT_DESC"
+					min="1"
+					default="10"
+					class="inputbox"
+				/>
+				<field
+					name="special_categories_limit"
+					type="number"
+					label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_SPECIAL_CATEGORIES_LIMIT_LABEL"
+					description="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_SPECIAL_CATEGORIES_LIMIT_DESC"
+					min="1"
+					default="10"
+					class="inputbox"
+				/>
+				<field
+					name="shop_name_limit"
+					type="number"
+					label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_SHOP_NAME_LIMIT_LABEL"
+					description="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_SHOP_NAME_LIMIT_DESC"
+					min="1"
+					default="10"
+					class="inputbox"
+				/>
+				<field
+					name="manufacturer_limit"
+					type="number"
+					label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_MANUFACTURER_LIMIT_LABEL"
+					description="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_MANUFACTURER_LIMIT_DESC"
+					min="1"
+					default="10"
+					class="inputbox"
+				/>
+				<field
+					name="attribute_choice_limit"
+					type="number"
+					label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_ATTRIBUTE_CHOICE_LIMIT_LABEL"
+					description="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_ATTRIBUTE_CHOICE_LIMIT_DESC"
+					min="1"
+					default="10"
+					class="inputbox"
+				/>
+				<field
+					name="collapse_attribute"
+					type="radioswitch"
+					label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_COLLAPSE_ATTRIBUTE_LABEL"
+					description="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_COLLAPSE_ATTRIBUTE_DESC"
+				/>
+				<field
+					name="location_search_in"
+					type="checkboxes"
+					label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_LOCATION_SEARCH_IN_LABEL"
+					description="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_LOCATION_SEARCH_IN_DESC"
+					default="country"
+				>
+					<option value="country">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_LOCATION_CUSTOM_SEARCH_IN_COUNTRY</option>
+					<option value="state">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_LOCATION_CUSTOM_SEARCH_IN_STATE</option>
+					<option value="district">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_LOCATION_CUSTOM_SEARCH_IN_DISTRICT</option>
+					<option value="zip">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_LOCATION_CUSTOM_SEARCH_IN_ZIP</option>
+				</field>
+
+				<!--
+				<field
+					name="store_location_custom_search_in"
+					type="checkboxes"
+					label="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_STORE_LOCATION_CUSTOM_SEARCH_IN_LABEL"
+					description="MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_STORE_LOCATION_CUSTOM_SEARCH_IN_DESC"
+					default="country"
+				>
+					<option value="country">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_STORE_LOCATION_CUSTOM_SEARCH_IN_COUNTRY</option>
+					<option value="state">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_STORE_LOCATION_CUSTOM_SEARCH_IN_STATE</option>
+					<option value="city">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_STORE_LOCATION_CUSTOM_SEARCH_IN_CITY</option>
+					<option value="zip">MOD_SELLACIOUS_FILTERS_CONFIG_FIELD_STORE_LOCATION_CUSTOM_SEARCH_IN_ZIP</option>
+				</field>
+				-->
+			</fieldset>
+		</fields>
+	</fields>
+</form>

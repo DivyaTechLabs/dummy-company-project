@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension version="3.0" type="file" method="upgrade">
+	<name>files_sellacious</name>
+	<author>Izhar Aazmi</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<description><![CDATA[
+		<div class='alert alert-info'><h1>Sellacious Backoffice</h1>
+			<p style='font-weight: normal;'>
+			The sellacious backoffice is where you can manage the shop, products, sellers and all related settings.<br/>
+			By default the <b>Backoffice</b> is installed at http://example.com<b>/sellacious</b>.
+			However, you can always rename this directory under your Joomla site root. <br/>
+			<b>Important:</b> After you rename the backoffice directory you must open and login to the backoffice using the new name.
+			Unless you do this, all other parts of the website may be non-functional.<br/>
+			For more help write us at: <em>support@sellacious.com</em>
+			</p>
+		</div>
+	]]></description>
+	<scriptfile>installer.php</scriptfile>
+	<fileset>
+		<files folder="sellacious/cache" target="sellacious/cache">
+			<filename>index.html</filename>
+		</files>
+		<files folder="sellacious/cli" target="sellacious/cli">
+			<folder>database</folder>
+			<folder>bulk_actions</folder>
+			<filename>application.php</filename>
+			<filename>cli.php</filename>
+			<filename>controller.php</filename>
+			<filename>sellacious_fields_cache.php</filename>
+			<filename>sellacious_cache.php</filename>
+			<filename>sellacious_jcache.php</filename>
+			<filename>sellacious_confirm_payment.php</filename>
+			<filename>sellacious_indexer.php</filename>
+			<filename>sellacious_logs_cleaner.php</filename>
+			<filename>sellacious_log_stats.php</filename>
+		</files>
+		<files folder="sellacious/components" target="sellacious/components">
+			<folder>com_ajax</folder>
+			<folder>com_languages</folder>
+			<folder>com_login</folder>
+			<folder>com_menus</folder>
+			<folder>com_sellacious</folder>
+		</files>
+		<files folder="sellacious/language" target="sellacious/language">
+			<folder>en-GB</folder>
+		</files>
+		<files folder="sellacious/modules" target="sellacious/modules">
+			<folder>mod_breadcrumbs</folder>
+			<folder>mod_custom</folder>
+			<folder>mod_footer</folder>
+			<folder>mod_login</folder>
+			<folder>mod_smartymenu</folder>
+			<folder>mod_title</folder>
+			<folder>mod_toolbar</folder>
+		</files>
+		<files folder="sellacious/templates" target="sellacious/templates">
+			<folder>sellacious</folder>
+			<folder>system</folder>
+		</files>
+		<files folder="sellacious" target="sellacious">
+			<folder>includes</folder>
+			<folder>libraries</folder>
+			<folder>schema</folder>
+			<filename>access.xml</filename>
+			<filename>index.php</filename>
+			<filename>menu.xml</filename>
+			<filename>dashboard-menu.xml</filename>
+			<filename>sellacious.xml</filename>
+		</files>
+		<files folder="images" target="images/com_sellacious">
+			<folder>config</folder>
+			<filename>index.html</filename>
+		</files>
+		<files folder="media" target="media">
+			<folder>com_languages</folder>
+			<folder>sellacious</folder>
+		</files>
+		<files folder="layouts" target="layouts">
+			<folder>sellacious</folder>
+		</files>
+	</fileset>
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.files_sellacious.ini</language>
+		<language tag="en-GB">en-GB/en-GB.files_sellacious.sys.ini</language>
+	</languages>
+	<updateservers>
+		<server type="extension" name="Sellacious Updates - files_sellacious">https://www.sellacious.com/release/updates/v1.6/files_sellacious.xml</server>
+	</updateservers>
+</extension>

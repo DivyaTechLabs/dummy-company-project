@@ -1,0 +1,12 @@
+modules/mod_sellacious_finder/mod_sellacious_finder.php
+modules/mod_sellacious_finder/language/en-GB/en-GB.mod_sellacious_finder.ini
+modules/mod_sellacious_finder/language/en-GB/en-GB.mod_sellacious_finder.sys.ini
+modules/mod_sellacious_finder/language/index.html
+modules/mod_sellacious_finder/tmpl/default.php
+modules/mod_sellacious_finder/tmpl/dropdown.php
+modules/mod_sellacious_finder/tmpl/overlay.php
+media/mod_sellacious_finder/css/default.css
+media/mod_sellacious_finder/css/dropdown.css
+media/mod_sellacious_finder/css/overlay.css
+media/mod_sellacious_finder/css/template.css
+modules/mod_sellacious_finder/mod_sellacious_finder.xml

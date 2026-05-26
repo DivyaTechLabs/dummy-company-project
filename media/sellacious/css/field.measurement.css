@@ -1,0 +1,22 @@
+.measurement-wrapper .v-select {
+	margin-left: 100px;
+	width: 180px;
+}
+
+.measurement-wrapper .v-select .vs__dropdown-toggle {
+	padding-bottom: 1px;
+	border-radius: 0 2px 2px 0;
+	background: #ffffff;
+	border: 1px solid #e2e5ec;
+}
+
+.measurement-wrapper .v-select .vs__dropdown-toggle .vs__clear,
+.measurement-wrapper .v-select .vs__dropdown-toggle .vs__open-indicator {
+	transform: scale(0.75);
+}
+
+/* Below is a hack to avoid showing selected value and clear/chevron icon */
+.measurement-wrapper .v-select .vs__clear {
+	display: none;
+}
+

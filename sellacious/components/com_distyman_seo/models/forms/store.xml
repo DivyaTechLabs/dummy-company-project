@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="seller" label="COM_DISTYMAN_SEO_PROFILE_FIELDSET_SELLER">
+		<fields name="seller">
+			<fields name="params">
+				<field
+					type="fieldgroup"
+					name="googlemarkup"
+					label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_SEO_GOOGLEMARKUP_LABEL"
+				/>
+				<field
+					name="add_store_google_markup"
+					type="radio"
+					label="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_STORE_GOOGLE_MARKUP_LABEL"
+					description="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_STORE_GOOGLE_MARKUP_DESC"
+					class="btn-group btn-group-yesno"
+					default="0"
+				>
+					<option value="-1">COM_SELLACIOUS_FIELD_FIELD_GLOBAL_LABEL</option>
+					<option value="1">JENABLED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+			</fields>
+		</fields>
+	</fieldset>
+</form>

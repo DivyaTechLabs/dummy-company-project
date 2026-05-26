@@ -1,0 +1,84 @@
+.onoffswitch.onoffswitch-required {
+	width: 85px;
+}
+
+.onoffswitch-required .onoffswitch-inner:before,
+.onoffswitch-required .onoffswitch-inner:after {
+	padding: 0 5px;
+}
+
+.onoffswitch.onoffswitch-filterable {
+	width: 95px;
+}
+
+.onoffswitch-filterable .onoffswitch-inner:before,
+.onoffswitch-filterable .onoffswitch-inner:after {
+	padding: 0 5px;
+}
+
+.onoffswitch.onoffswitch-global {
+	width: 55px;
+}
+
+.onoffswitch.onoffswitch-unique {
+	width: 75px;
+}
+
+.is_protected {
+	cursor: pointer;
+	background-color: #3276b1;
+	color: #fff;
+	padding: 2px 4px;
+	border-radius: 3px;
+}
+
+.field-param {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	display: block;
+	max-width: 150px;
+}
+
+/* Connected categories tooltip */
+.assigned_categories, .assigned_categories:hover, .assigned_categories:visited, .assigned_categories:active, .assigned_categories:focus {
+	text-decoration: none;
+}
+
+.assigned_categories_tip.tooltip.fade.right.in {
+	opacity: 1;
+	padding: 0;
+	margin-left: 12px;
+	box-shadow: 0 6px 12px rgba(0,0,0,.175);
+	-webkit-box-shadow: 0 6px 12px rgba(0,0,0,.175);
+	-moz-box-shadow: 0 6px 12px rgba(0,0,0,.175);
+	-o-box-shadow: 0 6px 12px rgba(0,0,0,.175);
+}
+
+.assigned_categories_tip.tooltip .tooltip-inner {
+	max-width: max-content;
+	background-color: #fff;
+	color: #333;
+	font-size: 14px;
+	padding: 0;
+}
+
+.assigned_categories_tip.tooltip .tooltip-inner .table tbody tr td {
+	text-align: left;
+}
+
+.assigned_categories_tip.tooltip .tooltip-inner table.table thead tr th {
+	border: 1px solid #ddd;
+	padding: 6px;
+	font-size: 14px;
+}
+
+.assigned_categories_tip.tooltip .tooltip-inner table.table tbody tr td {
+	border: 1px solid #ddd;
+	padding: 6px;
+}
+
+.assigned_categories_tip .view_more {
+	padding: 10px;
+	color: #3276b1;
+}

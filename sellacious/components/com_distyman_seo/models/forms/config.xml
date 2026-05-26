@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="general" label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_GENERAL_LABEL">
+        <fields name="seo">
+            <fields name="basic">
+                <field
+                    name="website_environment"
+                    type="radio"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_WEBSITE_ENVIRONMENT_LABEL"
+                    class="btn-group btn-group-yesno seo-env-change"
+                    default="production"
+                >
+                    <option value="staging">COM_DISTYMAN_SEO_CONFIG_WEBSITE_ENVIRONMENT_STAGING</option>
+                    <option value="production">COM_DISTYMAN_SEO_CONFIG_WEBSITE_ENVIRONMENT_PRODUCTION</option>
+                </field>
+            </fields>
+        </fields>
+        <fields name="jconfig">
+            <field
+                name="sef"
+                type="radioswitch"
+                label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEF_URL_LABEL"
+                description="COM_DISTYMAN_SEO_CONFIG_FIELD_SEF_URL_DESC"
+                class="btn-group btn-group-yesno"
+                default="1"
+                filter="integer"
+            >
+            </field>
+
+            <field
+                name="sef_rewrite"
+                type="radioswitch"
+                label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEF_REWRITE_LABEL"
+                description="COM_DISTYMAN_SEO_CONFIG_FIELD_SEF_REWRITE_DESC"
+                class="btn-group btn-group-yesno"
+                default="0"
+                filter="integer"
+                showon="sef:1"
+            >
+            </field>
+
+            <field
+                name="sef_suffix"
+                type="radioswitch"
+                label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEF_SUFFIX_LABEL"
+                description="COM_DISTYMAN_SEO_CONFIG_FIELD_SEF_SUFFIX_DESC"
+                class="btn-group btn-group-yesno"
+                default="0"
+                filter="integer"
+                showon="sef:1"
+            >
+            </field>
+
+            <field
+                name="unicodeslugs"
+                type="radioswitch"
+                label="COM_DISTYMAN_SEO_CONFIG_FIELD_UNICODESLUGS_LABEL"
+                description="COM_DISTYMAN_SEO_CONFIG_FIELD_UNICODESLUGS_DESC"
+                class="btn-group btn-group-yesno"
+                default="0"
+                filter="integer"
+                showon="sef:1"
+            >
+            </field>
+
+            <field
+                name="sitename_pagetitles"
+                type="list"
+                label="COM_DISTYMAN_SEO_CONFIG_FIELD_SITENAME_PAGETITLES_LABEL"
+                description="COM_DISTYMAN_SEO_CONFIG_FIELD_SITENAME_PAGETITLES_DESC"
+                default="0"
+                filter="integer"
+                class="tiny-input"
+            >
+                <option value="2">COM_DISTYMAN_SEO_CONFIG_FIELD_VALUE_AFTER</option>
+                <option value="1">COM_DISTYMAN_SEO_CONFIG_FIELD_VALUE_BEFORE</option>
+                <option value="0">JNO</option>
+            </field>
+        </fields>
+        <fields name="seo">
+            <fields name="analytics">
+                <field
+                    name="google_analytics"
+                    type="radio"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_GOOGLE_ANALYTICS_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_GOOGLE_ANALYTICS_DESC"
+                    class="btn-group btn-group-yesno"
+                    default="1"
+                >
+                    <option value="1">COM_DISTYMAN_SEO_CONFIG_CODE</option>
+                    <option value="2">COM_DISTYMAN_SEO_CONFIG_SCRIPT</option>
+                </field>
+                <field
+                    name="ga_code"
+                    type="text"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_GA_CODE_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_GA_CODE_DESC"
+                    class="inputbox medium-input"
+                    showon="google_analytics:1"
+                />
+                <field
+                    name="ga_script"
+                    type="textarea"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_GA_SCRIPT_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_GA_SCRIPT_DESC"
+                    filter="raw"
+                    cols="60"
+                    rows="10"
+                    showon="google_analytics:2"
+                />
+                <field
+                    name="facebook_pixel"
+                    type="radio"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_FACEBOOK_PIXEL_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_FACEBOOK_PIXEL_DESC"
+                    class="btn-group btn-group-yesno"
+                    default="1"
+                >
+                    <option value="1">COM_DISTYMAN_SEO_CONFIG_CODE</option>
+                    <option value="2">COM_DISTYMAN_SEO_CONFIG_SCRIPT</option>
+                </field>
+                <field
+                    name="fb_pixel_code"
+                    type="text"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_FB_PIXEL_CODE_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_FB_PIXEL_CODE_DESC"
+                    class="inputbox medium-input"
+                    showon="facebook_pixel:1"
+                />
+                <field
+                    name="fb_pixel_script"
+                    type="textarea"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_FB_PIXEL_SCRIPT_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_FB_PIXEL_SCRIPT_DESC"
+                    filter="raw"
+                    cols="60"
+                    rows="10"
+                    showon="facebook_pixel:2"
+                />
+                <field
+                    name="order_success_script"
+                    type="textarea"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_ORDER_SUCCESS_SCRIPT_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_ORDER_SUCCESS_SCRIPT_DESC"
+                    filter="raw"
+                    cols="60"
+                    rows="10"
+                />
+                <field
+                    name="order_failure_script"
+                    type="textarea"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_ORDER_FAILURE_SCRIPT_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_ORDER_FAILURE_SCRIPT_DESC"
+                    filter="raw"
+                    cols="60"
+                    rows="10"
+                />
+                <field
+                    name="misc_script"
+                    type="textarea"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_MISC_SCRIPT_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_MISC_SCRIPT_DESC"
+                    filter="raw"
+                    cols="40"
+                    rows="10"
+                />
+            </fields>
+            <fields name="nofollow">
+                <field
+                    type="fieldgroup"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_SEO_NOFOLLOW_LABEL"
+                />
+                <field
+                    name="disallow_products_links"
+                    type="radioswitch"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_DISALLOW_PRODUCTS_LINKS_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_DISALLOW_PRODUCTS_LINKS_DESC"
+                    class="btn-group btn-group-yesno"
+                    default="0"
+                />
+                <field
+                    name="disallow_categories_links_levels"
+                    type="numberlist"
+                    multiple="true"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_DISALLOW_CATEGORIES_LINKS_LEVELS_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_DISALLOW_CATEGORIES_LINKS_LEVELS_DESC"
+                    class="inputbox tiny-input"
+                    start="1"
+                    prefix="Level "
+                    default=""
+                />
+            </fields>
+            <fields name="sitemaps">
+                <field
+                    type="fieldgroup"
+                    label="Sitemaps"
+                />
+                <field
+                    name="enable_sitemap"
+                    type="radioswitch"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_ENABLE_SITEMAP_GENERATION_LABEL"
+                    class="btn-group btn-group-yesno"
+                    default="1"
+                    filter="integer"
+                >
+                </field>
+
+                <field
+                    name="page_types"
+                    type="distymanseo.lockedlist"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_SELECT_PAGE_TYPES_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_SELECT_PAGE_TYPES_DESC"
+                    multiple="true"
+                    showon="enable_sitemap:1"
+                    default='["homepage", "static_pages", "search_page", "all_manufacturers", "all_categories", "manufacturer", "category", "product", "variant"]'
+                >
+                    <option value="homepage" locked="locked">Home Page</option>
+                    <option value="static_pages" locked="locked">static Page</option>
+                    <option value="search_page" locked="locked">search Page</option>
+                    <option value="all_manufacturers" locked="locked">All Manufacturers</option>
+                    <option value="all_categories" locked="locked">All Categories</option>
+                    <option value="manufacturer" locked="locked">Manufacturer</option>
+                    <option value="category" locked="locked">Category</option>
+                    <option value="product" locked="locked">Product Page</option>
+                    <option value="variant" locked="locked">Variant Page</option>
+                </field>
+                <field
+                    name="max_urls_per_file"
+                    type="list"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_MAX_URLS_PER_FILE_LABEL"
+                    description=""
+                    showon="enable_sitemap:1"
+                    default='5000'
+                >
+                    <option value="1000">1000</option>
+                    <option value="5000">5000</option>
+                    <option value="10000">10000</option>
+                    <option value="15000">15000</option>
+                    <option value="20000">20000</option>
+                    <option value="25000">25000</option>
+                    <option value="50000">50000</option>
+                </field>
+            </fields>
+            <fields name="googlemarkup">
+                <field
+                    type="fieldgroup"
+                    name="googlemarkup"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_SEO_GOOGLEMARKUP_LABEL"
+                />
+                <field
+                    name="product"
+                    type="radioswitch"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_PRODUCT_GOOGLE_MARKUP_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_PRODUCT_GOOGLE_MARKUP_DESC"
+                    class="btn-group btn-group-yesno"
+                    default="1"
+                />
+                <field
+                    name="products"
+                    type="radioswitch"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_PRODUCTS_GOOGLE_MARKUP_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_PRODUCTS_GOOGLE_MARKUP_DESC"
+                    class="btn-group btn-group-yesno"
+                    default="1"
+                />
+                <field
+                    name="store"
+                    type="radioswitch"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_STORE_GOOGLE_MARKUP_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_STORE_GOOGLE_MARKUP_DESC"
+                    class="btn-group btn-group-yesno"
+                    default="0"
+                />
+                <field
+                    name="website"
+                    type="radioswitch"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_WEBSITE_GOOGLE_MARKUP_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_WEBSITE_GOOGLE_MARKUP_DESC"
+                    class="btn-group btn-group-yesno"
+                    default="1"
+                />
+                <field
+                    name="organization"
+                    type="radioswitch"
+                    label="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_ORG_GOOGLE_MARKUP_LABEL"
+                    description="COM_DISTYMAN_SEO_CONFIG_FIELD_ADD_ORG_GOOGLE_MARKUP_DESC"
+                    class="btn-group btn-group-yesno"
+                    default="1"
+                />
+            </fields>
+        </fields>
+    </fieldset>
+</form>

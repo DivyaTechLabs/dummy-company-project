@@ -1,0 +1,12 @@
+modules/mod_sellacious_specialcatsproducts/mod_sellacious_specialcatsproducts.php
+modules/mod_sellacious_specialcatsproducts/helper.php
+modules/mod_sellacious_specialcatsproducts/language/en-GB/en-GB.mod_sellacious_specialcatsproducts.ini
+modules/mod_sellacious_specialcatsproducts/language/en-GB/en-GB.mod_sellacious_specialcatsproducts.sys.ini
+modules/mod_sellacious_specialcatsproducts/tmpl/carousel.php
+modules/mod_sellacious_specialcatsproducts/tmpl/default.php
+modules/mod_sellacious_specialcatsproducts/tmpl/grid.php
+modules/mod_sellacious_specialcatsproducts/tmpl/list.php
+modules/mod_sellacious_specialcatsproducts/assets/css/owl.carousel.min.css
+modules/mod_sellacious_specialcatsproducts/assets/js/owl.carousel.js
+media/mod_sellacious_specialcatsproducts/css/style.css
+modules/mod_sellacious_specialcatsproducts/mod_sellacious_specialcatsproducts.xml

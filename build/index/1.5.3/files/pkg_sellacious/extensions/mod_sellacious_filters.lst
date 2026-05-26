@@ -1,0 +1,12 @@
+modules/mod_sellacious_filters/mod_sellacious_filters.php
+modules/mod_sellacious_filters/helper.php
+modules/mod_sellacious_filters/language/en-GB/en-GB.mod_sellacious_filters.ini
+modules/mod_sellacious_filters/language/en-GB/en-GB.mod_sellacious_filters.sys.ini
+modules/mod_sellacious_filters/language/index.html
+modules/mod_sellacious_filters/tmpl/default.php
+modules/mod_sellacious_filters/tmpl/default_level.php
+media/mod_sellacious_filters/css/filters.css
+media/mod_sellacious_filters/less/filters.less
+media/mod_sellacious_filters/js/filters.js
+media/mod_sellacious_filters/js/jquery.treeview.js
+modules/mod_sellacious_filters/mod_sellacious_filters.xml

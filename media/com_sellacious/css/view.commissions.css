@@ -1,0 +1,13 @@
+@media (max-width: 979px) {
+   .search-filter-offcanvas .hidden-tablet, .search-filter-offcanvas .display-inline.hidden-tablet {
+        display: block!important;
+    }
+
+    #adminForm .search-filter-offcanvas .hidden-tablet {
+        float: right !important;
+    }
+
+    #adminForm .js-stools .js-stools-container-bar {
+        float: left;
+    }
+}

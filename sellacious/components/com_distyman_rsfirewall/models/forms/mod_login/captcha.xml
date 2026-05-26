@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="login">
+		<field
+			name="captcha"
+			type="captcha"
+			validate="sellaciouscaptcha"
+			label=""
+			description=""
+			plugin="recaptcha"
+			message="COM_DISTYMAN_RSFIREWALL_SELLACIOUS_LOGIN_FIELD_CAPTCHA_MESSAGE"
+		/>
+	</fieldset>
+</form>

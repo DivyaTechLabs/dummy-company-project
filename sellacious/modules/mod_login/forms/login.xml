@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="login">
+		<field
+			id="modlgn-username"
+			name="username"
+			type="text"
+			label="MOD_LOGIN_FIELD_USERNAME_TITLE"
+			description="MOD_LOGIN_FIELD_USERNAME_DESC"
+			hint="MOD_LOGIN_FIELD_USERNAME_TITLE"
+			class=""
+			labelclass="label"
+			tabindex="1"
+			autofocus="true"
+		/>
+		<field
+			id="modlgn-passwd"
+			name="passwd"
+			type="password"
+			label="MOD_LOGIN_FIELD_PASSWORD_TITLE"
+			description="MOD_LOGIN_FIELD_PASSWORD_DESC"
+			hint="MOD_LOGIN_FIELD_PASSWORD_TITLE"
+			class=""
+			labelclass="input"
+			filter="raw"
+			autocomplete="off"
+			tabindex="2"
+		/>
+		<field
+			name="captcha"
+			type="captcha"
+			validate="sellaciouscaptcha"
+			label=""
+			description=""
+			plugin="turnstile"
+			message="MOD_LOGIN_FIELD_CAPTCHA_MESSAGE"
+		/>
+	</fieldset>
+</form>

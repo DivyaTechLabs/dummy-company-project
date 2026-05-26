@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset
+		name="view_orders"
+		label="COM_SELLACIOUS_SETTING_FIELDSET_VIEW_ORDERS_LABEL">
+		<fields name="order_view_settings">
+			<field
+				type="fieldgroup"
+				label="COM_SELLACIOUS_SETTING_FIELDSET_BACKEND_DISPLAY_SUBSET_ORDER_VIEW_SETTING_LABEL"
+				description="COM_SELLACIOUS_SETTING_FIELDSET_BACKEND_DISPLAY_SUBSET_ORDER_VIEW_SETTING_DESC"
+			/>
+			<field
+				name="order_view_columns"
+				type="ListViewElements"
+				required="true"
+				label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_DISPLAY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_DISPLAY_DESC"
+				validationtext="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_DISPLAY_MSG"
+				manifestPath="components/com_sellacious/models/manifests/orders-config-listviewtable.xml"
+				classIdentifier="order_view_columns"
+			/>
+			<field
+				name="order_item_form_columns"
+				type="ListViewElements"
+				required="true"
+				label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_DISPLAY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_DISPLAY_DESC"
+				validationtext="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_DISPLAY_MSG"
+				manifestPath="components/com_sellacious/models/manifests/orderitems-config-listviewtable.xml"
+				classIdentifier="order_item_form_columns"
+			/>
+		</fields>
+	</fieldset>
+</form>

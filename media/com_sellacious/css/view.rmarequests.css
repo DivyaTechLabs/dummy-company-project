@@ -1,0 +1,128 @@
+.button-mini {
+    padding: 2px 5px;
+    border: 1px solid #ffc363;
+    color: #404040;
+    background: #fcf8e3;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 10px;
+    line-height: 1.1;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.button-mini:hover,
+.button-mini:active,
+.button-mini:focus {
+    color: #000;
+    background: #fff000;
+    text-decoration: none;
+}
+.message-count {
+    font-size: 11px;
+    line-height: 10px;
+    width: 15px;
+    height: 14px;
+    text-align: center;
+    position: absolute;
+    top: 0;
+    right: 14px;
+}
+.btn-return-messages, .btn-exchange-messages, .dropdown-toggle {
+    position: relative;
+}
+.btn-rounded-circle {
+    border-radius: 50% !important;
+}
+.btn-p-1 {
+    padding: 0.25rem !important;
+}
+.d-none {
+    display: none !important;
+}
+table#orderList {
+    border-collapse: separate;
+}
+.table-bordered > thead > tr > th.rma-actions, .table-bordered > tbody > tr > th.rma-actions {
+    position: sticky;
+    right: 0;
+    z-index: 100;
+}
+.table-bordered > tbody > tr > th.rma-actions {
+    background-color: #fff !important;
+}
+.table-responsive.rma-table table tbody th, .table-responsive.rma-table table tbody td {
+    height: 35px;
+}
+.table-responsive.rma-table table thead th.rma-actions {
+    background: #f2f2f2;
+}
+#actionbtngroup ul.dropdown-menu {
+    right: 104px !important;
+    top: -30px;
+}
+.refund_source_response {
+    position: relative;
+    display: inline-block;
+}
+.response_items {
+    position: absolute;
+    background: #fff;
+    box-shadow: 0 6px 12px rgba(0,0,0,.175);
+    padding: 10px 12px;
+    right: calc(100% - 120px);
+    min-width: 275px;
+    max-height: 157px;
+    overflow: auto;
+    z-index: 10;
+}
+.response_item_row {
+    overflow: hidden;
+    margin-bottom: 6px;
+}
+.response_item_row .response_item-label {
+    display: inline-block;
+    color: #898989;
+    font-weight: 500;
+}
+
+.response_item_row .response_item-value {
+    display: inline-block;
+    width: 85px;
+    text-align: right;
+    font-weight: bold;
+}
+
+h3.sub-title {
+    margin: 3px 10px 0;
+    font-family: inherit;
+    font-size: 18px;
+}
+
+.ctech-tooltip {
+    font-size: 12px;
+}
+.table-striped>tbody>tr.order-row.pending-process td, .table-striped>tbody>tr.order-row.pending-process th {
+    background-color: #b9171726;
+}
+.table-striped>tbody>tr.order-row.in-process td, .table-striped>tbody>tr.order-row.in-process th {
+    background-color: #bac5ca52;
+}
+a.btn-messages {
+    font-size: 16px;
+}
+.rma-table table td.col-messages {
+    position: relative;
+}
+.rma-table table tfoot {
+    height: 85px;
+}
+.rma-table table tfoot tr td {
+    position: absolute;
+    left: 50%;
+    border: none;
+}
+.rma-status {
+    font-size: 16px;
+    vertical-align: middle;
+}

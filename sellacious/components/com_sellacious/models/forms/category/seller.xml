@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="default_pricing_types"
+		          label="COM_SELLACIOUS_CONFIG_FIELDSET_PRICE_LABEL">
+			<field
+				name="pricing_types"
+				type="priceType"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRICING_TYPE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRICING_TYPE_DESC"
+				multiple="true"
+				vertical="true"
+				buttons="no"
+				use_global="true"
+			/>
+		</fieldset>
+	</fields>
+	<fieldset name="seller" label="COM_SELLACIOUS_CATEGORY_FIELDSET_SELLER">
+		<fields name="params">
+			<fields name="preverify">
+				<field
+					name="email"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CATEGORY_FIELD_PREVERIFY_EMAIL_LABEL"
+					description="COM_SELLACIOUS_CATEGORY_FIELD_PREVERIFY_EMAIL_DESC"
+					default="0"
+				/>
+				<field
+					name="mobile"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CATEGORY_FIELD_PREVERIFY_MOBILE_LABEL"
+					description="COM_SELLACIOUS_CATEGORY_FIELD_PREVERIFY_MOBILE_DESC"
+					default="0"
+				/>
+			</fields>
+
+			<field
+				name="limit_selling_manufacturers"
+				type="radio"
+				label="COM_SELLACIOUS_CATEGORY_FIELD_LIMIT_SELLING_MANUFACTURERS_LABEL"
+				description="COM_SELLACIOUS_CATEGORY_FIELD_LIMIT_SELLING_MANUFACTURERS_DESC"
+				default=""
+				buttons="no"
+				class="radio radio-inline"
+			>
+				<option value="">COM_SELLACIOUS_CATEGORY_FIELD_LIMIT_SELLING_MANUFACTURERS_OPTION_INHERIT</option>
+				<option value="1">COM_SELLACIOUS_CATEGORY_FIELD_LIMIT_SELLING_MANUFACTURERS_OPTION_ALL</option>
+				<option value="2">COM_SELLACIOUS_CATEGORY_FIELD_LIMIT_SELLING_MANUFACTURERS_OPTION_SELF</option>
+			</field>
+
+		</fields>
+		<field
+			name="seller_commission"
+			type="CategoryCommission"
+			label="COM_SELLACIOUS_CATEGORY_FIELD_SELLER_COMMISSION_LABEL"
+			description="COM_SELLACIOUS_CATEGORY_FIELD_SELLER_COMMISSION_DESC"
+			currency="global"
+			open_in_drawer="true"
+		/>
+	</fieldset>
+
+	<fieldset name="tnc" label="COM_SELLACIOUS_CATEGORY_FIELDSET_TNC" width="12">
+		<fields name="params">
+			<field
+				name="tnc_body"
+				type="editor"
+				label="COM_SELLACIOUS_CATEGORY_FIELD_TNC_BODY_LABEL"
+				description="COM_SELLACIOUS_CATEGORY_FIELD_TNC_BODY_DESC"
+				multiple="true"
+				group="client"
+				height="300"
+				filter="raw"
+			/>
+		</fields>
+	</fieldset>
+
+	<fieldset name="params" label="COM_SELLACIOUS_CATEGORY_FIELDSET_PARAMS">
+		<field
+			name="global_fields"
+			type="formFields"
+			label="COM_SELLACIOUS_USER_FIELD_GLOBAL_FIELDS_LABEL"
+			description="COM_SELLACIOUS_USER_FIELD_GLOBAL_FIELDS_DESC"
+			context="user"
+			multiple="true"
+			showall="false"
+			readonly="true"
+			global="true"
+		/>
+		<field
+			name="core_fields"
+			type="formfieldsautocomplete"
+			label="COM_SELLACIOUS_USER_FIELD_PROFILE_FIELDS_LABEL"
+			description="COM_SELLACIOUS_USER_FIELD_PROFILE_FIELDS_DESC"
+			context="user"
+			multiple="true"
+			showall="false"
+			ajax_url="index.php?option=com_sellacious&amp;task=field.autoComplete&amp;format=json"
+			info_url="index.php?option=com_sellacious&amp;task=field.getInfoAjax&amp;format=json"
+			limit="20"
+			class="small-input"
+		/>
+
+		<field
+			type="fieldgroup"
+			label="COM_SELLACIOUS_PROFILE_FIELD_HIDE_SHOW_GROUP_LABEL"
+			description="COM_SELLACIOUS_PROFILE_FIELD_HIDE_SHOW_GROUP_DESC"
+		/>
+
+		<fields name="params">
+			<field
+				name="profile_fields"
+				type="CheckMatrix"
+				label="COM_SELLACIOUS_PROFILE_FIELD_HIDE_SHOW_GROUP_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_HIDE_SHOW_GROUP_DESC"
+				pivot="column"
+			>
+				<column value="register">COM_SELLACIOUS_PROFILE_HIDE_SHOW_OPTION_REGISTER</column>
+				<column value="profile">COM_SELLACIOUS_PROFILE_HIDE_SHOW_OPTION_PROFILE</column>
+				<column value="admin">COM_SELLACIOUS_PROFILE_HIDE_SHOW_OPTION_ADMIN</column>
+
+				<row value="username">COM_SELLACIOUS_PROFILE_USER_FIELD_USERNAME_LABEL</row>
+				<row value="name">COM_SELLACIOUS_PROFILE_USER_FIELD_NAME_LABEL</row>
+				<row value="params.timezone">COM_SELLACIOUS_PROFILE_USER_FIELD_TIMEZONE_LABEL</row>
+				<row value="seller.title">COM_SELLACIOUS_PROFILE_FIELD_SELLER_NAME_LABEL</row>
+				<row value="seller.alias" selected="profile,admin">COM_SELLACIOUS_PROFILE_FIELD_SELLER_ALIAS_LABEL</row>
+				<row value="seller.store_name">COM_SELLACIOUS_PROFILE_FIELD_STORE_NAME_LABEL</row>
+				<row value="seller.store_address">COM_SELLACIOUS_PROFILE_FIELD_STORE_ADDRESS_LABEL</row>
+				<row value="seller.params.social">COM_SELLACIOUS_PROFILE_FIELD_SELLER_STORE_SOCIAL_LABEL</row>
+				<row value="profile.avatar">COM_SELLACIOUS_PROFILE_FIELD_CLIENT_AVATAR_LABEL</row>
+				<row value="profile.website">COM_SELLACIOUS_PROFILE_FIELD_WEBSITE_LABEL</row>
+				<row value="tnc" columns="register">COM_SELLACIOUS_PROFILE_FIELD_CLIENT_TNC_LABEL</row>
+				<row value="seller.store_timings" columns="profile,admin">COM_SELLACIOUS_PROFILE_FIELD_STORE_TIMINGS</row>
+			</field>
+		</fields>
+	</fieldset>
+
+	<fieldset name="product" label="COM_SELLACIOUS_CATEGORY_FIELDSET_PRODUCT">
+		<fields name="params">
+			<field
+				name="allow_seller_whats_in_box"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CATEGORY_FIELD_ALLOW_SELLER_WHATS_IN_BOX_LABEL"
+				description="COM_SELLACIOUS_CATEGORY_FIELD_ALLOW_SELLER_WHATS_IN_BOX_DESC"
+				default="0"
+			/>
+		</fields>
+	</fieldset>
+</form>

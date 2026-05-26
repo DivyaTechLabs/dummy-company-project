@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.1" method="upgrade" client="sellacious">
+	<!--
+	This is a sample component exposing the minimum requirement of the demonstration.
+	Other features such as install/uninstall/update sql and language tags will work in the same was as in Joomla, hence skipeed here.
+	-->
+	<name>com_sellaciousreporting</name>
+	<author>Aditya Chakraborty</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>(C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<scriptfile>script.php</scriptfile>
+	<description>COM_SELLACIOUSREPORTING_XML_DESCRIPTION</description>
+	<sellacious>
+		<files folder="sellacious">
+			<filename>sellaciousreporting.php</filename>
+			<filename>config.xml</filename>
+			<filename>access.xml</filename>
+			<filename>controller.php</filename>
+			<folder>controllers</folder>
+			<folder>models</folder>
+			<folder>tables</folder>
+			<folder>views</folder>
+			<folder>layouts</folder>
+			<folder>helpers</folder>
+			<!--
+			However language tag will not work inside <sellacious></sellacious> tags.
+			You need to include the "language" folder just like other folders.
+
+			This is also the recommended way to install language files in "site" and "administrator" too. Using language tag is discouraged.
+			-->
+			<folder>language</folder>
+		</files>
+
+		<menu>Advanced Reporting</menu>
+		<submenu>
+			<menu link="index.php?option=com_sellaciousreporting">Advanced Reporting</menu>
+			<menu view="reports">Advanced Reporting</menu>
+		</submenu>
+	</sellacious>
+	<files folder="site">
+		<folder>layouts</folder>
+		<folder>libraries</folder>
+	</files>
+	<media folder="media" destination="com_sellaciousreporting">
+		<folder>css</folder>
+		<folder>images</folder>
+		<folder>js</folder>
+	</media>
+	<administration>
+		<!-- administration tag is required by joomla, even if it is empty -->
+		<files folder="administrator">
+			<folder>language</folder>
+			<folder>schema</folder>
+		</files>
+	</administration>
+	<updateservers>
+		<server type="extension" name="Sellacious Updates - com_sellaciousreporting">https://www.sellacious.com/release/updates/v1.6/com_sellaciousreporting.xml</server>
+	</updateservers>
+</extension>

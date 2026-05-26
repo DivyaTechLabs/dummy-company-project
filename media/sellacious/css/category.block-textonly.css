@@ -1,0 +1,33 @@
+/**
+ * @version     2.6.2
+ * @package     sellacious
+ *
+ * @copyright   Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.
+ * @license     SPL Sellacious Private License; see https://www.sellacious.com/spl.html
+ * @author      Saurabh Sabharwal <hello@codeacious.tech> - https://www.codeacious.tech
+ */
+
+.category-block-textonly {
+	margin-bottom: 15px;
+}
+
+.category-block-textonly .category-block-wrapper {
+	height: 100%;
+	position: relative;
+	display: block;
+}
+
+.category-block-textonly .category-block-wrapper .category-title {
+	font-size: 16px;
+	line-height: 18px;
+	max-height: 36px;
+	overflow: hidden;
+	font-weight: 400;
+}
+
+.category-block-textonly .category-block-wrapper .category-products,
+.category-block-textonly .category-block-wrapper .category-subcategories {
+	font-size: 11px;
+	text-transform: lowercase;
+	line-height: 15px;
+}

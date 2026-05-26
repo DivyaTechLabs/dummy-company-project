@@ -1,0 +1,10 @@
+modules/mod_sellacious_login/mod_sellacious_login.php
+modules/mod_sellacious_login/language/en-GB/en-GB.mod_sellacious_login.ini
+modules/mod_sellacious_login/language/en-GB/en-GB.mod_sellacious_login.sys.ini
+modules/mod_sellacious_login/tmpl/default_logout.php
+modules/mod_sellacious_login/tmpl/default.php
+modules/mod_sellacious_login/forms/login.xml
+modules/mod_sellacious_login/helper.php
+media/mod_sellacious_login/js/module.js
+media/mod_sellacious_login/css/module.css
+modules/mod_sellacious_login/mod_sellacious_login.xml

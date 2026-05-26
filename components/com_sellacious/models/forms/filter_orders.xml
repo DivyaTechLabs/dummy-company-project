@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="filter">
+		<field
+			name="status"
+			type="list"
+			label="COM_SELLACIOUS_ORDER_FIELD_PAYMENT_STATUS_LABEL"
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="all">COM_SELLACIOUS_ORDER_FIELD_PAYMENT_STATUS_OPTION_ALL</option>
+			<option value="paid">COM_SELLACIOUS_ORDER_FIELD_PAYMENT_STATUS_OPTION_PAID</option>
+			<option value="unpaid">COM_SELLACIOUS_ORDER_FIELD_PAYMENT_STATUS_OPTION_UNPAID</option>
+		</field>
+	</fields>
+</form>

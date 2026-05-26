@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<access component="com_sellacious">
+	<section name="component">
+		<actions name="product">
+			<action name="product.list" roles="staff"/>
+			<action name="product.create" roles="staff"/>
+			<action name="product.edit" roles="staff"/>
+			<action name="product.edit.seo" roles="staff"/>
+			<action name="product.edit.related" roles="staff"/>
+			<action name="product.edit.state" roles="staff"/>
+			<action name="product.delete" roles="staff"/>
+			<action name="product.approve" roles="staff"/>
+
+			<action name="product.list.own" roles="manufacturer,seller"/>
+			<action name="product.create.own" roles="manufacturer,seller"/>
+			<action name="product.edit.own" roles="manufacturer,seller"/>
+			<action name="product.edit.seo.own" roles="manufacturer,seller"/>
+			<action name="product.edit.related.own" roles="manufacturer,seller"/>
+			<action name="product.edit.state.own" roles="manufacturer,seller"/>
+			<action name="product.delete.own" roles="manufacturer,seller"/>
+		</actions>
+
+		<actions name="listing">
+			<action name="listing.list" roles="staff"/>
+			<action name="listing.create" roles="staff"/>
+			<action name="listing.edit" roles="staff"/>
+			<action name="listing.delete" roles="staff"/>
+			<action name="listing.edit.state" roles="staff"/>
+			<!--<action name="listing.approve" roles="staff"/>-->
+
+			<action name="listing.list.product.own" roles="manufacturer,seller"/>
+			<action name="listing.create.product.own" roles="manufacturer,seller"/>
+			<action name="listing.edit.product.own" roles="manufacturer,seller"/>
+			<action name="listing.delete.product.own" roles="manufacturer,seller"/>
+			<action name="listing.edit.state.product.own" roles="manufacturer,seller"/>
+			<!--<action name="listing.approve.product.own" roles="manufacturer,seller"/>-->
+
+			<action name="listing.list.own" roles="seller"/>
+			<action name="listing.create.own" roles="seller"/>
+			<action name="listing.edit.own" roles="seller"/>
+			<action name="listing.delete.own" roles="seller"/>
+			<action name="listing.edit.state.own" roles="seller"/>
+		</actions>
+
+		<actions name="manufacturer">
+			<action name="manufacturer.alias" roles="staff"/>
+			<action name="manufacturer.alias.own" roles="seller"/>
+			<action name="manufacturer.alias.import" roles="seller"/>
+			<action name="manufacturer.alias.export" roles="seller"/>
+		</actions>
+
+		<actions name="variant">
+			<action name="variant.create" roles="staff,seller"/>
+			<action name="variant.delete"/>
+			<action name="variant.delete.own" roles="seller"/>
+			<action name="variant.edit"/>
+			<action name="variant.edit.own" roles="seller"/>
+			<action name="variant.edit.state"/>
+			<action name="variant.edit.state.own" roles="seller"/>
+		</actions>
+
+		<actions name="shoprule">
+			<action name="shoprule.list" roles="staff"/>
+			<action name="shoprule.list.own" roles="seller"/>
+			<action name="shoprule.create" roles="staff,seller"/>
+			<action name="shoprule.delete"/>
+			<action name="shoprule.delete.own"/>
+			<action name="shoprule.edit"/>
+			<action name="shoprule.edit.own" roles="seller"/>
+			<action name="shoprule.edit.state" roles="staff,seller"/>
+		</actions>
+
+		<actions name="shippingrule">
+			<action name="shippingrule.list" roles="staff"/>
+			<action name="shippingrule.list.own" roles="seller"/>
+			<action name="shippingrule.create" roles="staff,seller"/>
+			<action name="shippingrule.delete" roles="staff"/>
+			<action name="shippingrule.delete.own"/>
+			<action name="shippingrule.edit" roles="staff"/>
+			<action name="shippingrule.edit.own" roles="seller"/>
+			<action name="shippingrule.edit.state" roles="staff"/>
+			<action name="shippingrule.edit.state.own" roles="seller"/>
+		</actions>
+
+		<actions name="category">
+			<action name="category.list"/>
+			<action name="category.create"/>
+			<action name="category.edit"/>
+			<action name="category.edit.state"/>
+			<action name="category.delete"/>
+		</actions>
+
+		<actions name="splcategory">
+			<action name="splcategory.list" roles="staff"/>
+			<action name="splcategory.create" roles="staff"/>
+			<action name="splcategory.delete" roles="staff"/>
+			<action name="splcategory.edit" roles="staff"/>
+			<action name="splcategory.edit.state" roles="staff"/>
+		</actions>
+
+		<actions name="coupon">
+			<action name="coupon.list" roles="staff"/>
+			<action name="coupon.list.own" roles="staff,seller"/>
+			<action name="coupon.create" roles="staff,seller"/>
+			<action name="coupon.edit"/>
+			<action name="coupon.edit.own" roles="staff,seller"/>
+			<action name="coupon.delete"/>
+			<action name="coupon.delete.own" roles="staff,seller"/>
+			<action name="coupon.edit.state"/>
+		</actions>
+
+		<actions name="currency">
+			<action name="currency.list" roles="staff"/>
+			<action name="currency.create"/>
+			<action name="currency.edit"/>
+			<action name="currency.edit.state" roles="staff"/>
+			<action name="currency.delete"/>
+			<action name="currency.edit.forex"/>
+		</actions>
+
+		<actions name="field">
+			<action name="field.list"/>
+			<action name="field.create"/>
+			<action name="field.delete"/>
+			<action name="field.edit"/>
+			<action name="field.edit.state"/>
+		</actions>
+
+		<actions name="paymentmethod">
+			<action name="paymentmethod.list" roles="staff"/>
+			<action name="paymentmethod.list.own"/>
+			<action name="paymentmethod.create" roles="staff"/>
+			<action name="paymentmethod.edit" roles="staff"/>
+			<action name="paymentmethod.edit.own"/>
+			<action name="paymentmethod.delete" roles="staff"/>
+			<action name="paymentmethod.delete.own"/>
+			<action name="paymentmethod.edit.state" roles="staff"/>
+			<action name="paymentmethod.edit.state.own" roles="staff"/>
+		</actions>
+
+		<actions name="status">
+			<action name="status.list" roles="staff"/>
+			<action name="status.create" roles="staff"/>
+			<action name="status.delete"/>
+			<action name="status.edit"/>
+			<action name="status.edit.state" roles="staff"/>
+		</actions>
+
+		<actions name="user">
+			<action name="user.list" roles="staff"/>
+			<action name="user.create"/>
+			<action name="user.edit"/>
+			<action name="user.edit.state"/>
+			<action name="user.edit.own" roles="staff,seller,client"/>
+			<action name="user.delete"/>
+			<action name="user.login.as" roles="staff"/>
+		</actions>
+
+		<actions name="order">
+			<action name="order.list" roles="staff"/>
+			<action name="order.list.own" roles="staff,seller"/>
+			<action name="order.item.edit.status" roles="staff"/>
+			<action name="order.item.edit.status.own" roles="staff,seller"/>
+			<action name="order.delete"/>
+			<!--<action name="order.delete.own"/>-->
+		</actions>
+
+		<actions name="rmarequest">
+			<action name="rmarequest.list" roles="staff"/>
+			<action name="rmarequest.list.own" roles="staff,seller"/>
+			<action name="rmarequest.edit" roles="staff"/>
+			<action name="rmarequest.edit.own" roles="staff,seller"/>
+		</actions>
+
+		<actions name="transaction">
+			<action name="transaction.list" roles="staff"/>
+			<action name="transaction.list.own" roles="seller"/>
+			<action name="transaction.addfund.direct"/>
+			<action name="transaction.addfund.gateway"/>
+			<action name="transaction.addfund.direct.own"/>
+			<action name="transaction.addfund.gateway.own" roles="seller"/>
+			<action name="transaction.withdraw.direct"/>
+			<action name="transaction.withdraw.gateway"/>
+			<action name="transaction.withdraw.direct.own" roles="seller"/>
+			<action name="transaction.withdraw.gateway.own" roles="seller"/>
+			<action name="transaction.withdraw.approve"/>
+			<action name="transaction.delete"/>
+			<action name="transaction.delete.own"/>
+		</actions>
+
+		<actions name="emailtemplate">
+			<action name="emailtemplate.list" roles="staff"/>
+			<action name="emailtemplate.create"/>
+			<action name="emailtemplate.edit"/>
+			<action name="emailtemplate.edit.state"/>
+			<action name="emailtemplate.edit.options"/>
+		</actions>
+
+		<actions name="location">
+			<action name="location.list" roles="staff"/>
+			<action name="location.create" roles="staff"/>
+			<action name="location.edit"/>
+			<action name="location.edit.state" roles="staff"/>
+			<action name="location.delete"/>
+		</actions>
+
+		<actions name="message">
+			<action name="message.list" roles="staff"/>
+			<action name="message.list.own" roles="staff,seller"/>
+			<action name="message.create" roles="staff,seller"/>
+			<action name="message.create.bulk" roles="staff"/>
+			<action name="message.reply" roles="staff"/>
+			<action name="message.reply.own" roles="staff,seller"/>
+			<action name="message.html" roles="staff,seller"/>
+			<action name="message.delete"/>
+		</actions>
+
+		<actions name="rating">
+			<action name="rating.list" roles="staff"/>
+			<action name="rating.list.own" roles="staff,seller"/>
+			<action name="rating.edit.state" roles="staff"/>
+			<action name="rating.delete" roles="staff"/>
+		</actions>
+
+		<actions name="relatedproductgroup">
+			<action name="relatedproductgroup.create"/>
+			<action name="relatedproductgroup.list" roles="staff"/>
+			<action name="relatedproductgroup.list.own" roles="staff,seller"/>
+			<action name="relatedproductgroup.edit.state" roles="staff"/>
+			<action name="relatedproductgroup.delete"/>
+			<action name="relatedproductgroup.delete.own"/>
+			<action name="relatedproductgroup.edit"/>
+			<action name="relatedproductgroup.edit.own"/>
+		</actions>
+
+		<actions name="license">
+			<action name="license.list" roles="staff"/>
+			<action name="license.create" roles="staff"/>
+			<action name="license.delete" roles="staff"/>
+			<action name="license.edit" roles="staff"/>
+			<action name="license.edit.state" roles="staff"/>
+		</actions>
+
+		<actions name="inventorylog">
+			<action name="inventorylog.list" roles="staff"/>
+		</actions>
+
+		<actions name="mailqueue">
+			<action name="mailqueue.list"/>
+		</actions>
+
+		<actions name="download">
+			<action name="download.list" roles="staff"/>
+			<action name="download.list.own" roles="staff,seller"/>
+		</actions>
+
+		<actions name="question">
+			<action name="question.list" roles="staff"/>
+			<action name="question.list.own" roles="seller"/>
+			<action name="question.edit" roles="staff"/>
+			<action name="question.edit.own" roles="seller"/>
+		</actions>
+
+		<actions name="productbutton">
+			<action name="productbutton.list" roles="staff"/>
+			<action name="productbutton.list.own"/>
+			<action name="productbutton.create" roles="staff"/>
+			<action name="productbutton.edit"/>
+			<action name="productbutton.edit.own"/>
+			<action name="productbutton.delete"/>
+			<action name="productbutton.delete.own"/>
+		</actions>
+
+		<actions name="listingtype">
+			<action name="listingtype.list"/>
+			<action name="listingtype.list.own"/>
+			<action name="listingtype.create"/>
+			<action name="listingtype.delete"/>
+			<action name="listingtype.delete.own"/>
+			<action name="listingtype.edit"/>
+			<action name="listingtype.edit.own"/>
+			<action name="listingtype.edit.state"/>
+			<action name="listingtype.edit.state.own"/>
+		</actions>
+
+		<actions name="addresspreset">
+			<action name="addresspreset.create"/>
+			<action name="addresspreset.list"/>
+			<action name="addresspreset.edit"/>
+			<action name="addresspreset.delete"/>
+			<action name="addresspreset.edit.state"/>
+			<action name="addresspreset.list.own"/>
+			<action name="addresspreset.edit.own"/>
+			<action name="addresspreset.delete.own"/>
+			<action name="addresspreset.edit.state.own"/>
+		</actions>
+
+		<actions name="fbp">
+			<action name="fbp.accountrequest.list"/>
+			<action name="fbp.accountrequest.view"/>
+			<action name="fbp.accountrequest.delete"/>
+			<action name="fbp.accountrequest.edit.state"/>
+		</actions>
+
+	</section>
+</access>

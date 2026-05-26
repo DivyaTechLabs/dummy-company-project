@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="filters" label="COM_SELLACIOUS_FIELDSET_FILTERS">
+			<fields name="client">
+				<field
+					name="categories"
+					type="categoryList"
+					label="PLG_SELLACIOUSRULES_PAYMENTMETHOD_FIELD_CLIENT_CATEGORY_LABEL"
+					description="PLG_SELLACIOUSRULES_PAYMENTMETHOD_FIELD_CLIENT_CATEGORY_DESC"
+					group="client"
+					class="inputbox w100p"
+					multiple="true"
+					show_all="true"
+					onchange="this.form.submit();"
+				/>
+				<field
+					name="users"
+					type="userautocomplete"
+					label="PLG_SELLACIOUSRULES_PAYMENTMETHOD_FIELD_CLIENT_USERS_LABEL"
+					description="PLG_SELLACIOUSRULES_PAYMENTMETHOD_FIELD_CLIENT_USERS_DESC"
+					class="w100p"
+					multiple="true"
+					default="0"
+					ajax_url="index.php?option=com_sellacious&amp;task=user.autoComplete&amp;format=json"
+					info_url="index.php?option=com_sellacious&amp;task=user.getInfoAjax&amp;format=json"
+					group="client"
+					limit="20"
+				/>
+			</fields>
+		</fieldset>
+	</fields>
+</form>

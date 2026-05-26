@@ -1,0 +1,2552 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../sellacious/schema/schema.xsd" version="2.6.2">
+	<table name="#__sellacious_account_requests" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="name" type="varchar(255)" null="true" default="NULL"/>
+		<column name="email" type="varchar(255)" null="true" default="NULL"/>
+		<column name="phone" type="varchar(15)" null="true" default="NULL"/>
+		<column name="company_name" type="varchar(255)" null="true" default="NULL"/>
+		<column name="address" type="varchar(300)" null="true" default="NULL"/>
+		<column name="city" type="varchar(250)" null="true" default="NULL"/>
+		<column name="state_loc" type="varchar(250)" null="true" default="NULL"/>
+		<column name="zip" type="varchar(10)" null="true" default="NULL"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="status" type="tinyint(1)" default="-1"/>
+		<column name="submission_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="processed_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="processed_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_addresses" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="first_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="middle_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="last_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="address" type="varchar(300)" null="true" default="NULL"/>
+		<column name="address_line_1" type="varchar(200)" null="true" default="NULL"/>
+		<column name="address_line_2" type="varchar(200)" null="true" default="NULL"/>
+		<column name="address_line_3" type="varchar(200)" null="true" default="NULL"/>
+		<column name="district" type="varchar(150)" null="true" default="NULL"/>
+		<column name="landmark" type="varchar(150)" null="true" default="NULL"/>
+		<column name="country" type="varchar(100)" null="true" default="NULL"/>
+		<column name="state_loc" type="varchar(100)" null="true" default="NULL"/>
+		<column name="city" type="varchar(100)" null="true" default="NULL"/>
+		<column name="zip" type="varchar(10)" null="true" default="NULL"/>
+		<column name="mobile" type="varchar(15)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="company" type="varchar(200)" null="true" default="NULL"/>
+		<column name="po_box" type="varchar(50)" null="true" default="NULL"/>
+		<column name="province" type="varchar(100)" null="true" default="NULL"/>
+		<column name="street" type="varchar(100)" null="true" default="NULL"/>
+		<column name="locality" type="varchar(100)" null="true" default="NULL"/>
+		<column name="settlement" type="varchar(100)" null="true" default="NULL"/>
+		<column name="municipality" type="varchar(100)" null="true" default="NULL"/>
+		<column name="federal_entity" type="varchar(100)" null="true" default="NULL"/>
+		<column name="residential" type="int" default="0"/>
+		<column name="is_primary" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_address_presets" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="form_config" type="text" null="true" default="NULL"/>
+		<column name="address_config" type="text" null="true" default="NULL"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_address_preset_countries" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="preset_id" type="int" default="0"/>
+		<column name="country_id" type="int" default="0"/>
+		<index name="country_id" unique="true" type="BTREE">
+			<column>country_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_associations" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int"/>
+		<column name="context" type="varchar(50)" null="true" default="NULL"/>
+		<column name="assoc_key" type="char(32)" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_cart" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="uid" type="varchar(50)" null="true" default="NULL"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="variant_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="quantity" type="int" default="0"/>
+		<column name="ship_quotes" type="text" null="true" default="NULL"/>
+		<column name="ship_quote_id" type="varchar(50)" null="true" default="NULL"/>
+		<column name="remote_ip" type="varchar(64)" null="true" default="NULL"/>
+		<column name="token" type="varchar(100)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<column name="cart_version" type="varchar(20)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_cart_info" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="checkout_as" type="int" default="0"/>
+		<column name="billing" type="int" default="0"/>
+		<column name="shipping" type="int" default="0"/>
+		<column name="ship_quotes" type="text" null="true" default="NULL"/>
+		<column name="ship_quote_id" type="varchar(100)" null="true" default="NULL"/>
+		<column name="seller_ship_quotes" type="text" null="true" default="NULL"/>
+		<column name="seller_ship_quote_ids" type="text" null="true" default="NULL"/>
+		<column name="shipment_params" type="text" null="true" default="NULL"/>
+		<column name="currency" type="varchar(5)" null="true" default="NULL"/>
+		<column name="coupon" type="varchar(100)" null="true" default="NULL"/>
+		<column name="cart_hash" type="varchar(100)" null="true" default="NULL"/>
+		<column name="cart_id" type="varchar(20)" null="true" default="NULL"/>
+		<column name="cart_token" type="varchar(100)" null="true" default="NULL"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<column name="cart_version" type="varchar(20)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_categories" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)"/>
+		<column name="alias" type="varchar(100)"/>
+		<column name="introtext" type="text" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="parent_id" type="int"/>
+		<column name="level" type="int" default="0"/>
+		<column name="path" type="varchar(500)"/>
+		<column name="state" type="tinyint(4)"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int"/>
+		<column name="mfr_id" type="int"/>
+		<column name="type" type="varchar(50)"/>
+		<column name="is_default" type="int" default="0"/>
+		<column name="compare" type="tinyint(4)"/>
+		<column name="usergroups" type="varchar(250)"/>
+		<column name="ledgergroup" type="int"/>
+		<column name="seller_commission" type="varchar(50)"/>
+		<column name="commission" type="varchar(200)"/>
+		<column name="core_fields" type="text" null="true" default="NULL"/>
+		<column name="variant_fields" type="text" null="true" default="NULL"/>
+		<column name="item_count" type="int" default="0"/>
+		<column name="item_count_total" type="int" default="0"/>
+		<column name="item_count_active" type="int" default="0"/>
+		<column name="item_count_inactive" type="int" default="0"/>
+		<column name="item_count_trashed" type="int" default="0"/>
+		<column name="itemcount_order_asc" type="int" default="0"/>
+		<column name="itemcount_order_desc" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="state" type="BTREE">
+			<column>state</column>
+		</index>
+	</table>
+	<table name="#__sellacious_category_commissions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="product_catid" type="int" default="0"/>
+		<column name="seller_catid" type="int" default="0"/>
+		<column name="commission" type="varchar(15)" null="true" default="NULL"/>
+		<index name="seller_catid" unique="true" type="BTREE">
+			<column>seller_catid</column>
+			<column>product_catid</column>
+		</index>
+	</table>
+	<table name="#__sellacious_category_fields" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="category_id" type="int" default="0"/>
+		<column name="field_id" type="int" default="0"/>
+		<column name="title" type="varchar(255)" null="true" default="NULL"/>
+		<column name="required" type="varchar(15)" null="true" default="NULL"/>
+		<column name="filterable" type="int" null="true" default="NULL"/>
+		<column name="sortable" type="int" null="true" default="NULL"/>
+		<column name="scope" type="varchar(255)" default="variant"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="category_id" unique="true" type="BTREE">
+			<column>category_id</column>
+			<column>field_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_category_types" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="parent_id" type="int(10) unsigned" default="0"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="level" type="int(10) unsigned" default="0"/>
+		<column name="path" type="varchar(255)" null="true" default="NULL"/>
+		<column name="title" type="varchar(255)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(255)" null="true" default="NULL"/>
+		<column name="description" type="mediumtext" null="true" default="NULL"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="cat_idx" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="idx_path" type="BTREE">
+			<column>path</column>
+		</index>
+		<index name="idx_left_right" type="BTREE">
+			<column>lft</column>
+			<column>rgt</column>
+		</index>
+		<index name="idx_alias" type="BTREE">
+			<column>alias</column>
+		</index>
+	</table>
+	<table name="#__sellacious_class_shoprules_xref" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="shoprule_id" type="int" default="0"/>
+		<column name="class_id" type="int" default="0"/>
+		<index name="shoprule_id" unique="true" type="BTREE">
+			<column>shoprule_id</column>
+			<column>class_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_clients" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="category_id" type="int" default="0"/>
+		<column name="business_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="billing_email" type="varchar(100)" null="true" default="NULL"/>
+		<column name="client_type" type="varchar(50)" null="true" default="NULL"/>
+		<column name="account_number" type="varchar(50)" null="true" default="NULL"/>
+		<column name="org_reg_no" type="varchar(50)" null="true" default="NULL"/>
+		<column name="location" type="varchar(100)" null="true" default="NULL"/>
+		<column name="credit_limit" type="double" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_client_authorised" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="client_uid" type="int" default="0"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="credit_limit" type="double" default="0"/>
+		<index name="client_uid" unique="true" type="BTREE">
+			<column>client_uid</column>
+			<column>user_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_client_types" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="client_type" type="varchar(100)" null="true" default="NULL"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="description" type="varchar(255)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_config" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="context" type="varchar(100)" null="true" default="NULL"/>
+		<column name="subcontext" type="varchar(100)" null="true" default="NULL"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_coupons" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(250)" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="per_user_limit" type="int" default="0"/>
+		<column name="coupon_code" type="varchar(30)" null="true" default="NULL"/>
+		<column name="total_limit" type="int" default="0"/>
+		<column name="discount_amount" type="varchar(30)" null="true" default="NULL"/>
+		<column name="min_purchase" type="double" default="0"/>
+		<column name="max_discount" type="double" default="0"/>
+		<column name="max_discount_total" type="double" default="0"/>
+		<column name="apply_on_all_products" type="tinyint(4)" default="0"/>
+		<column name="hide_publicly" type="text" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="publish_up" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="publish_down" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_coupon_usage" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="coupon_id" type="int"/>
+		<column name="order_id" type="int"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="coupon_title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="code" type="varchar(100)" null="true" default="NULL"/>
+		<column name="amount" type="double" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>coupon_id</column>
+			<column>order_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_currencies" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(100)" null="true" default="NULL"/>
+		<column name="code_2" type="varchar(2)" null="true" default="NULL"/>
+		<column name="code_3" type="varchar(3)" null="true" default="NULL"/>
+		<column name="code_n" type="int" default="0"/>
+		<column name="symbol" type="varchar(4)" null="true" default="NULL"/>
+		<column name="decimal_places" type="varchar(4)" null="true" default="NULL"/>
+		<column name="decimal_sep" type="varchar(4)" null="true" default="NULL"/>
+		<column name="thousand_sep" type="varchar(4)" null="true" default="NULL"/>
+		<column name="format_pos" type="varchar(25)" null="true" default="NULL"/>
+		<column name="format_neg" type="varchar(25)" null="true" default="NULL"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_emailtemplates" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="subject" type="text" null="true" default="NULL"/>
+		<column name="body" type="text" null="true" default="NULL"/>
+		<column name="recipients" type="text" null="true" default="NULL"/>
+		<column name="sender" type="text" null="true" default="NULL"/>
+		<column name="cc" type="text" null="true" default="NULL"/>
+		<column name="bcc" type="text" null="true" default="NULL"/>
+		<column name="replyto" type="text" null="true" default="NULL"/>
+		<column name="send_actual_recipient" type="int" default="0"/>
+		<column name="context" type="varchar(50)" null="true" default="NULL"/>
+		<column name="recipient_category" type="int" default="0"/>
+		<column name="send_attachment" type="tinyint(4)" default="0"/>
+		<column name="message_type" type="varchar(30)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_eproduct_delivery" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="item_uid" type="varchar(20)" null="true" default="NULL"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="product_name" type="varchar(500)" null="true" default="NULL"/>
+		<column name="license_id" type="int" default="0"/>
+		<column name="mode" type="varchar(20)" null="true" default="NULL"/>
+		<column name="download_limit" type="int" default="0"/>
+		<column name="license_limit" type="int" default="0"/>
+		<column name="expiry" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="preview_mode" type="varchar(20)" null="true" default="NULL"/>
+		<column name="preview_url" type="varchar(250)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_eproduct_downloads" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="delivery_id" type="int" default="0"/>
+		<column name="ep_media_id" type="int" default="0"/>
+		<column name="media_ctx" type="varchar(10)" null="true" default="NULL"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="file_id" type="int" default="0"/>
+		<column name="file_name" type="varchar(250)" null="true" default="NULL"/>
+		<column name="dl_count" type="int" default="0"/>
+		<column name="dl_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="ip" type="varchar(40)" null="true" default="NULL"/>
+		<column name="hash" type="varchar(40)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_eproduct_media" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="variant_id" type="int" default="0"/>
+		<column name="media_url" type="varchar(250)" null="true" default="NULL"/>
+		<column name="sample_url" type="varchar(250)" null="true" default="NULL"/>
+		<column name="media_type" type="varchar(10)" default="upload"/>
+		<column name="sample_type" type="varchar(10)" default="upload"/>
+		<column name="tags" type="varchar(250)" null="true" default="NULL"/>
+		<column name="files_group" type="varchar(100)" null="true" default="NULL"/>
+		<column name="version" type="varchar(20)" null="true" default="NULL"/>
+		<column name="released" type="varchar(20)" default=""/>
+		<column name="is_latest" type="int" default="0"/>
+		<column name="hotlink" type="int" default="0"/>
+		<column name="notes" type="varchar(250)" null="true" default=""/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_eproduct_sellers" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="psx_id" type="int" default="0"/>
+		<column name="delivery_mode" type="varchar(20)" null="true" default="NULL"/>
+		<column name="download_limit" type="int" default="0"/>
+		<column name="download_period" type="varchar(50)" null="true" default="NULL"/>
+		<column name="license" type="int" default="0"/>
+		<column name="license_on" type="varchar(20)" null="true" default="NULL"/>
+		<column name="license_count" type="int" default="0"/>
+		<column name="preview_mode" type="varchar(10)" null="true" default="NULL"/>
+		<column name="preview_url" type="mediumtext" null="true" default="NULL"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_psx_extras" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="psx_id" type="int" default="0"/>
+		<column name="package" type="int" default="0"/>
+		<column name="date_code" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="on_order_qty" type="int" default="0"/>
+		<column name="on_order_delivery" type="timestamp" default="0000-00-00 00:00:00"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="psx_id" type="BTREE">
+			<column>psx_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_fields" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci" comment="All available field types">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(100)" null="true" default="NULL"/>
+		<column name="parent_id" type="int" default="0"/>
+		<column name="level" type="int" default="0"/>
+		<column name="path" type="mediumtext" null="true" default="NULL"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="is_protected" type="int" default="0"/>
+		<column name="type" type="varchar(50)" null="true" default="NULL"/>
+		<column name="context" type="varchar(20)" null="true" default="NULL"/>
+		<column name="message" type="text" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="class" type="varchar(100)" null="true" default="NULL"/>
+		<column name="validate" type="varchar(100)" null="true" default="NULL"/>
+		<column name="required" type="varchar(15)" default="0"/>
+		<column name="filterable" type="int" default="0"/>
+		<column name="sortable" type="int" null="true" default="0"/>
+		<column name="global" type="tinyint(4)" default="0"/>
+		<column name="unique_within_context" type="tinyint(4)" default="0"/>
+		<column name="state" type="int" default="1"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<column name="xml_cache" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="alias" unique="true" type="BTREE">
+			<column>alias</column>
+			<column>parent_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_field_tags" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="field_id" type="int" default="0"/>
+		<column name="category_id" type="int" default="0"/>
+	</table>
+	<table name="#__sellacious_field_values" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="table_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="record_id" type="int" default="0"/>
+		<column name="field_id" type="int" default="0"/>
+		<column name="is_json" type="int" default="0"/>
+		<column name="field_value" type="text" null="true" default="NULL"/>
+		<column name="field_html" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="field_id" type="BTREE">
+			<column>field_id</column>
+		</index>
+		<index name="is_json" type="BTREE">
+			<column>is_json</column>
+		</index>
+		<index name="record_id" type="BTREE">
+			<column>record_id</column>
+		</index>
+		<index name="table_name" type="BTREE">
+			<column>table_name</column>
+		</index>
+		<index name="tbl_record_field" type="BTREE">
+			<column>table_name</column>
+			<column>record_id</column>
+			<column>field_id</column>
+		</index>
+		<index name="table_name_2" type="BTREE">
+			<column>table_name</column>
+			<column>is_json</column>
+		</index>
+		<index name="field_html" type="FULLTEXT">
+			<column>field_html</column>
+		</index>
+		<index name="field_value" type="FULLTEXT">
+			<column>field_value</column>
+		</index>
+	</table>
+	<table name="#__sellacious_forex" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="x_from" type="varchar(5)" null="true" default="NULL"/>
+		<column name="x_to" type="varchar(5)" null="true" default="NULL"/>
+		<column name="x_factor" type="double" default="0"/>
+		<column name="note" type="varchar(10)" null="true" default="NULL"/>
+		<column name="state" type="mediumint(9)" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_licenses" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(250)" null="true" default="NULL"/>
+		<column name="description" type="mediumtext" null="true" default="NULL"/>
+		<column name="external_link" type="varchar(250)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_listing_orders" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="customer_id" type="int" default="0"/>
+		<column name="customer_firstname" type="varchar(255)" null="true" default="NULL"/>
+		<column name="customer_lastname" type="varchar(255)" null="true" default="NULL"/>
+		<column name="customer_company" type="varchar(255)" null="true" default="NULL"/>
+		<column name="customer_phone" type="varchar(20)" null="true" default="NULL"/>
+		<column name="customer_email" type="varchar(255)" null="true" default="NULL"/>
+		<column name="customer_fax" type="varchar(20)" null="true" default="NULL"/>
+		<column name="customer_ip" type="varchar(64)" default=""/>
+		<column name="billing_street1" type="varchar(255)" null="true" default="NULL"/>
+		<column name="billing_street2" type="varchar(255)" null="true" default="NULL"/>
+		<column name="billing_district" type="varchar(100)" null="true" default="NULL"/>
+		<column name="billing_landmark" type="varchar(100)" null="true" default="NULL"/>
+		<column name="billing_city" type="varchar(255)" null="true" default="NULL"/>
+		<column name="billing_state" type="varchar(255)" null="true" default="NULL"/>
+		<column name="billing_zip" type="varchar(10)" null="true" default="NULL"/>
+		<column name="billing_country" type="varchar(255)" null="true" default="NULL"/>
+		<column name="billing_phone" type="varchar(30)" null="true" default="NULL"/>
+		<column name="order_status" type="varchar(50)" null="true" default="NULL"/>
+		<column name="order_datetime" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="order_notes" type="text" null="true" default="NULL"/>
+		<column name="discount_name" type="varchar(255)" null="true" default="NULL"/>
+		<column name="discount_code" type="varchar(50)" null="true" default="NULL"/>
+		<column name="order_subtotal" type="double" default="0"/>
+		<column name="discount_amount" type="double" default="0"/>
+		<column name="order_tax" type="double" default="0"/>
+		<column name="total_tax" type="double" default="0"/>
+		<column name="order_total" type="double" default="0"/>
+		<column name="trans_id" type="varchar(15)" null="true" default="NULL"/>
+		<column name="order_cost" type="double" default="0"/>
+		<column name="trans_fee_percent" type="double" default="0"/>
+		<column name="trans_fee" type="decimal(19,4)" default="0.0000"/>
+		<column name="payment_type" type="varchar(255)" null="true" default="NULL"/>
+		<column name="payment_message" type="text" null="true" default="NULL"/>
+		<column name="notes" type="text" null="true" default="NULL"/>
+		<column name="sales_notes" type="varchar(30)" null="true" default="NULL"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_listing_types" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(100)" null="true" default="NULL"/>
+		<column name="parent_id" type="int" default="0"/>
+		<column name="level" type="int" default="0"/>
+		<column name="path" type="mediumtext" null="true" default="NULL"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="type" type="varchar(50)" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="usergroups" type="text" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_locations" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(200)" null="true" default="NULL"/>
+		<column name="iso_code" type="varchar(15)" null="true" default="NULL"/>
+		<column name="iso_alpha_2" type="varchar(5)" null="true" default="NULL"/>
+		<column name="iso_alpha_3" type="varchar(5)" null="true" default="NULL"/>
+		<column name="iso_numeric" type="varchar(5)" null="true" default="NULL"/>
+		<column name="parent_id" type="int" null="true" default="0"/>
+		<column name="type" type="varchar(50)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="continent_id" type="int" default="0"/>
+		<column name="country_id" type="int" default="0"/>
+		<column name="state_id" type="int" default="0"/>
+		<column name="district_id" type="int" default="0"/>
+		<column name="area_id" type="int" default="0"/>
+		<column name="zip_id" type="int" default="0"/>
+		<column name="new_id" type="int" null="true" default="0"/>
+		<column name="continent_title" type="varchar(200)" null="true" default="NULL"/>
+		<column name="country_title" type="varchar(200)" null="true" default="NULL"/>
+		<column name="state_title" type="varchar(200)" null="true" default="NULL"/>
+		<column name="district_title" type="varchar(200)" null="true" default="NULL"/>
+		<column name="area_title" type="varchar(200)" null="true" default="NULL"/>
+		<column name="zip_title" type="varchar(50)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="country_id" type="BTREE">
+			<column>country_id</column>
+		</index>
+		<index name="state_id" type="BTREE">
+			<column>state_id</column>
+		</index>
+		<index name="district_id" type="BTREE">
+			<column>district_id</column>
+		</index>
+		<index name="area_id" type="BTREE">
+			<column>area_id</column>
+		</index>
+		<index name="continent_id" type="BTREE">
+			<column>continent_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_longtexts" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="table_name" type="varchar(100)"/>
+		<column name="record_id" type="int"/>
+		<column name="field_name" type="varchar(50)"/>
+		<column name="contents" type="longtext" null="true" default="NULL"/>
+		<column name="state" type="int" default="1"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" null="true" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="field_name" type="BTREE">
+			<column>field_name</column>
+		</index>
+		<index name="record_id" type="BTREE">
+			<column>record_id</column>
+		</index>
+		<index name="state" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="table_name" type="BTREE">
+			<column>table_name</column>
+		</index>
+		<index name="table_name_2" type="BTREE">
+			<column>table_name</column>
+			<column>record_id</column>
+			<column>field_name</column>
+		</index>
+	</table>
+	<table name="#__sellacious_mailqueue" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="context" type="varchar(50)" null="true" default="NULL"/>
+		<column name="type" type="varchar(20)" null="true" default="NULL"/>
+		<column name="reference" type="int" default="0"/>
+		<column name="recipients" type="text" null="true" default="NULL"/>
+		<column name="sender" type="text" null="true" default="NULL"/>
+		<column name="cc" type="text" null="true" default="NULL"/>
+		<column name="bcc" type="text" null="true" default="NULL"/>
+		<column name="replyto" type="text" null="true" default="NULL"/>
+		<column name="subject" type="text" null="true" default="NULL"/>
+		<column name="body" type="text" null="true" default="NULL"/>
+		<column name="is_html" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="test_mode" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="sent_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="response" type="text" null="true" default="NULL"/>
+		<column name="retries" type="int" default="0"/>
+		<column name="lock_token" type="varchar(30)" null="true" default="NULL"/>
+		<column name="lock_time" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_manufacturers" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="category_id" type="int" default="0"/>
+		<column name="title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="address" type="mediumtext" null="true" default="NULL"/>
+		<column name="code" type="varchar(50)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(250)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="is_featured" type="int" default="0"/>
+		<column name="product_count_active" type="int" default="0"/>
+		<column name="product_count_total" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_manufacturer_names" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="manufacturer_id" type="int" null="true" default="NULL"/>
+		<column name="user_id" type="int" null="true" default="NULL"/>
+		<column name="name" type="varchar(200)" null="true" default="NULL"/>
+		<index name="user_id_name" unique="true" type="BTREE">
+			<column>user_id</column>
+			<column>name</column>
+		</index>
+		<index name="manufacturer_id" type="BTREE">
+			<column>manufacturer_id</column>
+		</index>
+		<index name="user_id" type="BTREE">
+			<column>user_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_manufacturer_sellers" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="manufacturer_id" type="int"/>
+		<column name="seller_uid" type="int"/>
+		<column name="is_selling" type="int" default="0"/>
+		<column name="is_authorised" type="int" default="0"/>
+		<index name="idx_mfr_seller" unique="true" type="BTREE">
+			<column>manufacturer_id</column>
+			<column>seller_uid</column>
+		</index>
+		<index name="idx_manufacturer_id" type="BTREE">
+			<column>manufacturer_id</column>
+		</index>
+		<index name="idx_seller_uid" type="BTREE">
+			<column>seller_uid</column>
+		</index>
+	</table>
+	<table name="#__sellacious_media" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="table_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="record_id" type="int" default="0"/>
+		<column name="context" type="varchar(50)" null="true" default="NULL"/>
+		<column name="path" type="varchar(1000)" null="true" default="NULL"/>
+		<column name="original_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="label" type="varchar(100)" null="true" default="NULL"/>
+		<column name="type" type="varchar(100)" null="true" default="NULL"/>
+		<column name="size" type="int" default="0"/>
+		<column name="group" type="varchar(255)" null="true" default="NULL"/>
+		<column name="doc_type" type="varchar(50)" null="true" default="NULL"/>
+		<column name="doc_reference" type="varchar(100)" null="true" default="NULL"/>
+		<column name="protected" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="on_cloud" type="int" default="0"/>
+		<column name="is_external" type="int" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="context" type="BTREE">
+			<column>context</column>
+		</index>
+		<index name="ordering" type="BTREE">
+			<column>ordering</column>
+		</index>
+		<index name="original_name" type="BTREE">
+			<column>original_name</column>
+		</index>
+		<index name="record_id" type="BTREE">
+			<column>record_id</column>
+		</index>
+		<index name="size" type="BTREE">
+			<column>size</column>
+		</index>
+		<index name="state" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="table_name" type="BTREE">
+			<column>table_name</column>
+		</index>
+		<index name="type" type="BTREE">
+			<column>type</column>
+		</index>
+		<index name="on_cloud" type="BTREE">
+			<column>on_cloud</column>
+		</index>
+		<index name="is_external" type="BTREE">
+			<column>is_external</column>
+		</index>
+		<index name="table_name_2" type="BTREE">
+			<column>table_name</column>
+			<column>record_id</column>
+			<column>context</column>
+		</index>
+	</table>
+	<table name="#__sellacious_messages" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="parent_id" type="int" default="0"/>
+		<column name="sender" type="int" default="0"/>
+		<column name="recipient" type="int" default="0"/>
+		<column name="is_read" type="int" default="0"/>
+		<column name="title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(250)" null="true" default="NULL"/>
+		<column name="path" type="text" null="true" default="NULL"/>
+		<column name="body" type="text" null="true" default="NULL"/>
+		<column name="context" type="varchar(30)" null="true" default="NULL"/>
+		<column name="ref_id" type="int" default="0"/>
+		<column name="date_sent" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="level" type="int" default="0"/>
+		<column name="remote_ip" type="varchar(40)" null="true" default="NULL"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_message_recipients" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="message_id" type="int" default="0"/>
+		<column name="recipient" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_mimes" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="extension" type="varchar(20)" null="true" default="NULL"/>
+		<column name="mime" type="varchar(100)" null="true" default="NULL"/>
+		<column name="category" type="varchar(20)" null="true" default="NULL"/>
+		<column name="note" type="varchar(250)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="extension_mime" unique="true" type="BTREE">
+			<column>extension</column>
+			<column>mime</column>
+		</index>
+		<index name="content" type="BTREE">
+			<column>category</column>
+		</index>
+	</table>
+	<table name="#__sellacious_orders" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="parent_id" type="int" default="0"/>
+		<column name="cart_hash" type="varchar(150)" null="true" default="NULL"/>
+		<column name="order_number" type="varchar(50)" null="true" default="NULL"/>
+		<column name="customer_uid" type="int" default="0"/>
+		<column name="customer_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="customer_email" type="varchar(100)" null="true" default="NULL"/>
+		<column name="customer_reg_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="customer_ip" type="varchar(30)" null="true" default="NULL"/>
+		<column name="bt_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_first_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_middle_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_last_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_address" type="text" null="true" default="NULL"/>
+		<column name="bt_district" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_landmark" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_city" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_state" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_state_id" type="int" default="0"/>
+		<column name="bt_zip" type="varchar(10)" null="true" default="NULL"/>
+		<column name="bt_country" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_country_id" type="int" default="0"/>
+		<column name="bt_mobile" type="varchar(20)" null="true" default="NULL"/>
+		<column name="bt_company" type="varchar(200)" null="true" default="NULL"/>
+		<column name="bt_po_box" type="varchar(50)" null="true" default="NULL"/>
+		<column name="bt_province" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_street" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_locality" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_settlement" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_municipality" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_federal_entity" type="varchar(100)" null="true" default="NULL"/>
+		<column name="bt_residential" type="int" default="0"/>
+		<column name="st_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_first_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_middle_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_last_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_address" type="text" null="true" default="NULL"/>
+		<column name="st_district" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_landmark" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_city" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_state" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_state_id" type="int" default="0"/>
+		<column name="st_zip" type="varchar(10)" null="true" default="NULL"/>
+		<column name="st_country" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_country_id" type="int" default="0"/>
+		<column name="st_mobile" type="varchar(20)" null="true" default="NULL"/>
+		<column name="st_company" type="varchar(200)" null="true" default="NULL"/>
+		<column name="st_po_box" type="varchar(50)" null="true" default="NULL"/>
+		<column name="st_province" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_street" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_locality" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_settlement" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_municipality" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_federal_entity" type="varchar(100)" null="true" default="NULL"/>
+		<column name="st_residential" type="int" default="0"/>
+		<column name="bt_same_st" type="int" default="0"/>
+		<column name="currency" type="varchar(5)" null="true" default="NULL"/>
+		<column name="product_total" type="double" default="0"/>
+		<column name="product_taxes" type="double" default="0"/>
+		<column name="product_discounts" type="double" default="0"/>
+		<column name="product_subtotal" type="double" default="0"/>
+		<column name="product_shipping" type="double" default="0"/>
+		<column name="product_shipping_taxes" type="double" default="0"/>
+		<column name="product_shipping_discounts" type="double" default="0"/>
+		<column name="product_shipping_subtotal" type="double" default="0"/>
+		<column name="product_ship_tbd" type="int" default="0"/>
+		<column name="shipping_rule" type="varchar(100)" null="true" default="NULL"/>
+		<column name="shipping_rule_id" type="int" default="0"/>
+		<column name="shipping_handler" type="varchar(100)" null="true" default="NULL"/>
+		<column name="shipping_service" type="varchar(100)" null="true" default="NULL"/>
+		<column name="shipping_service_code" type="varchar(100)" null="true" default="NULL"/>
+		<column name="shipping_params" type="text" null="true" default="NULL"/>
+		<column name="seller_shipping_rules" type="text" null="true" default="NULL"/>
+		<column name="seller_shipping_rule_ids" type="text" null="true" default="NULL"/>
+		<column name="checkout_forms" type="text" null="true" default="NULL"/>
+		<column name="cart_total" type="double" default="0"/>
+		<column name="cart_taxes" type="double" default="0"/>
+		<column name="cart_discounts" type="double" default="0"/>
+		<column name="grand_total" type="double" default="0"/>
+		<column name="order_status" type="varchar(30)" null="true" default="NULL"/>
+		<column name="shoprules" type="text" null="true" default="NULL"/>
+		<column name="shipping_shoprules" type="text" null="true" default="NULL"/>
+		<column name="test_mode" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="customer_uid" type="BTREE">
+			<column>customer_uid</column>
+		</index>
+		<index name="order_number" type="BTREE">
+			<column>order_number</column>
+		</index>
+	</table>
+	<table name="#__sellacious_order_delivery_slot" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="order_item_id" type="int" default="0"/>
+		<column name="slot_from_time" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="slot_to_time" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="full_day" type="tinyint(4)" default="0"/>
+		<column name="source" type="varchar(25)" null="true" default="NULL"/>
+		<column name="status" type="tinyint(4)" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_order_invoices" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="item_uid" type="varchar(255)" null="true" default="NULL"/>
+		<column name="invoice_number" type="varchar(250)" null="true" default="NULL"/>
+		<column name="invoice_data" type="text" null="true" default="NULL"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_rma_requests" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="item_uid" type="varchar(50)" null="true" default="NULL"/>
+		<column name="context" type="varchar(150)" null="true" default="NULL"/>
+		<column name="order_payment_id" type="int" default="0"/>
+		<column name="order_status_id" type="int" default="0"/>
+		<column name="request_status" type="int" default="0"/>
+		<column name="refunded_to_source" type="varchar(250)" null="true" default="NULL"/>
+		<column name="refund_to_source_status" type="int" default="0"/>
+		<column name="refund_source_response" type="text" null="true" default="NULL"/>
+		<column name="manual_payment" type="int" default="0"/>
+		<column name="payment_mode" type="varchar(255)" default=""/>
+		<column name="payment_comments" type="text" null="true" default="NULL"/>
+		<column name="payment_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_rma_request_status" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="request_id" type="int" default="0"/>
+		<column name="total_amount" type="double" default="0"/>
+		<column name="refunded_amount" type="double" default="0"/>
+		<column name="approval_status" type="int" default="0"/>
+		<column name="status_id" type="int" default="0"/>
+		<column name="notes" type="text" null="true" default="NULL"/>
+		<column name="customer_notes" type="text" null="true" default="NULL"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_order_items" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="item_uid" type="varchar(50)" null="true" default="NULL"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="product_title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="product_type" type="varchar(30)" null="true" default="NULL"/>
+		<column name="product_categories" type="text" null="true" default="NULL"/>
+		<column name="product_listing_type" type="varchar(50)" null="true" default="NULL"/>
+		<column name="local_sku" type="varchar(100)" null="true" default="NULL"/>
+		<column name="marketplace_sku" type="varchar(250)" null="true" default="NULL"/>
+		<column name="manufacturer_sku" type="varchar(100)" null="true" default="NULL"/>
+		<column name="manufacturer_id" type="int" default="0"/>
+		<column name="manufacturer_title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="features" type="text" null="true" default="NULL"/>
+		<column name="dimension" type="text" null="true" default="NULL"/>
+		<column name="specifications" type="text" null="true" default="NULL"/>
+		<column name="variant_id" type="int" default="0"/>
+		<column name="variant_title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="variant_sku" type="varchar(100)" null="true" default="NULL"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="seller_email" type="varchar(100)" null="true" default="NULL"/>
+		<column name="seller_code" type="varchar(100)" null="true" default="NULL"/>
+		<column name="seller_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="seller_company" type="varchar(100)" null="true" default="NULL"/>
+		<column name="seller_money_back" type="int" default="0"/>
+		<column name="seller_flat_shipping" type="int" default="0"/>
+		<column name="seller_whats_in_box" type="text" null="true" default="NULL"/>
+		<column name="return_days" type="int" default="0"/>
+		<column name="return_tnc" type="text" null="true" default="NULL"/>
+		<column name="exchange_days" type="int" default="0"/>
+		<column name="exchange_tnc" type="text" null="true" default="NULL"/>
+		<column name="cost_price" type="double" default="0"/>
+		<column name="price_margin" type="double" default="0"/>
+		<column name="price_perc_margin" type="int" default="0"/>
+		<column name="list_price" type="double" default="0"/>
+		<column name="calculated_price" type="double" default="0"/>
+		<column name="override_price" type="double" default="0"/>
+		<column name="product_price" type="double" default="0"/>
+		<column name="sales_price" type="double" default="0"/>
+		<column name="variant_price" type="double" default="0"/>
+		<column name="basic_price" type="double" default="0"/>
+		<column name="discount_amount" type="double" default="0"/>
+		<column name="tax_amount" type="double" default="0"/>
+		<column name="shipping_rule" type="varchar(100)" null="true" default="NULL"/>
+		<column name="shipping_rule_id" type="int" default="0"/>
+		<column name="shipping_handler" type="varchar(100)" null="true" default="NULL"/>
+		<column name="shipping_service" type="varchar(100)" null="true" default="NULL"/>
+		<column name="shipping_service_code" type="varchar(100)" null="true" default="NULL"/>
+		<column name="shipping_free" type="int" default="0"/>
+		<column name="shipping_amount" type="double" default="0"/>
+		<column name="shipping_taxes" type="double" default="0"/>
+		<column name="shipping_discounts" type="double" default="0"/>
+		<column name="shipping_subtotal" type="double" default="0"/>
+		<column name="shipping_tbd" type="int" default="0"/>
+		<column name="shipping_rules" type="text" null="true" default="NULL"/>
+		<column name="shipping_note" type="varchar(200)" null="true" default="NULL"/>
+		<column name="shoprules" type="text" null="true" default="NULL"/>
+		<column name="shipping_shoprules" type="text" null="true" default="NULL"/>
+		<column name="quantity" type="int" default="0"/>
+		<column name="sub_total" type="double" default="0"/>
+		<column name="subtotal_with_shipping" type="double" null="true" default="NULL"/>
+		<column name="cart_id" type="varchar(50)" null="true" default="NULL"/>
+		<column name="transaction_id" type="varchar(100)" null="true" default="NULL"/>
+		<column name="source_id" type="varchar(100)" null="true" default="NULL"/>
+		<column name="reviewed" type="int" default="0"/>
+		<column name="reviewed_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="item_uid" type="BTREE">
+			<column>item_uid</column>
+		</index>
+		<index name="local_sku" type="BTREE">
+			<column>local_sku</column>
+		</index>
+		<index name="manufacturer_id" type="BTREE">
+			<column>manufacturer_id</column>
+		</index>
+		<index name="order_id" type="BTREE">
+			<column>order_id</column>
+		</index>
+		<index name="product_id" type="BTREE">
+			<column>product_id</column>
+		</index>
+		<index name="seller_uid" type="BTREE">
+			<column>seller_uid</column>
+		</index>
+		<index name="variant_id" type="BTREE">
+			<column>variant_id</column>
+		</index>
+		<index name="variant_sku" type="BTREE">
+			<column>variant_sku</column>
+		</index>
+	</table>
+	<table name="#__sellacious_order_package_items" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="order_item_id" type="int" default="0"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="product_sku" type="varchar(50)" null="true" default="NULL"/>
+		<column name="product_title" type="varchar(500)" null="true" default="NULL"/>
+		<column name="variant_id" type="int" default="0"/>
+		<column name="variant_sku" type="varchar(50)" null="true" default="NULL"/>
+		<column name="variant_title" type="varchar(500)" null="true" default="NULL"/>
+		<column name="manufacturer_id" type="int" default="0"/>
+		<column name="manufacturer_sku" type="varchar(50)" null="true" default="NULL"/>
+		<column name="type" type="varchar(50)" null="true" default="NULL"/>
+		<column name="code" type="varchar(20)" null="true" default="NULL"/>
+		<column name="extras" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_order_shipments" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="item_uid" type="varchar(100)" null="true" default="NULL"/>
+		<column name="shipper" type="varchar(50)" null="true" default="NULL"/>
+		<column name="tracking_url" type="varchar(500)" null="true" default="NULL"/>
+		<column name="tracking_number" type="varchar(100)" null="true" default="NULL"/>
+		<column name="ship_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="source_address" type="text" null="true" default="NULL"/>
+		<column name="source_district" type="varchar(100)" null="true" default="NULL"/>
+		<column name="source_city" type="varchar(150)" null="true" default="NULL"/>
+		<column name="source_state" type="varchar(150)" null="true" default="NULL"/>
+		<column name="source_country" type="varchar(150)" null="true" default="NULL"/>
+		<column name="source_zip" type="varchar(20)" null="true" default="NULL"/>
+		<column name="item_serial" type="varchar(150)" null="true" default="NULL"/>
+		<column name="ship_notes" type="text" null="true" default="NULL"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_order_shiprates" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="item_uid" type="varchar(100)" null="true" default="NULL"/>
+		<column name="rule_id" type="int" default="0"/>
+		<column name="rule_title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="rule_handler" type="varchar(150)" null="true" default="NULL"/>
+		<column name="amount" type="double" default="0"/>
+		<column name="tbd" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_order_status" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="item_uid" type="varchar(50)" null="true" default="NULL"/>
+		<column name="status" type="int" default="0"/>
+		<column name="notes" type="text" null="true" default="NULL"/>
+		<column name="customer_notes" type="text" null="true" default="NULL"/>
+		<column name="shipment" type="text" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_package_items" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="package_id" type="int" default="0"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="variant_id" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="package_id" unique="true" type="BTREE">
+			<column>package_id</column>
+			<column>product_id</column>
+			<column>variant_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_package_sellers" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="psx_id" type="int" default="0"/>
+		<column name="listing_type" type="int" default="0"/>
+		<column name="item_condition" type="int" default="0"/>
+		<column name="flat_shipping" type="int" default="0"/>
+		<column name="shipping_flat_fee" type="double" default="0"/>
+		<column name="length" type="varchar(50)" null="true" default="NULL"/>
+		<column name="width" type="varchar(50)" null="true" default="NULL"/>
+		<column name="height" type="varchar(50)" null="true" default="NULL"/>
+		<column name="weight" type="varchar(50)" null="true" default="NULL"/>
+		<column name="shipping_country" type="int" default="0"/>
+		<column name="shipping_state" type="int" default="0"/>
+		<column name="shipping_district" type="int" default="0"/>
+		<column name="shipping_city" type="int" default="0"/>
+		<column name="shipping_zip" type="int" default="0"/>
+		<column name="whats_in_box" type="text" null="true" default="NULL"/>
+		<column name="return_days" type="int" default="0"/>
+		<column name="return_tnc" type="text" null="true" default="NULL"/>
+		<column name="exchange_days" type="int" default="0"/>
+		<column name="exchange_tnc" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_paymentmethods" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(150)" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="handler" type="varchar(100)" null="true" default="NULL"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="success_status" type="int" default="0"/>
+		<column name="percent_fee" type="double" default="0"/>
+		<column name="flat_fee" type="double" default="0"/>
+		<column name="contexts" type="text" null="true" default="NULL"/>
+		<column name="allow_guest" type="int" default="0"/>
+		<column name="is_live" type="tinyint(4)" default="-1"/>
+		<column name="state" type="int" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_payments" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="context" type="varchar(30)" null="true" default="NULL"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="method_id" type="int" default="0"/>
+		<column name="beneficiary_id" type="int" default="0"/>
+		<column name="handler" type="varchar(50)" null="true" default="NULL"/>
+		<column name="method_name" type="varchar(150)" null="true" default="NULL"/>
+		<column name="handler_name" type="varchar(150)" null="true" default="NULL"/>
+		<column name="user_data" type="text" null="true" default="NULL"/>
+		<column name="data" type="text" null="true" default="NULL"/>
+		<column name="test_mode" type="int" default="0"/>
+		<column name="currency" type="varchar(5)" null="true" default="NULL"/>
+		<column name="flat_fee" type="double" default="0"/>
+		<column name="percent_fee" type="double" default="0"/>
+		<column name="order_amount" type="double" default="0"/>
+		<column name="fee_amount" type="double" default="0"/>
+		<column name="amount_payable" type="double" default="0"/>
+		<column name="notes" type="text" null="true" default="NULL"/>
+		<column name="customer_notes" type="text" null="true" default="NULL"/>
+		<column name="response_code" type="varchar(50)" null="true" default="NULL"/>
+		<column name="response_state" type="varchar(50)" null="true" default="NULL"/>
+		<column name="response_message" type="varchar(250)" null="true" default="NULL"/>
+		<column name="response_data" type="text" null="true" default="NULL"/>
+		<column name="transaction_id" type="varchar(150)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_permissions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="parent_id" type="int" default="0"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="level" type="int(10) unsigned" default="0"/>
+		<column name="name" type="varchar(50)" null="true" default="NULL"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="rules" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_asset_name" unique="true" type="BTREE">
+			<column>name</column>
+		</index>
+		<index name="idx_lft_rgt" type="BTREE">
+			<column>lft</column>
+			<column>rgt</column>
+		</index>
+		<index name="idx_parent_id" type="BTREE">
+			<column>parent_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_physical_sellers" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="psx_id" type="int" default="0"/>
+		<column name="listing_type" type="int" default="0"/>
+		<column name="item_condition" type="int" default="0"/>
+		<column name="flat_shipping" type="int" default="0"/>
+		<column name="shipping_flat_fee" type="double" default="0"/>
+		<column name="length" type="varchar(50)" null="true" default="NULL"/>
+		<column name="width" type="varchar(50)" null="true" default="NULL"/>
+		<column name="height" type="varchar(50)" null="true" default="NULL"/>
+		<column name="weight" type="varchar(50)" null="true" default="NULL"/>
+		<column name="shipping_country" type="int" default="0"/>
+		<column name="shipping_state" type="int" default="0"/>
+		<column name="shipping_district" type="int" default="0"/>
+		<column name="shipping_city" type="int" default="0"/>
+		<column name="shipping_zip" type="int" default="0"/>
+		<column name="whats_in_box" type="text" null="true" default="NULL"/>
+		<column name="return_days" type="int" default="0"/>
+		<column name="return_tnc" type="text" null="true" default="NULL"/>
+		<column name="exchange_days" type="int" default="0"/>
+		<column name="exchange_tnc" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="item_condition" type="BTREE">
+			<column>item_condition</column>
+		</index>
+		<index name="listing_type" type="BTREE">
+			<column>listing_type</column>
+		</index>
+		<index name="psx_id" type="BTREE">
+			<column>psx_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_productprices_clientcategory_xref" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_price_id" type="int" default="0"/>
+		<column name="cat_id" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_products" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="parent_id" type="int" default="0"/>
+		<column name="title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(250)" null="true" default="NULL"/>
+		<column name="type" type="varchar(20)" null="true" default="NULL"/>
+		<column name="local_sku" type="varchar(50)" null="true" default="NULL"/>
+		<column name="search_sku" type="varchar(50)" null="true" default="NULL"/>
+		<column name="marketplace_sku" type="varchar(250)" null="true" default="NULL"/>
+		<column name="manufacturer_sku" type="varchar(50)" null="true" default="NULL"/>
+		<column name="manufacturer_id" type="int" default="0"/>
+		<column name="features" type="text" null="true" default="NULL"/>
+		<column name="introtext" type="text" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="metakey" type="text" null="true" default="NULL"/>
+		<column name="metadesc" type="text" null="true" default="NULL"/>
+		<column name="primary_video_url" type="mediumtext" null="true" default="NULL"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="owned_by" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="tags" type="text" null="true" default="NULL"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<column name="language" type="varchar(7)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="alias" type="BTREE">
+			<column>alias</column>
+		</index>
+		<index name="created_by" type="BTREE">
+			<column>created_by</column>
+		</index>
+		<index name="language" type="BTREE">
+			<column>language</column>
+		</index>
+		<index name="local_sku" type="BTREE">
+			<column>local_sku</column>
+		</index>
+		<index name="idx_search_sku" type="BTREE">
+			<column>search_sku</column>
+		</index>
+		<index name="manufacturer_id" type="BTREE">
+			<column>manufacturer_id</column>
+		</index>
+		<index name="manufacturer_sku" type="BTREE">
+			<column>manufacturer_sku</column>
+		</index>
+		<index name="modified_by" type="BTREE">
+			<column>modified_by</column>
+		</index>
+		<index name="ordering" type="BTREE">
+			<column>ordering</column>
+		</index>
+		<index name="owned_by" type="BTREE">
+			<column>owned_by</column>
+		</index>
+		<index name="parent_id" type="BTREE">
+			<column>parent_id</column>
+		</index>
+		<index name="title" type="BTREE">
+			<column>title</column>
+		</index>
+		<index name="type" type="BTREE">
+			<column>type</column>
+		</index>
+		<index name="local_sku_2" type="BTREE">
+			<column>local_sku</column>
+			<column>marketplace_sku</column>
+		</index>
+		<index name="manufacturer_sku_2" type="BTREE">
+			<column>manufacturer_sku</column>
+			<column>manufacturer_id</column>
+		</index>
+		<index name="marketplace_sku" type="BTREE">
+			<column>marketplace_sku</column>
+		</index>
+		<index name="state" type="BTREE">
+			<column>state</column>
+		</index>
+	</table>
+	<table name="#__sellacious_product_buttons" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(150)" null="true" default="NULL"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_product_categories" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="product_id" type="int" default="0"/>
+		<column name="category_id" type="int" default="0"/>
+		<index name="product_category" unique="true" type="BTREE">
+			<column>product_id</column>
+			<column>category_id</column>
+		</index>
+		<index name="product_id" type="BTREE">
+			<column>product_id</column>
+		</index>
+		<index name="category_id" type="BTREE">
+			<column>category_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_product_gst" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="hsn_sac" type="varchar(255)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_product_package" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="whats_in_box" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_product_physical" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int"/>
+		<column name="length" type="varchar(50)"/>
+		<column name="width" type="varchar(50)"/>
+		<column name="height" type="varchar(50)"/>
+		<column name="weight" type="varchar(50)"/>
+		<column name="whats_in_box" type="text" null="true" default="NULL"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="product_id" type="BTREE">
+			<column>product_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_product_prices" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="qty_min" type="int" default="0"/>
+		<column name="qty_max" type="int" default="0"/>
+		<column name="sdate" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="edate" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="cost_price" type="double" default="0"/>
+		<column name="margin" type="double" default="0"/>
+		<column name="margin_type" type="int" default="0"/>
+		<column name="list_price" type="double" default="0"/>
+		<column name="calculated_price" type="double" default="0"/>
+		<column name="ovr_price" type="double" default="0"/>
+		<column name="product_price" type="double" default="0"/>
+		<column name="is_fallback" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="edate" type="BTREE">
+			<column>edate</column>
+		</index>
+		<index name="is_fallback" type="BTREE">
+			<column>is_fallback</column>
+		</index>
+		<index name="product_id" type="BTREE">
+			<column>product_id</column>
+		</index>
+		<index name="qty_max" type="BTREE">
+			<column>qty_max</column>
+		</index>
+		<index name="qty_min" type="BTREE">
+			<column>qty_min</column>
+		</index>
+		<index name="sdate" type="BTREE">
+			<column>sdate</column>
+		</index>
+		<index name="seller_uid" type="BTREE">
+			<column>seller_uid</column>
+		</index>
+		<index name="state" type="BTREE">
+			<column>state</column>
+		</index>
+	</table>
+	<table name="#__sellacious_product_queries" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int"/>
+		<column name="variant_id" type="int"/>
+		<column name="seller_uid" type="int"/>
+		<column name="query" type="text" null="true" default="NULL"/>
+		<column name="state" type="int"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_product_questions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="variant_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="questioner_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="questioner_email" type="varchar(100)" null="true" default="NULL"/>
+		<column name="question" type="text" null="true" default="NULL"/>
+		<column name="answer" type="text" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="replied" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="replied_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_product_sellers" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="seller_sku" type="varchar(50)" null="true" default="NULL"/>
+		<column name="disable_stock" type="int" default="0"/>
+		<column name="stock" type="int" default="0"/>
+		<column name="over_stock" type="int" default="0"/>
+		<column name="stock_reserved" type="int" default="0"/>
+		<column name="stock_sold" type="int" default="0"/>
+		<column name="pricing_type" type="varchar(50)" null="true" default="NULL"/>
+		<column name="price_display" type="int" default="0"/>
+		<column name="cost_price" type="double" default="0"/>
+		<column name="margin" type="double" default="0"/>
+		<column name="margin_type" type="int" default="0"/>
+		<column name="list_price" type="double" default="0"/>
+		<column name="calculated_price" type="double" default="0"/>
+		<column name="ovr_price" type="double" default="0"/>
+		<column name="product_price" type="double" default="0"/>
+		<column name="query_form" type="text" null="true" default="NULL"/>
+		<column name="quantity_min" type="int" default="0"/>
+		<column name="quantity_max" type="int" default="0"/>
+		<column name="product_address" type="mediumtext" null="true" default="NULL"/>
+		<column name="product_location" type="varchar(100)" null="true" default="NULL"/>
+		<column name="loc_country" type="varchar(120)" null="true" default=""/>
+		<column name="loc_state" type="varchar(120)" null="true" default=""/>
+		<column name="loc_district" type="varchar(120)" null="true" default=""/>
+		<column name="loc_city" type="varchar(120)" null="true" default=""/>
+		<column name="loc_locality" type="varchar(120)" null="true" default=""/>
+		<column name="loc_sublocality" type="varchar(120)" null="true" default=""/>
+		<column name="loc_zip" type="varchar(10)" null="true" default=""/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="disable_stock" type="BTREE">
+			<column>disable_stock</column>
+		</index>
+		<index name="over_stock" type="BTREE">
+			<column>over_stock</column>
+		</index>
+		<index name="pricing_type" type="BTREE">
+			<column>pricing_type</column>
+		</index>
+		<index name="product_id" type="BTREE">
+			<column>product_id</column>
+		</index>
+		<index name="seller_sku" type="BTREE">
+			<column>seller_sku</column>
+		</index>
+		<index name="seller_uid" type="BTREE">
+			<column>seller_uid</column>
+		</index>
+		<index name="state" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="stock" type="BTREE">
+			<column>stock</column>
+		</index>
+		<index name="product_seller" type="BTREE">
+			<column>product_id</column>
+			<column>seller_uid</column>
+		</index>
+	</table>
+	<table name="#__sellacious_product_seller_slot_limits" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="slot_from_time" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="slot_to_time" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="full_day" type="tinyint(4)" default="0"/>
+		<column name="slot_limit" type="int" default="0"/>
+		<column name="slot_count" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_profiles" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="mobile" type="varchar(15)" null="true" default="NULL"/>
+		<column name="website" type="varchar(100)" null="true" default="NULL"/>
+		<column name="currency" type="varchar(10)" null="true" default="NULL"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_pvs_barcodes" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="variant_id" type="int" default="0"/>
+		<column name="barcode" type="varchar(50)" null="true" default="NULL"/>
+		<column name="ean13" type="varchar(50)" null="true" default="NULL"/>
+		<column name="ean8" type="varchar(50)" null="true" default="NULL"/>
+		<column name="jan13" type="varchar(50)" null="true" default="NULL"/>
+		<column name="isbn" type="varchar(50)" null="true" default="NULL"/>
+		<column name="issn" type="varchar(50)" null="true" default="NULL"/>
+		<column name="upca" type="varchar(50)" null="true" default="NULL"/>
+		<column name="upce" type="varchar(50)" null="true" default="NULL"/>
+		<column name="itf14" type="varchar(50)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="product_id" type="BTREE">
+			<column>product_id</column>
+		</index>
+		<index name="seller_uid" type="BTREE">
+			<column>seller_uid</column>
+		</index>
+		<index name="variant_id" type="BTREE">
+			<column>variant_id</column>
+		</index>
+		<index name="barcode" type="BTREE">
+			<column>barcode</column>
+		</index>
+		<index name="ean13" type="BTREE">
+			<column>ean13</column>
+		</index>
+		<index name="ean8" type="BTREE">
+			<column>ean8</column>
+		</index>
+		<index name="jan13" type="BTREE">
+			<column>jan13</column>
+		</index>
+		<index name="isbn" type="BTREE">
+			<column>isbn</column>
+		</index>
+		<index name="issn" type="BTREE">
+			<column>issn</column>
+		</index>
+		<index name="upca" type="BTREE">
+			<column>upca</column>
+		</index>
+		<index name="upce" type="BTREE">
+			<column>upce</column>
+		</index>
+		<index name="itf14" type="BTREE">
+			<column>itf14</column>
+		</index>
+		<index name="pvs" type="BTREE">
+			<column>product_id</column>
+			<column>seller_uid</column>
+			<column>variant_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_ratings" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="variant_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="author_id" type="int" default="0"/>
+		<column name="author_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="author_email" type="varchar(100)" null="true" default="NULL"/>
+		<column name="buyer" type="int" default="0"/>
+		<column name="type" type="varchar(15)" null="true" default="NULL"/>
+		<column name="rating" type="int" default="0"/>
+		<column name="title" type="varchar(150)" null="true" default="NULL"/>
+		<column name="comment" type="varchar(2000)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="reported" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_relatedproduct_groups" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(255)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(255)" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="label_as_related" type="varchar(255)" null="true" default="NULL"/>
+		<column name="label_for_related" type="varchar(255)" null="true" default="NULL"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="is_collection" type="tinyint(4)" default="0"/>
+		<column name="protected" type="tinyint(4)" default="0"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_relatedproducts_xref" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="group_id" type="int" default="0"/>
+		<column name="parent_product_id" type="int" default="0"/>
+		<column name="child_product_id" type="int" default="0"/>
+		<index name="group_id" unique="true" type="BTREE">
+			<column>group_id</column>
+			<column>parent_product_id</column>
+			<column>child_product_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_reports" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(255)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(255)" null="true" default="NULL"/>
+		<column name="handler" type="varchar(255)" null="true" default="NULL"/>
+		<column name="columns" type="text" null="true" default="NULL"/>
+		<column name="filter" type="text" null="true" default="NULL"/>
+		<column name="state" type="int" default="1"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_reports_permissions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="report_id" type="int" default="0"/>
+		<column name="user_cat_id" type="int" default="0"/>
+		<column name="permission_type" type="varchar(255)" null="true" default="NULL"/>
+	</table>
+	<table name="#__sellacious_rule_products" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="context" type="varchar(50)" null="true" default="NULL"/>
+		<column name="rule_id" type="int" default="0"/>
+		<column name="class_id" type="int" default="0"/>
+		<column name="product_id" type="varchar(100)" null="true" default="NULL"/>
+		<column name="assignment" type="tinyint(4)" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_sellers" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="category_id" type="int" default="0"/>
+		<column name="title" type="varchar(250)" null="true" default="NULL"/>
+		<column name="code" type="varchar(50)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(250)" default=""/>
+		<column name="product_count_active" type="int" default="0"/>
+		<column name="product_count_total" type="int" default="0"/>
+		<column name="store_name" type="varchar(250)" null="true" default="NULL"/>
+		<column name="store_description" type="text" null="true" default="NULL"/>
+		<column name="store_address" type="mediumtext" null="true" default="NULL"/>
+		<column name="currency" type="varchar(5)" null="true" default="NULL"/>
+		<column name="commission" type="varchar(100)" null="true" default="NULL"/>
+		<column name="store_location" type="varchar(100)" null="true" default="NULL"/>
+		<column name="loc_country" type="varchar(120)" null="true" default=""/>
+		<column name="loc_state" type="varchar(120)" null="true" default=""/>
+		<column name="loc_district" type="varchar(120)" null="true" default=""/>
+		<column name="loc_city" type="varchar(120)" null="true" default=""/>
+		<column name="loc_locality" type="varchar(120)" null="true" default=""/>
+		<column name="loc_sublocality" type="varchar(120)" null="true" default=""/>
+		<column name="loc_zip" type="varchar(10)" null="true" default=""/>
+		<column name="ship_origin_address_line1" type="varchar(200)" null="true" default="NULL"/>
+		<column name="ship_origin_address_line2" type="varchar(200)" null="true" default="NULL"/>
+		<column name="ship_origin_address_line3" type="varchar(200)" null="true" default="NULL"/>
+		<column name="ship_origin_country" type="int" default="0"/>
+		<column name="ship_origin_state" type="int" default="0"/>
+		<column name="ship_origin_district" type="int" default="0"/>
+		<column name="ship_origin_zip" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="category_id" type="BTREE">
+			<column>category_id</column>
+		</index>
+		<index name="user_id" type="BTREE">
+			<column>user_id</column>
+		</index>
+		<index name="product_count_total" type="BTREE">
+			<column>product_count_total</column>
+		</index>
+		<index name="product_count_active" type="BTREE">
+			<column>product_count_active</column>
+		</index>
+	</table>
+	<table name="#__sellacious_seller_additional_info" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="terms" type="text" null="true" default="NULL"/>
+		<column name="warranty" type="text" null="true" default="NULL"/>
+		<column name="testing_fee" type="double" null="false" default="0"/>
+		<column name="testing_time" type="int" null="false" default="0"/>
+		<column name="units_burnt_in_testing" type="int" null="false" default="0"/>
+		<column name="testing_description" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="user_id" type="BTREE">
+			<column>user_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_seller_commissions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="product_catid" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="commission" type="varchar(15)" null="true" default="NULL"/>
+		<index name="seller_catid" unique="true" type="BTREE">
+			<column>seller_uid</column>
+			<column>product_catid</column>
+		</index>
+	</table>
+	<table name="#__sellacious_seller_listing" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="category_id" type="int" default="0"/>
+		<column name="recurrence" type="int" default="0"/>
+		<column name="days" type="int" default="0"/>
+		<column name="slots" type="int" default="0"/>
+		<column name="slot_fee" type="double" default="0"/>
+		<column name="fee_total" type="double" default="0"/>
+		<column name="publish_up" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="publish_down" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="subscription_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="carried_from" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="product_id" type="BTREE">
+			<column>product_id</column>
+			<column>seller_uid</column>
+		</index>
+		<index name="subscription_date" type="BTREE">
+			<column>subscription_date</column>
+		</index>
+		<index name="category_id" type="BTREE">
+			<column>category_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_seller_shippable" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="gl_id" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="is_legacy" type="int" default="1"/>
+		<index name="seller_gl_uid" unique="true" type="BTREE">
+			<column>seller_uid</column>
+			<column>gl_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_seller_time_slots" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="timing_id" type="int" default="0"/>
+		<column name="from_time" type="time" default="00:00:00"/>
+		<column name="to_time" type="time" default="00:00:00"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_seller_timings" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="type" type="varchar(50)" null="true" default="NULL"/>
+		<column name="week_day" type="int" default="0"/>
+		<column name="from_time" type="time" default="00:00:00"/>
+		<column name="to_time" type="time" default="00:00:00"/>
+		<column name="full_day" type="tinyint(4)" null="true" default="NULL"/>
+		<column name="slot_window" type="int" default="0"/>
+		<column name="slot_window_unit" type="varchar(50)" null="true" default="NULL"/>
+		<column name="today_availability" type="time" default="00:00:00"/>
+		<column name="state" type="tinyint(4)" default="1"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_shippingrules" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="method_name" type="varchar(100)" null="true" default="NULL"/>
+		<column name="amount" type="double" default="0"/>
+		<column name="amount_additional" type="double" default="0"/>
+		<column name="apply_on_all_products" type="tinyint(4)" default="1"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="config" type="text" null="true" default="NULL"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<column name="owned_by" type="int" default="0"/>
+		<column name="credit_to" type="varchar(20)" null="true" default="NULL"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_shippingrule_slabs" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="rule_id" type="int" default="0"/>
+		<column name="min" type="double" default="0"/>
+		<column name="max" type="double" default="0"/>
+		<column name="origin_country" type="int" default="0"/>
+		<column name="origin_state" type="int" default="0"/>
+		<column name="origin_zip" type="varchar(10)" null="true" default="NULL"/>
+		<column name="country" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="zip" type="varchar(10)" null="true" default="NULL"/>
+		<column name="price" type="double" default="0"/>
+		<column name="u" type="int" default="0"/>
+	</table>
+	<table name="#__sellacious_shiprule_next_time_rates" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="shippingrule_id" type="int" default="0"/>
+		<column name="next_x_time" type="text" null="true" default="NULL"/>
+		<column name="amount" type="double" default="0"/>
+		<column name="add_to_slot_rates" type="tinyint(4)" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_shiprule_time_slot_rates" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="shippingrule_id" type="int" default="0"/>
+		<column name="slot_id" type="int" default="0"/>
+		<column name="amount" type="double" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_shoprules" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(100)" null="true" default="NULL"/>
+		<column name="terms" type="text" null="true" default="NULL"/>
+		<column name="parent_id" type="int" default="0"/>
+		<column name="level" type="int" default="0"/>
+		<column name="path" type="varchar(500)" null="true" default="NULL"/>
+		<column name="type" type="varchar(10)" null="true" default="NULL"/>
+		<column name="method_name" type="varchar(100)" default="*"/>
+		<column name="filterable" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="ledger_id" type="int" default="0"/>
+		<column name="amount" type="varchar(20)" null="true" default="NULL"/>
+		<column name="sum_method" type="varchar(20)" null="true" default="NULL"/>
+		<column name="apply_on_all_products" type="tinyint(4)" default="0"/>
+		<column name="apply_rule_on_price_display" type="tinyint(4)" default="0"/>
+		<column name="apply_rule_on_list_price" type="tinyint(4)" default="0"/>
+		<column name="protected" type="tinyint(4)" null="true" default="NULL"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="publish_up" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="publish_down" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_shoprule_class" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(100)" null="true" default="NULL"/>
+		<column name="type" type="varchar(10)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="group_id" unique="true" type="BTREE">
+			<column>title</column>
+			<column>alias</column>
+		</index>
+	</table>
+	<table name="#__sellacious_shoprule_slabs" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="rule_id" type="int"/>
+		<column name="min" type="double" default="0"/>
+		<column name="max" type="double" default="0"/>
+		<column name="origin_country" type="int" default="0"/>
+		<column name="origin_state" type="int" default="0"/>
+		<column name="origin_zip" type="varchar(10)" null="true" default="NULL"/>
+		<column name="country" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="zip" type="varchar(10)" null="true" default="NULL"/>
+		<column name="price" type="double" default="0"/>
+		<column name="unit" type="varchar(20)" null="true" default="NULL"/>
+	</table>
+	<table name="#__sellacious_splcategories" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(100)" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="recurrence" type="int" default="0"/>
+		<column name="fee_amount" type="varchar(50)" null="true" default="NULL"/>
+		<column name="images" type="mediumtext" null="true" default="NULL"/>
+		<column name="usergroups" type="text" null="true" default="NULL"/>
+		<column name="parent_id" type="int" default="0"/>
+		<column name="level" type="int" default="0"/>
+		<column name="path" type="varchar(500)" null="true" default="NULL"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="is_core" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<column name="access" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_staffs" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="category_id" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_statuses" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="type" type="varchar(50)" null="true" default="NULL"/>
+		<column name="context" type="varchar(100)" null="true" default="NULL"/>
+		<column name="stock" type="varchar(10)" null="true" default="NULL"/>
+		<column name="is_stable" type="tinyint(4)" default="0"/>
+		<column name="notes_required" type="int" default="0"/>
+		<column name="allow_change_to" type="text" null="true" default="NULL"/>
+		<column name="alert" type="text" null="true" default="NULL"/>
+		<column name="usergroups" type="text" null="true" default="NULL"/>
+		<column name="color_code" type="varchar(20)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="is_core" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_transactions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="txn_number" type="varchar(20)" null="true" default="NULL"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="order_id" type="int" default="0"/>
+		<column name="order_item_id" type="int" default="0"/>
+		<column name="context" type="varchar(100)" null="true" default="NULL"/>
+		<column name="context_id" type="int" default="0"/>
+		<column name="reason" type="varchar(100)" null="true" default="NULL"/>
+		<column name="crdr" type="varchar(4)" null="true" default="NULL"/>
+		<column name="amount" type="double" default="0"/>
+		<column name="currency" type="varchar(5)" null="true" default="NULL"/>
+		<column name="balance" type="double" default="0"/>
+		<column name="txn_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="payment_method_id" type="int" default="0"/>
+		<column name="payment_params" type="mediumtext" null="true" default="NULL"/>
+		<column name="notes" type="mediumtext" null="true" default="NULL"/>
+		<column name="user_notes" type="mediumtext" null="true" default="NULL"/>
+		<column name="admin_notes" type="mediumtext" null="true" default="NULL"/>
+		<column name="approved_by" type="int" default="0"/>
+		<column name="approval_date" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="tags" type="varchar(250)" null="true" default="NULL"/>
+		<column name="locked_reason" type="mediumtext" null="true" default="NULL"/>
+		<column name="locked_until" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="state" type="int" default="0"/>
+		<column name="test_mode" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="mediumtext" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="context_id" type="BTREE">
+			<column>context_id</column>
+		</index>
+		<index name="created_by" type="BTREE">
+			<column>created_by</column>
+		</index>
+		<index name="created" type="BTREE">
+			<column>created</column>
+		</index>
+		<index name="modified" type="BTREE">
+			<column>modified</column>
+		</index>
+		<index name="order_id" type="BTREE">
+			<column>order_id</column>
+		</index>
+		<index name="payment_method_id" type="BTREE">
+			<column>payment_method_id</column>
+		</index>
+		<index name="state" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="user_id" type="BTREE">
+			<column>user_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_translations" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="language_code" type="varchar(7)" null="true" default="NULL"/>
+		<column name="reference_id" type="int" default="0"/>
+		<column name="reference_table" type="varchar(100)" null="true" default="NULL"/>
+		<column name="reference_field" type="varchar(100)" null="true" default="NULL"/>
+		<column name="value" type="mediumtext" null="true" default="NULL"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_legal_documents" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="category_id" type="int" default="0"/>
+		<column name="type" type="varchar(25)" null="true" default="NULL"/>
+		<column name="content" type="longtext" null="true" default="NULL"/>
+		<column name="version" type="varchar(25)" null="true" default="NULL"/>
+		<column name="active" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_version_category" unique="true" type="BTREE">
+			<column>category_id</column>
+			<column>version</column>
+		</index>
+	</table>
+	<table name="#__sellacious_user_document_agreement" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="document_id" type="int" default="0"/>
+		<column name="country" type="varchar(100)" null="true" default="NULL"/>
+		<column name="state_loc" type="varchar(100)" null="true" default="NULL"/>
+		<column name="city" type="varchar(100)" null="true" default="NULL"/>
+		<column name="ip" type="varchar(40)" null="true" default="NULL"/>
+		<column name="agreed_at" type="timestamp" default="0000-00-00 00:00:00"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_user_favorites" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="context" type="varchar(255)" null="true" default="NULL"/>
+		<column name="author_id" type="int" default="0"/>
+		<column name="record_id" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_user_gst" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="user_email" type="varchar(100)" null="true" default="NULL"/>
+		<column name="gst_num" type="varchar(50)" null="true" default="NULL"/>
+		<column name="pan_num" type="varchar(50)" null="true" default="NULL"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="user_id" unique="true" type="BTREE">
+			<column>user_id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_variants" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="title" type="varchar(100)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(100)" null="true" default="NULL"/>
+		<column name="local_sku" type="varchar(50)" null="true" default="NULL"/>
+		<column name="features" type="text" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="state" type="int" default="1"/>
+		<column name="owned_by" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="tags" type="text" null="true" default="NULL"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="alias" unique="true" type="BTREE">
+			<column>alias</column>
+			<column>product_id</column>
+		</index>
+		<index name="title" type="BTREE">
+			<column>title</column>
+		</index>
+		<index name="local_sku" type="BTREE">
+			<column>local_sku</column>
+		</index>
+		<index name="product_id" type="BTREE">
+			<column>product_id</column>
+		</index>
+		<index name="state" type="BTREE">
+			<column>state</column>
+		</index>
+	</table>
+	<table name="#__sellacious_variant_sellers" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="variant_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="price_mod" type="double" default="0"/>
+		<column name="price_mod_perc" type="int" default="0"/>
+		<column name="stock" type="int" default="0"/>
+		<column name="over_stock" type="int" default="0"/>
+		<column name="stock_reserved" type="int" default="0"/>
+		<column name="stock_sold" type="int" default="0"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="variant_id" type="BTREE">
+			<column>variant_id</column>
+			<column>seller_uid</column>
+		</index>
+		<index name="variant_id_only" type="BTREE">
+			<column>variant_id</column>
+		</index>
+		<index name="seller_uid" type="BTREE">
+			<column>seller_uid</column>
+		</index>
+	</table>
+	<table name="#__sellacious_viewtemplates" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(255)" null="true" default="NULL"/>
+		<column name="alias" type="varchar(250)" null="true" default="NULL"/>
+		<column name="body" type="text" null="true" default="NULL"/>
+		<column name="context" type="varchar(50)" null="true" default="NULL"/>
+		<column name="state" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_viewtemplate_defaults" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="context" type="varchar(250)" null="true" default="NULL"/>
+		<column name="body" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_wishlist" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="product_id" type="int" default="0"/>
+		<column name="variant_id" type="int" default="0"/>
+		<column name="seller_uid" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int" default="0"/>
+		<column name="modified" type="timestamp" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__languages_strings" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="lang_constant" type="varchar(500)" null="true" default="NULL"/>
+		<column name="orig_text" type="text" null="true" default="NULL"/>
+		<column name="client" type="varchar(10)" null="true" default="NULL"/>
+		<column name="extension" type="varchar(100)" null="true" default="NULL"/>
+		<column name="filename" type="varchar(100)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_payment_charges" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="payment_id" type="int" default="0"/>
+		<column name="context" type="varchar(255)" null="true" default="NULL"/>
+		<column name="context_id" type="varchar(255)" null="true" default="NULL"/>
+		<column name="shipping" type="double" default="0"/>
+		<column name="tax_amount" type="double" default="0"/>
+		<column name="discount" type="double" default="0"/>
+		<column name="total" type="double" default="0"/>
+	</table>
+	<table name="#__sellacious_stats_logs" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="changed_products" type="int" default="0"/>
+		<column name="total_products" type="int" default="0"/>
+		<column name="changed_variants" type="int" default="0"/>
+		<column name="total_variants" type="int" default="0"/>
+		<column name="changed_listings" type="int" default="0"/>
+		<column name="total_listings" type="int" default="0"/>
+		<column name="created" type="timestamp" default="0000-00-00 00:00:00"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__sellacious_manufacturer_category" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="category_id" type="int"/>
+		<column name="manufacturer_id" type="int"/>
+		<column name="item_count" type="int"/>
+	</table>
+	<table name="#__sellacious_files_index" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="path" type="varchar(255)"/>
+		<column name="path_cs" type="varchar(255)"/>
+		<column name="state" type="int" default="1"/>
+		<column name="modified" type="timestamp" null="true" default="NULL"/>
+		<column name="ref_pattern" type="varchar(255)"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_path_cs" unique="true" type="BTREE">
+			<column>path_cs</column>
+		</index>
+		<index name="idx_path" type="BTREE">
+			<column>path</column>
+		</index>
+		<index name="idx_state" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="idx_path_state" type="BTREE">
+			<column>path</column>
+			<column>state</column>
+		</index>
+		<index name="idx_path_cs_state" type="BTREE">
+			<column>path_cs</column>
+			<column>state</column>
+		</index>
+	</table>
+	<table name="#__sellacious_files_index_linked" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="path_id" type="int"/>
+		<column name="media_id" type="int"/>
+		<column name="modified" type="timestamp" default="CURRENT_TIMESTAMP" extra="ON UPDATE CURRENT_TIMESTAMP"/>
+		<index name="idx_path_id_media_id" unique="true" type="BTREE">
+			<column>path_id</column>
+			<column>media_id</column>
+		</index>
+		<index name="idx_path_id" type="BTREE">
+			<column>path_id</column>
+		</index>
+		<index name="idx_media_id" type="BTREE">
+			<column>media_id</column>
+		</index>
+	</table>
+</schema>

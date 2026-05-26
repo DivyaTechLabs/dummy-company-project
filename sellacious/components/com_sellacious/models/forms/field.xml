@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="basic" label="COM_SELLACIOUS_FIELD_FIELDSET_BASIC">
+		<field
+			name="id"
+			type="hidden"
+			default="0"
+			readonly="true"
+		/>
+		<field
+			name="is_protected"
+			type="hidden"
+			default="0"
+			readonly="true"
+			filter="unset"
+		/>
+		<field
+			name="type"
+			type="FieldTypes"
+			label="COM_SELLACIOUS_FIELD_FIELD_TYPE_LABEL"
+			description="COM_SELLACIOUS_FIELD_FIELD_TYPE_DESC"
+			required="true"
+			default="fieldgroup"
+			class="w100p field-type"
+			onchange="Joomla.submitbutton('field.setType');"
+		>
+			<option value="fieldgroup">COM_SELLACIOUS_FIELD_FIELDTYPE_FIELDGROUP</option>
+		</field>
+	</fieldset>
+	<fieldset name="translations" label="COM_SELLACIOUS_FIELD_FIELDSET_TRANSLATIONS">
+		<fields name="translations">
+		</fields>
+	</fieldset>
+</form>

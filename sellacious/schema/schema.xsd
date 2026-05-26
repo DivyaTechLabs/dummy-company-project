@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+	<xs:element name="schema">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="table" maxOccurs="unbounded">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="column" maxOccurs="unbounded">
+								<xs:complexType>
+									<xs:attribute name="name" type="xs:string" use="required"/>
+									<xs:attribute name="type" type="xs:string" use="required"/>
+									<xs:attribute name="null" type="xs:boolean"/>
+									<xs:attribute name="default" type="xs:string"/>
+									<xs:attribute name="extra" type="xs:string"/>
+								</xs:complexType>
+							</xs:element>
+							<xs:element name="index" maxOccurs="unbounded" minOccurs="0">
+								<xs:complexType>
+									<xs:sequence>
+										<xs:element name="column" type="xs:string" maxOccurs="unbounded"/>
+									</xs:sequence>
+									<xs:attribute name="name" type="xs:string" use="required"/>
+									<xs:attribute name="unique" type="xs:boolean"/>
+									<xs:attribute name="type" type="xs:string"/>
+								</xs:complexType>
+							</xs:element>
+						</xs:sequence>
+						<xs:attribute name="name" type="xs:string" use="required"/>
+						<xs:attribute name="engine" type="xs:string"/>
+						<xs:attribute name="charset" type="xs:string"/>
+						<xs:attribute name="collation" type="xs:string"/>
+						<xs:attribute name="comment" type="xs:string"/>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+			<xs:attribute name="version" type="xs:string" use="required"/>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

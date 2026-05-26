@@ -1,0 +1,94 @@
+.message-thread {
+    width: 100%;
+    float: left;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    color: #434651;
+    background: #f4f6ff;
+}
+
+.message-history {
+    padding: 10px 20px 10px;
+    border-bottom: 2px solid white;
+    overflow-y: auto;
+    height: 300px;
+}
+
+.message-history ul {
+    list-style: none;
+}
+
+.message {
+    padding: 10px;
+}
+
+.message textarea {
+    width: 100%;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    resize: none;
+}
+
+.message-thread .message .btn-send {
+    text-transform: uppercase;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.message-introtext {
+    margin-bottom: 10px;
+}
+
+.message-data {
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.message-data-time {
+    padding-left: 6px;
+}
+
+.message-bubble {
+    padding: 10px 10px 1px 10px;
+    font-size: 15px;
+    border-radius: 7px;
+    margin-bottom: 5px;
+    max-width: 85%;
+    position: relative;
+    clear: both;
+    min-width: 100px !important;
+    display: inline-block;
+}
+.their-message:after {
+    left: 9px
+}
+.ctech-wrapper .message-bubble p {
+    margin-bottom: 0;
+}
+
+.message-body {
+    width: auto;
+    margin-bottom: 0.4rem;
+}
+.message .jff-uploader-filename {
+    padding: 4px 10px;
+    height: auto;
+    font-size: 12px;
+    border: 1px solid #e2e5ec;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    border-radius: 4px;
+}
+.message .jff-uploader-wrapper .btn-remove {
+    margin-bottom: 7px;
+}
+.message .jff-uploader-wrapper .jff-uploader-preview-box {
+    padding-bottom: 10px;
+}
+.message-body a {
+    color: #fff !important;
+}

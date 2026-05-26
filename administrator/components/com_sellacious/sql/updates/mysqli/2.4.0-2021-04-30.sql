@@ -1,0 +1,12 @@
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`product_id`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`seller_uid`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`variant_id`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`barcode`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`ean13`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`ean8`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`jan13`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`isbn`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`issn`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`upca`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`upce`);
+ALTER TABLE `#__sellacious_pvs_barcodes` ADD INDEX(`itf14`);

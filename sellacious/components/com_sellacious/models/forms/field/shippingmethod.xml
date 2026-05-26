@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="params" label="COM_SELLACIOUS_FIELDSET_ADDITIONAL">
+			<field
+				name="filled_by"
+				type="radio"
+				default="customer"
+				label="COM_SELLACIOUS_FIELD_ADDITIONAL_SHIPPING_METHOD_FILLED_BY_LABEL"
+				description="COM_SELLACIOUS_FIELD_ADDITIONAL_SHIPPING_METHOD_FILLED_BY_DESC">
+				<option value="customer">COM_SELLACIOUS_FIELD_ADDITIONAL_SHIPPING_METHOD_FILLED_BY_CUSTOMER</option>
+				<option value="shipper">COM_SELLACIOUS_FIELD_ADDITIONAL_SHIPPING_METHOD_FILLED_BY_SHIPPER</option>
+			</field>
+		</fieldset>
+	</fields>
+</form>

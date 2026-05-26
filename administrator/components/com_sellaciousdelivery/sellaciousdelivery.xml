@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.1" method="upgrade" client="sellacious">
+	<name>com_sellaciousdelivery</name>
+	<author>Aditya Chakraborty</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>(C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+    <scriptfile>script.php</scriptfile>
+	<description>COM_SELLACIOUSDELIVERY_XML_DESCRIPTION</description>
+	<scriptfile>script.php</scriptfile>
+	<update>
+		<schemas>
+			<schemapath type="mysql">sql/updates/mysqli</schemapath>
+		</schemas>
+	</update>
+	<sellacious>
+		<files folder="sellacious">
+			<filename>sellaciousdelivery.php</filename>
+			<filename>config.xml</filename>
+			<filename>controller.php</filename>
+			<filename>access.xml</filename>
+			<folder>tables</folder>
+			<folder>models</folder>
+			<folder>views</folder>
+			<folder>layouts</folder>
+			<folder>language</folder>
+			<folder>controllers</folder>
+			<folder>libraries</folder>
+		</files>
+	</sellacious>
+	<media folder="media" destination="com_sellaciousdelivery">
+		<folder>css</folder>
+		<folder>js</folder>
+	</media>
+    <administration>
+        <files folder="administrator">
+            <folder>sql</folder>
+            <folder>language</folder>
+        </files>
+    </administration>
+</extension>

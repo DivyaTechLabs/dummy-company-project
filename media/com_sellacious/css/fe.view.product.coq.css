@@ -1,0 +1,17 @@
+.form-horizontal .control-label.left {
+    text-align: left;
+}
+.margin-center {
+    margin-right: auto;
+    margin-left: auto;
+    float: left;
+}
+.coq_form_wrapper {
+    margin-bottom: 10px;
+}
+.ctech-col-form-input.inline-input {
+    display: inline-block;
+}
+.ctech-form-group .alert {
+    margin-bottom: 0;
+}

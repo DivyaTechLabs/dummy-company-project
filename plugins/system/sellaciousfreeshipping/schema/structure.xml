@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../sellacious/schema/schema.xsd" version="2.6.2">
+	<table name="#__sellacious_shipping_freerule" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="rule_id" type="int"/>
+		<column name="amount_min" type="double"/>
+		<column name="amount_max" type="double"/>
+		<column name="state" type="tinyint(4)"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+</schema>

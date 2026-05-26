@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="basic" label="COM_SELLACIOUS_PRODUCT_FIELDSET_BASIC">
+		<field
+			name="categories"
+			type="categoryAutocomplete"
+			label="COM_SELLACIOUS_PRODUCT_FIELD_CATEGORY_LABEL"
+			description="COM_SELLACIOUS_PRODUCT_FIELD_CATEGORY_DESC"
+			class="w75p"
+			required="false"
+			multiple="true"
+			show_all="true"
+			translate="true"
+			group=""
+			onchange="this.form.submit();"
+			ajax_url="index.php?option=com_sellacious&amp;task=category.autoComplete&amp;format=json"
+			info_url="index.php?option=com_sellacious&amp;task=category.getInfoAjax&amp;format=json"
+			limit="20"
+		/>
+	</fieldset>
+	<fieldset name="basic" label="COM_SELLACIOUS_PRODUCT_FIELDSET_BASIC">
+		<fields name="basic">
+			<field
+				name="title"
+				type="text"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_TITLE_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_TITLE_DESC"
+				class="inputbox w75p"
+				required="true"
+				autocomplete="off"
+				/>
+			<field
+				name="parent_id"
+				type="product"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_PARENT_ID_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_PARENT_ID_DESC"
+				class="w75p"
+				autocomplete="off"
+			/>
+			<field
+				name="manufacturer_id"
+				type="manufacturer"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_MANUFACTURER_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_MANUFACTURER_DESC"
+				class="inputbox w75p"
+				default=""
+				onchange="Joomla.submitform('product.setManufacturer')"
+				>
+				<option value="">COM_SELLACIOUS_PRODUCT_FIELD_OPTION_SELECT_MANUFACTURER</option>
+			</field>
+			<field
+				name="local_sku"
+				type="text"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_SKU_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_SKU_DESC"
+				class="inputbox w75p"
+				validate="sku"
+				/>
+			<fields name="barcodes">
+				<field
+					name="barcode"
+					type="barcode"
+					label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_BARCODE_LABEL"
+					description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_BARCODE_DESC"
+					class="inputbox w75p"
+				/>
+				<field
+					name="ean13"
+					type="barcode"
+					label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_EAN13_LABEL"
+					description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_EAN13_DESC"
+					class="inputbox w75p"
+					barcode="ean13"
+				/>
+				<field
+					name="ean8"
+					type="barcode"
+					label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_EAN8_LABEL"
+					description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_EAN8_DESC"
+					class="inputbox w75p"
+					barcode="ean8"
+				/>
+				<field
+					name="jan13"
+					type="barcode"
+					label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_JAN13_LABEL"
+					description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_JAN13_DESC"
+					class="inputbox w75p"
+					barcode="jan"
+				/>
+				<field
+					name="isbn"
+					type="barcode"
+					label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ISBN_LABEL"
+					description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ISBN_DESC"
+					class="inputbox w75p"
+					barcode="isbn"
+				/>
+				<field
+					name="issn"
+					type="barcode"
+					label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ISSN_LABEL"
+					description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ISSN_DESC"
+					class="inputbox w75p"
+					barcode="issn"
+				/>
+				<field
+					name="upca"
+					type="barcode"
+					label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_UPCA_LABEL"
+					description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_UPCA_DESC"
+					class="inputbox w75p"
+					barcode="upc"
+				/>
+				<field
+					name="upce"
+					type="barcode"
+					label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_UPCE_LABEL"
+					description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_UPCE_DESC"
+					class="inputbox w75p"
+					barcode="upc"
+				/>
+				<field
+					name="itf14"
+					type="barcode"
+					label="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ITF14_LABEL"
+					description="COM_SELLACIOUS_PRODUCT_FIELD_LOCAL_BARCODE_ITF14_DESC"
+					class="inputbox w75p"
+					barcode="itf"
+				/>
+			</fields>
+			<field
+				name="manufacturer_sku"
+				type="text"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_MFR_SKU_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_MFR_SKU_DESC"
+				class="inputbox w75p"
+				/>
+
+			<field
+				name="features"
+				type="textboxes"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_FEATURES_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_FEATURES_DESC"
+				rows="5"
+				class="inputbox w75p"
+			/>
+			<field
+				name="introtext"
+				type="textarea"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_INTROTEXT_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_INTROTEXT_DESC"
+				rows="6"
+				class="textarea w75p"
+				filter="string"
+				/>
+			<field
+				name="description"
+				type="editor"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_DESCRIPTION_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_DESCRIPTION_DESC"
+				class="textarea w75p"
+				filter="raw"
+				height="250"
+				/>
+			<field
+				name="primary_image"
+				type="uploader"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_PRIMARY_IMAGE_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_PRIMARY_IMAGE_DESC"
+				tableName="products"
+				context="primary_image"
+				recordId="0"
+				uploadLimit="1"
+				maxSize="5 MB"
+				extensions="jpg,png,jpeg,gif,webp,svg"
+				showPublish="false"
+				showRename="true"
+				showRemove="true"
+			/>
+			<field
+				name="primary_video_url"
+				type="text"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_PRIMARY_VIDEO_URL_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_PRIMARY_VIDEO_URL_DESC"
+				class="inputbox w75p validate-primary_video"
+			/>
+			<field
+				name="images"
+				type="uploader"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_IMAGES_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_IMAGES_DESC"
+				tableName="products"
+				context="images"
+				recordId="0"
+				uploadLimit="0"
+				maxSize="5 MB"
+				extensions="jpg,png,jpeg,gif,webp,svg"
+				showPublish="false"
+				showRename="true"
+				showRemove="true"
+			/>
+			<field
+				name="attachments"
+				type="uploader"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_ATTACHMENTS_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_ATTACHMENTS_DESC"
+				tableName="products"
+				context="attachments"
+				recordId="0"
+				uploadLimit="0"
+				maxSize="20 MB"
+				extensions="webm,jpg,png,jpeg,gif,doc,docx,csv,xls,xlsx,ppt,pptx,pdf,pdfx,txt"
+				showPublish="false"
+				showRename="true"
+				showRemove="true"
+				showGroup="true"
+			/>
+			<field
+				name="datasheet"
+				type="uploader"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_DATASHEET_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_DATASHEET_DESC"
+				tableName="products"
+				context="datasheet"
+				recordId="0"
+				uploadLimit="1"
+				maxSize="20 MB"
+				extensions="pdf"
+				showPublish="false"
+				showRename="true"
+				showRemove="true"
+			/>
+		</fields>
+	</fieldset>
+</form>

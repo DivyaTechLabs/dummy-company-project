@@ -1,0 +1,8 @@
+administrator/components/com_sellaciouscoq/language/en-GB/en-GB.com_sellaciouscoq.ini
+administrator/components/com_sellaciouscoq/language/en-GB/en-GB.com_sellaciouscoq.sys.ini
+sellacious/components/com_sellaciouscoq/language/en-GB/en-GB.com_sellaciouscoq.ini
+sellacious/components/com_sellaciouscoq/libraries/src/Form/Handler/CoqHandler.php
+sellacious/components/com_sellaciouscoq/sellaciouscoq.php
+sellacious/components/com_sellaciouscoq/controller.php
+sellacious/components/com_sellaciouscoq/observer.php
+administrator/components/com_sellaciouscoq/sellaciouscoq.xml

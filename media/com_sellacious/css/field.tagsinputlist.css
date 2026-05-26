@@ -1,0 +1,5 @@
+select[data-role="tagsinput"]:disabled + .bootstrap-tagsinput {
+    background-color: #eee;
+    opacity: 1;
+    pointer-events: none;
+}

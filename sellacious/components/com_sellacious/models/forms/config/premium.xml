@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="com_sellacious">
+		<fieldset name="com_sellacious_premium"
+		          label="COM_SELLACIOUS_CONFIG_FIELDSET_PREMIUM_LABEL">
+			<field
+					type="fieldgroup"
+					label="COM_SELLACIOUS_CONFIG_FIELDSET_PREMIUM_SUBSET_GENERAL_ELEMENT_LABEL"
+					description=""
+			/>
+			<field
+				name="show_brand_footer"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_SHOW_BRAND_FOOTER_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOW_BRAND_FOOTER_DESC"
+				default="0"
+				class="inputbox premium-input">
+			</field>
+			<field
+				name="show_doc_link"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_SHOW_DOC_LINK_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOW_DOC_LINK_DESC"
+				default="0"
+				class="inputbox premium-input">
+			</field>
+			<field
+				name="show_support_link"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_SHOW_SUPPORT_LINK_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOW_SUPPORT_LINK_DESC"
+				default="0"
+				class="inputbox premium-input">
+			</field>
+			<field
+				name="enable_fe_messages"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_ENABLE_FE_MESSAGES_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ENABLE_FE_MESSAGES_DESC"
+				default="0"
+				class="inputbox premium-input">
+			</field>
+			<field
+				name="sellacious_cache_storage"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CACHE_STORAGE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CACHE_STORAGE_DESC"
+				default="sqlite"
+				class="inputbox premium-input radio-inline"
+				buttons="no"
+			>
+				<option value="sqlite">SQLite</option>
+				<option value="mysql">MySQL 8.0</option>
+				<option value="postgresql">PostgreSQL</option>
+				<!--<option value="remote">Remote API</option>-->
+			</field>
+			<fields name="cache_mysql">
+				<field
+					name="host"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_CACHE_MYSQL_HOST_LABEL"
+					description="COM_SELLACIOUS_CONFIG_CACHE_MYSQL_HOST_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:mysql"
+				/>
+				<field
+					name="port"
+					type="number"
+					label="COM_SELLACIOUS_CONFIG_CACHE_MYSQL_PORT_LABEL"
+					description="COM_SELLACIOUS_CONFIG_CACHE_MYSQL_PORT_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:mysql"
+				/>
+				<field
+					name="user"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_CACHE_MYSQL_USER_LABEL"
+					description="COM_SELLACIOUS_CONFIG_CACHE_MYSQL_USER_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:mysql"
+				/>
+				<field
+					name="pass"
+					type="password"
+					label="COM_SELLACIOUS_CONFIG_CACHE_MYSQL_PASS_LABEL"
+					description="COM_SELLACIOUS_CONFIG_CACHE_MYSQL_PASS_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:mysql"
+					autocomplete="off"
+				/>
+				<field
+					name="db"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_CACHE_MYSQL_DB_LABEL"
+					description="COM_SELLACIOUS_CONFIG_CACHE_MYSQL_DB_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:mysql"
+				/>
+			</fields>
+			<fields name="cache_postgresql">
+				<field
+					name="host"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_CACHE_POSTGRESQL_HOST_LABEL"
+					description="COM_SELLACIOUS_CONFIG_CACHE_POSTGRESQL_HOST_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+				/>
+				<field
+					name="port"
+					type="number"
+					label="COM_SELLACIOUS_CONFIG_CACHE_POSTGRESQL_PORT_LABEL"
+					description="COM_SELLACIOUS_CONFIG_CACHE_POSTGRESQL_PORT_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+				/>
+				<field
+					name="user"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_CACHE_POSTGRESQL_USER_LABEL"
+					description="COM_SELLACIOUS_CONFIG_CACHE_POSTGRESQL_USER_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+				/>
+				<field
+					name="pass"
+					type="password"
+					label="COM_SELLACIOUS_CONFIG_CACHE_POSTGRESQL_PASS_LABEL"
+					description="COM_SELLACIOUS_CONFIG_CACHE_POSTGRESQL_PASS_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+					autocomplete="off"
+				/>
+				<field
+					name="db"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_CACHE_POSTGRESQL_DB_LABEL"
+					description="COM_SELLACIOUS_CONFIG_CACHE_POSTGRESQL_DB_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+				/>
+			</fields>
+			<field
+				name="cache_preload_table"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CACHE_PRELOAD_TABLE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CACHE_PRELOAD_TABLE_DESC"
+				default="0"
+				class="inputbox premium-input"
+			/>
+
+			<fields name="cache_fallback_postgresql">
+				<field
+					type="fieldgroup"
+					label="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_LABEL"
+					description=""
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+				/>
+				<field
+					name="host"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_HOST_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_HOST_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+				/>
+				<field
+					name="port"
+					type="number"
+					label="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_PORT_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_PORT_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+				/>
+				<field
+					name="user"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_USER_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_USER_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+				/>
+				<field
+					name="pass"
+					type="password"
+					label="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_PASS_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_PASS_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+					autocomplete="off"
+				/>
+				<field
+					name="db"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_DB_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_DB_DESC"
+					class="inputbox medium-input premium-input"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+				/>
+				<field
+					name="fallback_duration"
+					type="number"
+					label="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_DURATION_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FALLBACK_CACHE_POSTGRESQL_DURATION_DESC"
+					class="inputbox medium-input premium-input"
+					default="5"
+					showon="com_sellacious.sellacious_cache_storage:postgresql"
+					min="1"
+					validate="number"
+				/>
+			</fields>
+			<field
+				type="fieldgroup"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_PREMIUM_SUBSET_DASHBOARD_WIDGET_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELDSET_PREMIUM_SUBSET_DASHBOARD_WIDGET_DESC"
+			/>
+			<fields name="dashboard_widget_settings">
+				<field
+					type="radioswitch"
+					name="show_quick_links"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_QUICK_LINKS_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_QUICK_LINKS_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					type="radioswitch"
+					name="show_daily_order_count"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_DAILY_ORDER_COUNT_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_DAILY_ORDER_COUNT_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					type="radioswitch"
+					name="show_daily_order_revenue"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_DAILY_ORDER_REVENUE_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_DAILY_ORDER_REVENUE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					type="radioswitch"
+					name="show_total_revenue"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_TOTAL_REVENUE_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_TOTAL_REVENUE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					type="radioswitch"
+					name="show_total_withdrawal"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_TOTAL_WITHDRAWAL_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_TOTAL_WITHDRAWAL_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					type="radioswitch"
+					name="show_available_balance"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_TOTAL_BALANCE_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_TOTAL_BALANCE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_add_product"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_ADD_PRODUCT_BUTTON_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_ADD_PRODUCT_BUTTON_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_site_orders"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_SITE_ORDERS_TILE"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_SITE_ORDERS_TILE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_orders_value"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_ORDERS_VALUE_TILE"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_ORDERS_VALUE_TILE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_orders_today"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_ORDERS_TODAY_TILE"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_ORDERS_TODAY_TILE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_revenue_today"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_REVENUE_TODAY_TILE"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_REVENUE_TODAY_TILE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_products"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_PRODUCTS_TILE"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_PRODUCTS_TILE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_users"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_USERS_TILE"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_USERS_TILE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_rma_requests"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_RMA_REQUESTS_TILE"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_RMA_REQUESTS_TILE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_rma_requests_today"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_RMA_REQUESTS_TODAY_TILE"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_RMA_REQUESTS_TODAY_TILE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_cancellation_requests"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_CANCELLATION_REQUESTS_TILE"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_CANCELLATION_REQUESTS_TILE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_cancellation_requests_today"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_CANCELLATION_REQUESTS_TODAY_TILE"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_CANCELLATION_REQUESTS_TODAY_TILE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+			</fields>
+			<field
+				type="fieldgroup"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_PREMIUM_SUBSET_TOP_BAR_ELEMENT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELDSET_PREMIUM_SUBSET_TOP_BAR_ELEMENT_DESC"
+			/>
+			<fields name="top_bar_element_settings">
+				<field
+					type="radioswitch"
+					name="test_mode_switch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_TEST_MODE_SWITCH_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_TEST_MODE_SWITCH_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					type="radioswitch"
+					name="online_switch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_ONLINE_SWITCH_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_ONLINE_SWITCH_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					type="radioswitch"
+					name="reindex_button"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_REINDEX_BUTTON_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_REINDEX_BUTTON_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					type="radioswitch"
+					name="view_support_pin"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_VIEW_SUPPORT_PIN_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_VIEW_SUPPORT_PIN_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					type="radioswitch"
+					name="sandbox_payment_method"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_SANDBOX_PAYMENT_METHOD_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_SANDBOX_PAYMENT_METHOD_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_language_switcher"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_LANGUAGE_SWITCHER_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_LANGUAGE_SWITCHER_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					type="radioswitch"
+					name="view_site"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_VIEW_SITE_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_VIEW_SITE_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="show_back_to_joomla"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_SHOW_BACK_TO_JOOMLA_LABEL"
+					description="COM_SELLACIOUS_CONFIG_SHOW_BACK_TO_JOOMLA_DESC"
+					default="0"
+					class="inputbox premium-input">
+				</field>
+				<field
+					type="radioswitch"
+					name="full_screen"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_FULL_SCREEN_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_FULL_SCREEN_DESC"
+					default="1"
+					class="inputbox premium-input"
+				/>
+			</fields>
+			<field
+				type="fieldgroup"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_PREMIUM_SUBSET_BOTTOM_BAR_ELEMENT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELDSET_PREMIUM_SUBSET_BOTTOM_BAR_ELEMENT_DESC"
+			/>
+			<field
+				name="show_rate_us"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_SHOW_RATE_US_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOW_RATE_US_DESC"
+				default="0"
+				class="inputbox premium-input">
+			</field>
+			<field
+				name="show_sellacious_version"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_SHOW_SELLACIOUS_VERSION_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOW_SELLACIOUS_VERSION_DESC"
+				default="0"
+				class="inputbox premium-input">
+			</field>
+			<field
+				name="show_license_to"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_SHOW_LICENSE_TO_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOW_LICENSE_TO_DESC"
+				default="0"
+				class="inputbox premium-input">
+			</field>
+			<fields name="copyright_information">
+				<field
+					name="show_copyright_text"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_SHOW_COPYRIGHT_TEXT_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_SHOW_COPYRIGHT_TEXT_DESC"
+					default="0"
+					class="inputbox premium-input"
+				/>
+				<field
+					name="copyright_text"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_FIELD_COPYRIGHT_TEXT_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_COPYRIGHT_TEXT_DESC"
+					class="inputbox medium-input premium-input"
+					maxlength="55"
+					showon="show_copyright_text:1"
+				/>
+			</fields>
+		</fieldset>
+	</fields>
+</form>

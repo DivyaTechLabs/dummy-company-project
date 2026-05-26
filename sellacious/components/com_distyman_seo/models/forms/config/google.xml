@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="seo">
+		<fields name="google">
+			<fieldset name="google" label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_GOOGLE_CONFIG_LABEL">
+				<field
+					type="fieldgroup"
+					label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_GOOGLE_CONFIG_LABEL"
+				/>
+				<field
+					name="api_keys"
+					type="uploader"
+					label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_GOOGLE_API_KEY_LABEL"
+					description="COM_DISTYMAN_SEO_CONFIG_FIELDSET_GOOGLE_API_KEY_DESC"
+					tableName="com_distyman_seo/config"
+					context="api_keys"
+					recordId="1"
+					uploadLimit="0"
+					maxSize="1 MB"
+					extensions="json"
+					showPublish="false"
+					showRename="false"
+					showRemove="true"
+				/>
+			</fieldset>
+		</fields>
+	</fields>
+</form>

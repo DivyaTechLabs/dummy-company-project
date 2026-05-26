@@ -1,0 +1,7 @@
+modules/mod_usercurrency/tmpl/default.php
+modules/mod_usercurrency/language/en-GB/en-GB.mod_usercurrency.ini
+modules/mod_usercurrency/language/en-GB/en-GB.mod_usercurrency.sys.ini
+modules/mod_usercurrency/mod_usercurrency.php
+media/mod_usercurrency/css/style.css
+media/mod_usercurrency/js/default.js
+modules/mod_usercurrency/mod_usercurrency.xml

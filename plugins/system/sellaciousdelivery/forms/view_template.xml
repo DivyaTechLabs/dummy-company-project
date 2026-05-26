@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="short_codes" label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELDSET_TAB_SHORTCODES_LABEL">
+		<field
+			type="note"
+			class="padding-10"
+			heading="h5"
+			label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELDSET_VIEW_TEMPLATE_SHORTCODES_LABEL"
+			description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELDSET_VIEW_TEMPLATE_SHORTCODES_NOTE"
+		/>
+	</fieldset>
+</form>

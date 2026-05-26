@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset
+		name="distyman_cloudflare"
+		label="COM_DISTYMAN_CLOUDFLARE_FIELDSET_CONFIG">
+		<fields name="cloudflare">
+			<field
+				name="distyman_cloudflare_api"
+				type="fieldgroup"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_API_GROUP_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_API_GROUP_DESC"
+			/>
+			<field
+				name="account_email"
+				type="text"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_ACCOUNT_EMAIL_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_ACCOUNT_EMAIL_DESC"
+				class="inputbox w60p"
+			/>
+
+			<field
+				name="api_key"
+				type="text"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_API_KEY_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_API_KEY_DESC"
+				class="inputbox w60p"
+			/>
+
+			<field
+				name="api_token"
+				type="text"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_API_TOKEN_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_API_TOKEN_DESC"
+				class="inputbox w60p"
+			/>
+
+			<field
+				name="zone_id"
+				type="text"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_ZONE_ID_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_ZONE_ID_DESC"
+				class="inputbox w60p"
+			/>
+
+			<field
+				name="distyman_cloudflare_configs"
+				type="fieldgroup"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_CONFIG_GROUP_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_CONFIG_GROUP_DESC"
+			/>
+			<field
+				name="disable_proxy"
+				type="distymancloudflare.alertradioswitch"
+				class="cloudflare-proxy inputbox"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_PROXY_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_PROXY_DESC"
+				alertType="danger"
+				message=""
+				confirmMsg="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_DISABLE_PROXY_CONFIRM_MSG"
+				lockable="true"
+			/>
+
+			<field
+				name="distyman_cloudflare_shared_configs"
+				type="fieldgroup"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_CONFIG_GROUP_SHARED_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_CONFIG_GROUP_SHARED_DESC"
+			/>
+
+			<field
+				name="development_mode"
+				type="distymancloudflare.alertradioswitch"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_DEVELOPMENT_MODE_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_DEVELOPMENT_MODE_DESC"
+				class="inputbox w60p"
+				alertType="danger"
+				message=""
+				confirmMsg="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_DEVELOPMENT_MODE_CONFIRM_MSG"
+				showon="disable_proxy:0"
+			/>
+
+			<field
+				name="purge_cache"
+				type="distymancloudflare.button"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_PURGE_CACHE_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_PURGE_CACHE_DESC"
+				btnLabel="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_PURGE_CACHE_BTN_LABEL"
+				class="btn btn-primary"
+				taskUrl="index.php?option=com_distyman_cloudflare&amp;task=config.purge"
+				confirmMsg="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_PURGE_CACHE_BTN_CONFIRM_MSG"
+			/>
+
+			<field
+				name="purge_cache_by_url"
+				type="distymancloudflare.textareasubmit"
+				label="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_PURGE_CACHE_BY_URL_LABEL"
+				description="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_PURGE_CACHE_BY_URL_DESC"
+				btnLabel="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_PURGE_CACHE_BTN_LABEL"
+				class="input form-control"
+				rows="10"
+				taskUrl="index.php?option=com_distyman_cloudflare&amp;task=config.purgeByUrl"
+				confirmMsg="COM_DISTYMAN_CLOUDFLARE_CONFIG_FIELD_PURGE_CACHE_BY_URL_BTN_CONFIRM_MSG"
+			/>
+		</fields>
+	</fieldset>
+</form>

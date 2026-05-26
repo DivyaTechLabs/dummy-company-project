@@ -1,0 +1,298 @@
+#activation-plans .panel.pricing-big {
+	border-radius: 0;
+}
+#activation-plans .panel.pricing-big.panel-primary {
+	-webkit-box-shadow: 2px 2px 20px 4px #c4eec7;;
+	-moz-box-shadow: 2px 2px 20px 4px #c4eec7;;
+	box-shadow: 2px 2px 20px 4px #c4eec7;;
+}
+
+#activation-plans .panel > .ribbon {
+	position: absolute;
+	right: 9px;
+	top: -4px;
+}
+
+#activation-plans .panel > .panel-heading {
+	min-height: 90px;
+	vertical-align: middle;
+	display: block;
+	position: relative;
+}
+
+#activation-plans .panel > .panel-footer > a.btn {
+	height: 40px;
+}
+
+#activation-plans .panel > .panel-body > .price-features {
+	padding: 15px 20px;
+	min-height: 155px;
+}
+
+@media (min-width: 990px) and (max-width: 1210px) {
+	.panel > .panel-body > .price-features {
+		min-height: 155px;
+	}
+}
+
+div#activation-wizard {
+	border: none;
+	padding: 10px 5px 10px 5px;
+	margin: -5px -5px 0;
+}
+
+div#activation-wizard .form-group {
+	margin-bottom: 10px;
+}
+
+#activation-wizard label.form-label {
+	padding: 2px;
+	color: #000000;
+	font-size: 18px;
+	border: none;
+	margin-bottom: 20px;
+}
+
+#activation-wizard input {
+	height: 34px;
+	font-size: 14px;
+	text-transform: uppercase;
+}
+
+#activation-wizard .input-group .btn {
+	height: 34px;
+	font-size: 14px;
+}
+
+.or-separator {
+	font-size: 18px;
+	font-weight: bold;
+	color: #000000;
+	background-color: rgba(107, 212, 115, 0.47);
+	border-color: #666666;
+	border-radius: 18px;
+	width: auto;
+	height: 36px;
+	padding: 5px;
+	margin: 20px -10px 18px;
+}
+
+.or-separator .or-marker {
+	position: absolute;
+	border-radius: 25px;
+	background: #000000;
+	color: #ffffff;
+	margin: -10px -5px;
+	padding: 12px;
+}
+
+div.msgbox {
+	margin: 3px -13px;
+	padding: 4px 6px;
+	color: #000000;
+	text-align: center;
+	font-weight: bold;
+	font-size: 16px;
+	background-color: #c4eec7;
+}
+
+div.msgbox.invalid {
+	border-color: #800000;
+	background: #ffe1d0;
+	color: #ff0000;
+}
+
+.wait-activation .auto-check {
+	display: block;
+	margin-bottom: 20px;
+}
+
+.wait-activation .manual-check {
+	display: none;
+}
+
+.wait-activation.manual .auto-check {
+	display: none;
+}
+
+.wait-activation.manual .manual-check {
+	display: block;
+}
+
+.activation-register {
+	margin-left: auto;
+	margin-right: auto;
+	/*background-color: rgba(204, 232, 255, 0.44);*/
+	/*padding: 20px;*/
+}
+
+@media (max-width: 567px) {
+	div.col-xxs-12 {
+		width: 100%;
+	}
+}
+
+.pricing-big .the-price {
+	padding: 13px 0;
+	background: #333333;
+	text-align: center;
+	font-size: 24px;
+	font-weight: 700;
+	color: #ffffff;
+	box-shadow: none !important;
+	-moz-box-shadow: none !important;
+}
+
+.bs3 .the-price h1 {
+	margin: 0;
+	font-size: 20px;
+}
+
+.price-features {
+	background: #fafafa;
+}
+
+.price-features ul.list-unstyled {
+	margin: 0;
+}
+
+.price-features ul.list-unstyled li {
+	margin-bottom: 5px;
+	font-size: 14px;
+	font-family: 'Titillium Web', sans-serif !important;
+}
+
+.pricing-big .subscript {
+	font-size: 18px;
+	color: #999999;
+	margin-left: 5px;
+}
+
+.bs3 .panel {
+	border: 0 !important;
+}
+
+.pricing-big .panel-footer a.btn {
+	padding: 8px 12px;
+	font-size: 16px;
+}
+
+.bs3 .panel-footer {
+	padding: 10px 15px;
+	background-color: #fbfbfb;
+	border-top: unset;
+}
+
+.bs3 hr {
+	margin-top: 0;
+}
+
+#activation-wizard div.invalid,
+#activation-wizard input.invalid {
+	border-color: #800000;
+	background: #ffe1d0;
+	color: #ff0000;
+}
+.plans-container .pricing-big .panel-title {
+	font-weight: normal;
+	top: 50%;
+	position: absolute;
+	transform: translateY(-50%);
+	font-size: 15px;
+	text-align: center;
+	width: 85%;
+}
+.ribbon {
+	display: none;
+}
+.manual-check #jform_otp {
+	height: 47px;
+	font-size: 33px;
+	text-align: center;
+	width: 135px;
+	padding: 0px 5px;
+	border-style: dashed;
+	border-color: #3881ba;
+	display: block;
+	float: unset;
+	margin: 0 auto;
+}
+input#jform_otp::placeholder {
+	color: #aaaa;
+}
+.manual-check .input-group {
+	width: 100%;
+	text-align: center;
+}
+.manual-check .input-group #jform_otp {
+	margin-bottom: 10px;
+}
+
+#container-installation #adminForm .alert input {
+	float: right;
+}
+
+#container-installation #adminForm .alert h3 {
+	margin-top: 0;
+}
+#container-installation #adminForm .alert img {
+	width: 80px;
+}
+
+.auto-remove .progress {
+	height: 15px;
+}
+
+.loading-auto-check img {
+	width: 4.5em;
+}
+
+#container-installation #adminForm .auto-remove .btn-toolbar .btn span {
+	margin-top:4px;
+	margin-bottom: 6px;
+	font-size: 60px;
+	display: block;
+	width: 100%;
+	height: unset;
+	-webkit-transition: 0.25s font-size;
+	-moz-transition: 0.25s font-size;
+	-ms-transition: 0.25s font-size;
+	-o-transition: 0.25s font-size;
+	transition: 0.25s font-size;
+}
+
+#container-installation #adminForm .auto-remove .btn-toolbar .btn {
+	background: #fff;
+	-webkit-border-radius: 0;
+	-moz-border-radius: 0;
+	border-radius: 0;
+	color: #000000;
+	width: 91px;
+	height: 95px;
+}
+
+#container-installation #adminForm .auto-remove .btn-toolbar .btn:hover span {
+	font-size: 64px;
+}
+
+#container-installation #adminForm .auto-remove .jadmin-button {
+	margin-top: -20px;
+}
+
+#container-installation #adminForm .auto-remove {
+	border: 0;
+}
+
+.install-success {
+	background-color: unset !important;
+	color: #468847;
+	border: none;
+}
+
+#container-installation #adminForm .auto-remove .btn-toolbar .btn-group+.btn-group {
+	margin-left: 15px;
+}
+
+#container-installation #adminForm .auto-remove hr {
+	border: unset;
+}

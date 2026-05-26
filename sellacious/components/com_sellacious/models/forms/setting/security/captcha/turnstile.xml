@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset
+		name="view_security_captcha"
+		label="COM_SELLACIOUS_SETTING_FIELDSET_VIEW_SECURITY_CAPTCHA_LABEL">
+		<fields name="captcha">
+			<fields name="turnstile">
+				<field
+					type="fieldgroup"
+					label="COM_SELLACIOUS_CONFIG_FIELDSET_CAPTCHA_TURNSTILE_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELDSET_CAPTCHA_TURNSTILE_DESC"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="turnstile_disabled_note"
+					type="note"
+					label="COM_SELLACIOUS_CONFIG_FIELDSET_CAPTCHA_TURNSTILE_DISABLED_NOTE_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELDSET_CAPTCHA_TURNSTILE_DISABLED_NOTE_DESC"
+					class="alert alert-warning"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="public_key"
+					type="text"
+					description="COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_TURNSTILE_SITE_KEY_DESC"
+					label="COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_TURNSTILE_SITE_KEY_LABEL"
+					class="inputbox w60p"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="private_key"
+					type="text"
+					description="COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_TURNSTILE_SECRET_KEY_DESC"
+					label="COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_TURNSTILE_SECRET_KEY_LABEL"
+					class="inputbox w60p"
+					showon="captcha.display_captcha:1"
+				/>
+				<field
+					name="turnstile_on_forms"
+					type="list"
+					label="COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_TURNSTILE_CAPTCHA_ON_FORMS_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_TURNSTILE_CAPTCHA_ON_FORMS_DESC"
+					showon="captcha.display_captcha:1"
+					multiple="true"
+					class="w60p"
+				>
+					<option value="backoffice_login">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_BACKOFFICE_LOGIN</option>
+					<option value="mod_sellacious_login">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_MOD_SELLACIOUS_LOGIN</option>
+					<option value="client_register">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_CLIENT_REGISTER</option>
+					<option value="seller_register">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_SELLER_REGISTER</option>
+					<option value="question">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_QUESTION</option>
+					<option value="review">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_REVIEW</option>
+					<option value="cart_login">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_CART_LOGIN</option>
+					<option value="cart_register">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_CART_REGISTER</option>
+					<option value="reset_password">COM_SELLACIOUS_CONFIG_FIELD_CAPTCHA_OPTION_RESET_PASSWORD</option>
+				</field>
+			</fields>
+		</fields>
+	</fieldset>
+</form>

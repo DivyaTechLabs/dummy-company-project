@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="default" label="COM_SELLACIOUS_USERS_RESET_CONFIRM_LABEL">
+		<field
+			name="email"
+			type="email"
+			label="COM_SELLACIOUS_USERS_FIELD_RESET_CONFIRM_EMAIL_LABEL"
+			description="COM_SELLACIOUS_USERS_FIELD_RESET_CONFIRM_EMAIL_DESC"
+			class="validate-email"
+			fieldtype="email"
+			filter="email"
+			validate="email"
+			required="true"
+			size="30"
+		/>
+
+		<field
+			name="token"
+			type="text"
+			label="COM_SELLACIOUS_USERS_FIELD_RESET_CONFIRM_TOKEN_LABEL"
+			description="COM_SELLACIOUS_USERS_FIELD_RESET_CONFIRM_TOKEN_DESC"
+			filter="alnum"
+			required="true"
+			size="32"
+		/>
+	</fieldset>
+	<fieldset name="captcha">
+		<field
+			name="captcha"
+			type="captcha"
+			label="COM_SELLACIOUS_CAPTCHA_LABEL"
+			description="COM_SELLACIOUS_CAPTCHA_DESC"
+			validate="sellaciouscaptcha"
+			hiddenLabel="true"
+		/>
+	</fieldset>
+</form>

@@ -1,0 +1,73 @@
+<config>
+	<!-- This configuration will be loaded in the shipment method creation form -->
+	<fieldset name="basic">
+		<fields name="params">
+			<fields name="plg_system_sellaciousdelivery">
+				<field
+					name="slot_rates"
+					type="SlotRates"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_SLOT_RATES_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_SLOT_RATES_DESC"
+					class="inputbox tiny-input"
+				/>
+			</fields>
+		</fields>
+		<fields name="plg_system_sellaciousdelivery">
+			<field
+				type="sellacious.subform"
+				name="next_hour_rates"
+				label="PLG_SYSTEM_SELLACIOUSDELIVERY_NEXT_HOUR_RATES_LABEL"
+				description="PLG_SYSTEM_SELLACIOUSDELIVERY_NEXT_HOUR_RATES_DESC"
+				layout="com_sellacious.fields.list_options.repeatable-table"
+				buttons="add,remove"
+				multiple="true"
+			>
+				<form name="hour_rates" repeat="true">
+					<field
+						name="next_x_time"
+						type="timecombo"
+						label="PLG_SYSTEM_SELLACIOUSDELIVERY_NEXT_HOUR_RATES_TIME_LABEL"
+						class="inputbox tiny-input"
+						layout="field_timecombo_custom"
+						default_value="1"
+						default_option="today"
+					>
+						<option value="today">PLG_SYSTEM_SELLACIOUSDELIVERY_NEXT_HOUR_RATES_TIME_TODAY</option>
+						<option value="tomorrow">PLG_SYSTEM_SELLACIOUSDELIVERY_NEXT_HOUR_RATES_TIME_TOMORROW</option>
+						<option value="hours">PLG_SYSTEM_SELLACIOUSDELIVERY_NEXT_HOUR_RATES_TIME_HOURS</option>
+						<option value="days">PLG_SYSTEM_SELLACIOUSDELIVERY_NEXT_HOUR_RATES_TIME_DAYS</option>
+					</field>
+					<field
+						name="amount"
+						type="money"
+						label="PLG_SYSTEM_SELLACIOUSDELIVERY_SLOT_RATES_AMOUNT_LABEL"
+						description=""
+						default="0.00"
+						validate="money"
+						sign="GEZ"
+					/>
+					<field
+						name="add_to_slot_rates"
+						type="radioswitch"
+						label="PLG_SYSTEM_SELLACIOUSDELIVERY_ADD_TO_SLOT_RATES_LABEL"
+						description=""
+						class="btn-group btn-group-yesno add_to_slot_rates"
+						default="0"
+					/>
+					<field
+						name="id"
+						type="hidden"
+						default="0"
+						class="next_hour_rate_id"
+					/>
+				</form>
+			</field>
+			<field
+				name="next_hour_rates_delete_ids"
+				class="next_hour_rates_delete_ids"
+				type="hidden"
+				default=""
+			/>
+		</fields>
+	</fieldset>
+</config>

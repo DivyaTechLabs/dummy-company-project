@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="crawler">
+        <field
+            type="fieldgroup"
+            label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_OTHER_CONFIG_LABEL"
+        />
+        <field
+            name="robot_settings"
+            type="list"
+            label="COM_DISTYMAN_SEO_CONFIG_FIELD_ROBOT_SETTINGS_LABEL"
+            description="COM_DISTYMAN_SEO_CONFIG_FIELD_ROBOT_SETTINGS_DESC"
+            class="inputbox medium-input"
+            default="index, follow"
+        >
+            <option value="index, follow"></option>
+            <option value="noindex, follow"></option>
+            <option value="index, nofollow"></option>
+            <option value="noindex, nofollow"></option>
+        </field>
+        <field
+            name="recrawl"
+            type="text"
+            label="COM_DISTYMAN_SEO_CONFIG_FIELD_RECRAWL_LABEL"
+            description="COM_DISTYMAN_SEO_CONFIG_FIELD_RECRAWL_DESC"
+            class="inputbox medium-input"
+            disabled="true"
+            default="After 24 Hours"
+        />
+    </fields>
+</form>

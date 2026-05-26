@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="short_codes" label="PLG_SELLACIOUSTEMPLATEORDER_FIELDSET_TAB_SHORTCODES_LABEL">
+		<field
+			name="invoice_short_codes"
+			type="TemplateVariables"
+			class="padding-10 template-short-codes"
+			hiddenLabel="true"
+			template_class="Sellacious\Template\InvoiceTemplate"
+		/>
+		<fields name="params">
+			<field name="log_status_types"
+			       type="orderstatus"
+			       label="PLG_SELLACIOUSTEMPLATEORDER_PARAMS_LOG_STATUS_TYPES_LABEL"
+			       description="PLG_SELLACIOUSTEMPLATEORDER_PARAMS_LOG_STATUS_TYPES_DESC"
+			       multiple="true"
+			       context="order.physical,order.electronic,order.package"
+			       show_context="true"
+			/>
+		</fields>
+		<field
+			type="note"
+			class="padding-10"
+			heading="h5"
+			label="PLG_SELLACIOUSTEMPLATEORDER_FIELDSET_SHORTCODES_LABEL"
+			description="PLG_SELLACIOUSTEMPLATEORDER_FIELDSET_SHORTCODES_NOTE"
+		/>
+	</fieldset>
+</form>

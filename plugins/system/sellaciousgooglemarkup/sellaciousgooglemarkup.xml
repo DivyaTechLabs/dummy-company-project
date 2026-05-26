@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.0" type="plugin" method="upgrade" group="system">
+	<name>PLG_SYSTEM_SELLACIOUSGOOGLEMARKUP</name>
+	<author>Aditya Chakraborty</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>(C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU/GPL V2+</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<description>PLG_SYSTEM_SELLACIOUSGOOGLEMARKUP_DESCRIPTION</description>
+	<files>
+		<folder>language</folder>
+		<filename plugin="sellaciousgooglemarkup">sellaciousgooglemarkup.php</filename>
+	</files>
+</extension>

@@ -1,0 +1,112 @@
+.rating-stars .fa:before {
+	color: #dc871f;
+	font-size: 12px;
+}
+td.image-box {
+	position: relative;
+}
+
+td.image-box .image-large {
+	display: none;
+}
+
+td.image-box:hover .image-large {
+	position: absolute;
+	display: block;
+	max-width: 300px;
+	left: 54px;
+	top: auto;
+	z-index: 2001;
+	background: #fff;
+	border: 1px solid #050;
+	margin: -50px 0 0 0;
+	padding: 20px;
+}
+
+td.image-box .image-small,
+td.image-box:hover .image-small {
+	display: block;
+	max-width: 55px;
+	max-height: 55px;
+	margin: auto;
+}
+
+.visibility-switch-container {
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+}
+
+.visibility-switch-container .jff-radioswitch {
+	margin-left: 5px;
+}
+
+.btn-toolbar .btn-group:not(.btn-wrapper):not([data-toggle="buttons"]) .dropdown-menu .btn.button-delete,
+.btn-group:not(.btn-wrapper):not([data-toggle="buttons"]) .btn:not(.active).button-delete-all {
+	background-color: #dc3545;
+	color: #fff;
+}
+.btn-toolbar .btn-group:not(.btn-wrapper):not([data-toggle="buttons"]) .dropdown-menu .btn.button-delete:hover,
+.btn-group:not(.btn-wrapper):not([data-toggle="buttons"]) .btn:not(.active).button-delete-all:hover {
+	color: #fff;
+	background-color: #81021f;
+	border-color: #540114;
+}
+.btn-group:not(.btn-wrapper):not([data-toggle="buttons"]) .btn:not(.active).btn-manufacturers-delete {
+	color: #fff;
+}
+.btn.dropdown-toggle.btn-manufacturers-delete:hover, .btn.dropdown-toggle.btn-manufacturers-delete:focus {
+	background-color: #c82333;
+}
+.progress-container {
+  position: relative;
+}
+.progress-container .progress-box {
+  margin-bottom: 0;
+  width:350px;
+  display: none;
+  position: absolute;
+  background: white;
+  right: 0;
+  top: 100%;
+  padding: 15px;
+  text-align: left;
+  z-index: 9999;
+  color: #000;
+  font-weight: 600;
+}
+
+.progress-container .progress-box .bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  color: #219221;
+}
+
+.progress-container .progress {
+  height: 10px;
+  width: 100%;
+  margin-right: 10px;
+  margin-bottom: 0;
+}
+
+.progress-container .progress .progress-bar {
+  background-color: #219221;
+  border-radius: 15px;
+}
+
+.progress-container .progress-box ul {
+  list-style: none;
+  padding: 0;
+  margin:0;
+  font-weight: 400;
+  color: #000;
+}
+.progress-container:hover .progress-box {
+  display: block;
+  margin-right: 10px;
+}
+
+.table-responsive {
+  overflow-y: visible !important;
+}

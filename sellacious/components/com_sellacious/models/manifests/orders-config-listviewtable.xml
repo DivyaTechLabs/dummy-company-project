@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<listtable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xmlns="urn:joomla.org"
+           xsi:schemaLocation="urn:joomla.org listviewtable.xsd">
+	<tableType>orders</tableType>
+	<elements>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_ID" value="a.id" sortable="true"
+		         type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_DATE" value="a.created" sortable="true"
+		         enabled="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_CUSTOMER_NAME" value="a.customer_name"
+		         enabled="true"
+		         sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_COMPANY" value="a.st_company" sortable="true"
+		         type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_ORDER_ITEMS" value="order_items" enabled="true"
+		         sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_ORDERS_HEADING_RESTORE_STOCK" enabled="true" value="restore_stock_button" sortable="false"
+		         type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_MANUFACTURERS" value="manufacturers"
+		         sortable="false" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_ORDER_NUMBER" value="a.order_number"
+		         enabled="true"
+		         sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CATEGORY_ORDERS_VIEW_FIELDS_OPTION_VIEW_ITEMS_BUTTON" value="view_items_button"
+		         enabled="true"
+		         sortable="false" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_STATUS" value="ss.title" sortable="true"
+		         enabled="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_FULFILMENT_PENDING" value="fulfilment_pending"
+		         sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_COMPLETE_FULFILMENT_BUTTON"
+		         value="complete_fulfilment_button" type="action"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_PAYMENT_METHOD" value="payment_method"
+		         sort_field="op.method_name" enabled="true" sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_SHIPMENT_METHOD" value="a.shipping_rule"
+		         enabled="true"
+		         sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_SHIPPING_COST" value="a.product_shipping"
+		         enabled="true"
+		         sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_COUPON" value="cu.amount" sortable="true"
+		         enabled="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_TAXES" value="a.cart_taxes" sortable="true"
+		         enabled="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_DISCOUNT" value="a.cart_discounts"
+		         enabled="true"
+		         sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_SUBTOTAL" value="a.product_subtotal"
+		         sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FIELDS_OPTION_TOTAL" value="a.grand_total" sortable="true"
+		         enabled="true" type="column"/>
+	</elements>
+</listtable>

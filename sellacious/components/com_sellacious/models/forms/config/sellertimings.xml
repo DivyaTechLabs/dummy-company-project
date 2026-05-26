@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="com_sellacious">
+		<fieldset name="sellertimings" label="COM_SELLACIOUS_CONFIG_FIELDSET_SELLERTIMINGS_LABEL">
+			<field
+				name="enable_store_availability"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_TIMINGS_ENABLE_STORE_AVAILABILITY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_TIMINGS_ENABLE_STORE_AVAILABILITY_DESC"
+				class="btn-group btn-group-yesno"
+				default="1"
+			/>
+			<field
+				name="show_store_availability"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_TIMINGS_SHOW_STORE_AVAILABILITY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_TIMINGS_SHOW_STORE_AVAILABILITY_DESC"
+				class="btn-group btn-group-yesno"
+				default="1"
+				showon="enable_store_availability:1"
+			/>
+			<field
+				name="enable_store_timings"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_TIMINGS_ENABLE_STORE_TIMINGS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_TIMINGS_ENABLE_STORE_TIMINGS_DESC"
+				class="btn-group btn-group-yesno"
+				default="1"
+			/>
+			<field
+				name="show_store_timings"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_TIMINGS_SHOW_STORE_TIMINGS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_TIMINGS_SHOW_STORE_TIMINGS_DESC"
+				class="btn-group btn-group-yesno"
+				default="1"
+				showon="enable_store_timings:1"
+			/>
+		</fieldset>
+	</fields>
+</form>
