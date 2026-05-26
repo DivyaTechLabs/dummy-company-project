@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="stock" label="COM_SELLACIOUS_CATEGORY_FIELDSET_STOCK">
+		<fields name="params">
+			<field
+				name="stock_management"
+				type="radio"
+				default="global"
+				label="COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_DESC">
+				<option value="global">COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_OPTION_GLOBAL</option>
+				<option value="category">COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_OPTION_CATEGORY</option>
+				<option value="product">COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_OPTION_PRODUCT</option>
+				<option class="hidden" value="none">COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_OPTION_NONE</option>
+			</field>
+			<field
+				name="stock_default"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_FIELD_STOCK_DEFAULT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_STOCK_DEFAULT_DESC"
+				class="inputbox small-input"
+				default="1"
+			/>
+			<field
+				name="stock_over_default"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_FIELD_STOCK_OVER_DEFAULT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_STOCK_OVER_DEFAULT_DESC"
+				class="inputbox small-input"
+				default="0"
+			/>
+			<field
+				name="frontend_stock_check"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_FIELD_FRONTEND_STOCK_CHECK_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_FRONTEND_STOCK_CHECK_DESC"
+				class="inputbox"
+				default=""
+			>
+				<option value="">COM_SELLACIOUS_OPTION_INHERIT_GLOBAL</option>
+				<option value="0">JNO</option>
+				<option value="1">JYES</option>
+			</field>
+
+			<field
+				name="enable_random_stock"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_FIELD_ENABLE_RANDOM_WHEN_OUT_OF_STOCK_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_ENABLE_RANDOM_WHEN_OUT_OF_STOCK_DESC"
+				class="btn-group btn-group-yesno"
+				default=""
+			>
+				<option value="">COM_SELLACIOUS_OPTION_INHERIT_GLOBAL</option>
+				<option value="0">JDISABLED</option>
+				<option value="1">JENABLED</option>
+			</field>
+
+			<field
+				name="random_stock_min"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_STOCK_MIN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_STOCK_MIN_DESC"
+				class="inputbox small-input"
+				default="1"
+				min="1"
+				validate="number"
+				showon="enable_random_stock:1"
+				required="true"
+				filter="integer"
+			/>
+
+			<field
+				name="random_stock_max"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_STOCK_MAX_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_STOCK_MAX_DESC"
+				class="inputbox small-input"
+				default="1000"
+				min="1"
+				validate="number"
+				showon="enable_random_stock:1"
+				required="true"
+				filter="integer"
+			/>
+		</fields>
+	</fieldset>
+
+	<fieldset name="commission" label="COM_SELLACIOUS_CATEGORY_FIELDSET_COMMISSION">
+		<field
+			name="seller_commission"
+			type="CategoryCommission"
+			label="COM_SELLACIOUS_CATEGORY_FIELD_SELLER_COMMISSION_LABEL"
+			description="COM_SELLACIOUS_CATEGORY_FIELD_SELLER_COMMISSION_DESC"
+			currency="global"
+			open_in_drawer="true"
+		/>
+	</fieldset>
+	<fieldset name="product_config" label="COM_SELLACIOUS_CATEGORY_FIELDSET_PRODUCT_CONFIG">
+		<fields name="params">
+			<field
+				name="allowed_barcode_fields"
+				type="BarcodeFields"
+				label="COM_SELLACIOUS_CATEGORY_FIELD_ALLOWED_BARCODE_FIELDS_LABEL"
+				description="COM_SELLACIOUS_CATEGORY_FIELD_ALLOWED_BARCODE_FIELDS_DESC"
+				class="w100p"
+				exclude_global="true"
+			/>
+		</fields>
+	</fieldset>
+	<fieldset name="basic" label="COM_SELLACIOUS_CATEGORY_FIELDSET_BASIC">
+		<field
+			name="category_footer_description"
+			type="editor"
+			label="COM_SELLACIOUS_CATEGORY_FIELD_FOOTER_DESCRIPTION_LABEL"
+			description="COM_SELLACIOUS_CATEGORY_FIELD_FOOTER_DESCRIPTION_DESC"
+			filter="raw"
+			class="inputbox"
+			height="200"
+		/>
+	</fieldset>
+</form>

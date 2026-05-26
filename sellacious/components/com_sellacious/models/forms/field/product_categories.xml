@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="connected_categories" label="COM_SELLACIOUS_FIELDSET_CONNECTED_CATEGORIES">
+		<field
+			name="product_categories"
+			type="AttributeCategory"
+			label="COM_SELLACIOUS_FIELD_FIELD_PRODUCT_CATEGORIES_LABEL"
+			description="COM_SELLACIOUS_FIELD_FIELD_PRODUCT_CATEGORIES_DESC"
+			class="inputbox medium-input"
+			show_full_hierarchy="true"
+			limit="10"
+		/>
+	</fieldset>
+</form>

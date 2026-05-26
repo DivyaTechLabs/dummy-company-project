@@ -1,0 +1,12 @@
+modules/mod_sellacious_recentlyviewedproducts/mod_sellacious_recentlyviewedproducts.php
+modules/mod_sellacious_recentlyviewedproducts/helper.php
+modules/mod_sellacious_recentlyviewedproducts/language/en-GB/en-GB.mod_sellacious_recentlyviewedproducts.ini
+modules/mod_sellacious_recentlyviewedproducts/language/en-GB/en-GB.mod_sellacious_recentlyviewedproducts.sys.ini
+modules/mod_sellacious_recentlyviewedproducts/tmpl/carousel.php
+modules/mod_sellacious_recentlyviewedproducts/tmpl/default.php
+modules/mod_sellacious_recentlyviewedproducts/tmpl/grid.php
+modules/mod_sellacious_recentlyviewedproducts/tmpl/list.php
+modules/mod_sellacious_recentlyviewedproducts/assets/css/owl.carousel.min.css
+modules/mod_sellacious_recentlyviewedproducts/assets/js/owl.carousel.js
+media/mod_sellacious_recentlyviewedproducts/css/style.css
+modules/mod_sellacious_recentlyviewedproducts/mod_sellacious_recentlyviewedproducts.xml

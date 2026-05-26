@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="seller">
+		<fieldset name="timings_delivery" label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELDSET_CONFIG_DELIVERY">
+			<fields name="params">
+				<field
+					name="show_delivery_availability"
+					type="radio"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_DELIVERY_AVAILABILITY_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_DELIVERY_AVAILABILITY_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+				>
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field
+					name="show_delivery_timings"
+					type="radio"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_DELIVERY_TIMINGS_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_DELIVERY_TIMINGS_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+				>
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+			</fields>
+			<fields name="seller_timings">
+				<field
+					name="delivery_hours"
+					type="timings"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_DELIVERY_HOURS_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_DELIVERY_HOURS_DESC"
+					fullwidth="true"
+				/>
+			</fields>
+			<fields name="params">
+				<field
+					name="delivery_slot_settings"
+					type="fieldgroup"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELDGROUP_DELIVERY_SLOT_SETTINGS_LABEL"
+					description=""
+				/>
+				<field
+					name="slot_window"
+					type="timecombo"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_SLOT_WINDOW_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_SLOT_WINDOW_DESC"
+					class="inputbox tiny-input"
+				>
+					<option value="minutes">minutes</option>
+					<option value="hours">hours</option>
+				</field>
+
+				<field
+					name="slot_pad"
+					type="timecombo"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_SLOT_PAD_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_SLOT_PAD_DESC"
+					class="inputbox tiny-input"
+				>
+					<option value="minutes">minutes</option>
+					<option value="hours">hours</option>
+				</field>
+
+				<field
+					name="today_availability"
+					type="timepicker"
+					class="tiny-input w30p"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_TODAY_AVAILABILITY_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_TODAY_AVAILABILITY_DESC"
+					default=""
+				>
+					<option value="">JNONE</option>
+				</field>
+
+				<field
+					name="slot_limit"
+					type="quantitycombo"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_SLOT_LIMIT_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_SLOT_LIMIT_DESC"
+					default="0"
+					min="0"
+					class="inputbox tiny-input"
+				/>
+
+				<field
+					name="delivery_prep_time"
+					type="timecombo"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_DELIVERY_PREP_TIME_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_DELIVERY_PREP_TIME_DESC"
+					class="inputbox tiny-input"
+				>
+					<option value="minutes">minutes</option>
+					<option value="hours">hours</option>
+				</field>
+			</fields>
+		</fieldset>
+	</fields>
+</form>

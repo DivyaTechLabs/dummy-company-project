@@ -1,0 +1,7 @@
+.countries {
+    text-overflow: ellipsis;
+    width: 500px;
+    white-space: nowrap;
+    overflow: hidden;
+    display: block;
+}

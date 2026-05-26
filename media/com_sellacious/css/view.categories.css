@@ -1,0 +1,58 @@
+.btn-toolbar .btn-group:not(.btn-wrapper):not([data-toggle="buttons"]) .dropdown-menu .btn.button-delete,
+.btn-group:not(.btn-wrapper):not([data-toggle="buttons"]) .btn:not(.active).button-delete-all {
+    background-color: #dc3545;
+    color: #fff;
+}
+.btn-toolbar .btn-group:not(.btn-wrapper):not([data-toggle="buttons"]) .dropdown-menu .btn.button-delete:hover,
+.btn-group:not(.btn-wrapper):not([data-toggle="buttons"]) .btn:not(.active).button-delete-all:hover {
+    color: #fff;
+    background-color: #81021f;
+    border-color: #540114;
+}
+.btn-group:not(.btn-wrapper):not([data-toggle="buttons"]) .btn:not(.active).btn-categories-delete {
+    color: #fff;
+}
+.btn.dropdown-toggle.btn-categories-delete:hover, .btn.dropdown-toggle.btn-categories-delete:focus {
+    background-color: #c82333;
+}
+
+a.item_count_total:active, a.item_count_total:hover, a.item_count_total:visited, a.item_count_total:focus {
+    text-decoration: none;
+}
+
+.item_count_total_tip.tooltip.fade.left.in {
+    opacity: 1;
+    padding: 0;
+    box-shadow: 0 6px 12px rgba(0,0,0,.175);
+    -webkit-box-shadow: 0 6px 12px rgba(0,0,0,.175);
+    -moz-box-shadow: 0 6px 12px rgba(0,0,0,.175);
+    -o-box-shadow: 0 6px 12px rgba(0,0,0,.175);
+}
+
+.item_count_total_tip.tooltip .tooltip-inner {
+    max-width: max-content;
+    background-color: #fff;
+    color: #333;
+    font-size: 14px;
+    padding: 0;
+}
+
+.item_count_total_tip.tooltip .tooltip-inner .table tbody tr td {
+    text-align: center;
+}
+
+.item_count_total_tip.tooltip .tooltip-inner table.table thead tr th {
+    border: 1px solid #ddd;
+    padding: 6px;
+    font-size: 14px;
+}
+
+.item_count_total_tip.tooltip .tooltip-inner table.table tbody tr td {
+    border: 1px solid #ddd;
+    padding: 6px;
+}
+
+.item_count_total_tip.tooltip.left .tooltip-arrow {
+    right: -9px;
+    border-width: 10px 0 10px 10px;
+}

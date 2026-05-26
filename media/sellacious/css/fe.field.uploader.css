@@ -1,0 +1,77 @@
+.jff-uploader-wrapper input[type="file"] {
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	float: right !important;
+}
+.jff-uploader-list .jff-uploader-row input[type="text"].jff-filename.form-control {
+	margin-bottom: 0;
+}
+.jff-uploader-wrapper .jff-uploader-remove {
+	display: none;
+}
+.jff-uploader-wrapper table.jff-uploader-list tbody tr.jff-uploader-row td .btn-remove {
+	padding: 2px 10px;
+	height: 32px;
+}
+.ctech-wrapper .ctech-form-group .jff-uploader-wrapper table.jff-uploader-list tr.jff-uploader-row td input[type="text"] {
+	height: 0;
+}
+.ctech-wrapper .ctech-form-group .jff-uploader-wrapper table.jff-uploader-list tr.jff-uploader-row td input[type="text"]:disabled {
+	background-color: #eee;
+}
+.jff-uploader-wrapper .jff-uploader-list {
+	margin: 0;
+	list-style: none;
+	max-width: 360px;
+	width: auto;
+}
+.jff-uploader-wrapper table.jff-uploader-list tbody tr.jff-uploader-row td {
+	padding-top: 0 !important;
+}
+.jff-uploader-wrapper .jff-uploader-list input[type="text"].jff-uploader-filename.readonly {
+	border: 1px solid #eeeeee;
+	background-color: #ffffff;
+	margin: unset;
+}
+.jff-uploader-wrapper .jff-uploader-list .jff-uploader-filename.readonly + input[type="file"] {
+	display: none;
+}
+.jff-uploader-wrapper .jff-uploader-preview-box {
+	position: relative;
+	padding-left: 3px;
+	padding-right: 3px;
+	height: 30px;
+}
+.jff-uploader-wrapper .jff-uploader-preview-sm {
+	max-height: 26px;
+	max-width: 32px;
+	border: 1px solid #eeeeee;
+	height: 26px;
+	float: right;
+}
+.jff-uploader-wrapper .jff-uploader-preview-lg {
+	position: absolute;
+	display: none;
+}
+.jff-uploader-wrapper .jff-uploader-preview-sm:hover ~ .jff-uploader-preview-lg {
+	width: 240px;
+	position: absolute;
+	display: block;
+	z-index: 1999;
+	right: 4px;
+	bottom: 34px;
+	border: 1px solid #cccccc;
+	box-shadow: 2px 2px 6px #999999;
+	max-width: unset;
+}
+.jff-uploader-premium > .premium-input-pre:after {
+	margin-left: -15px;
+	line-height: 2.3;
+}
+.ctech-wrapper .jff-uploader-list .jff-uploader-controls label {
+	margin-bottom: 0;
+}
+.jff-uploader-note-box {
+	font-size: 11px;
+}

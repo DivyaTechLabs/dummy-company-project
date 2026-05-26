@@ -1,0 +1,11 @@
+plugins/system/sellacioustemplatecolors/fields/colorselector.php
+plugins/system/sellacioustemplatecolors/forms/colors.xml
+plugins/system/sellacioustemplatecolors/language/en-GB/en-GB.plg_system_sellacioustemplatecolors.ini
+plugins/system/sellacioustemplatecolors/language/en-GB/en-GB.plg_system_sellacioustemplatecolors.sys.ini
+plugins/system/sellacioustemplatecolors/layouts/sellacious/form/field/colorselector/colorselector.php
+plugins/system/sellacioustemplatecolors/layouts/sellacious/form/field/colorselector/colorselector.vue
+plugins/system/sellacioustemplatecolors/libraries/Sellacious/Template/Colors.php
+plugins/system/sellacioustemplatecolors/sellacioustemplatecolors.php
+media/plg_system_sellacioustemplatecolors/css/field.colorselector.css
+media/plg_system_sellacioustemplatecolors/js/field.colorselector.js
+plugins/system/sellacioustemplatecolors/sellacioustemplatecolors.xml

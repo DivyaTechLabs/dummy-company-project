@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="seller">
+		<fieldset name="timings_pickup" label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELDSET_CONFIG_PICKUP">
+			<fields name="params">
+				<field
+					name="show_pickup_availability"
+					type="radio"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_PICKUP_AVAILABILITY_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_PICKUP_AVAILABILITY_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+				>
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field
+					name="show_pickup_timings"
+					type="radio"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_PICKUP_TIMINGS_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_SHOW_PICKUP_TIMINGS_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+				>
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+			</fields>
+			<fields name="seller_timings">
+				<field
+					name="pickup_hours"
+					type="timings"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_PICKUP_HOURS_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_PICKUP_HOURS_DESC"
+					fullwidth="true"
+				/>
+			</fields>
+		</fieldset>
+	</fields>
+</form>

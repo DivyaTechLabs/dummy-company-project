@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="pickup">
+		<fields name="pickup">
+			<field
+				name="pickup_date"
+				type="DeliveryDatePicker"
+				label="PLG_SYSTEM_SELLACIOUSDELIVERY_PICKUP_FIELD_PICKUP_DATE_LABEL"
+				description="PLG_SYSTEM_SELLACIOUSDELIVERY_PICKUP_FIELD_PICKUP_DATE_DESC"
+				picker_type="pickup"
+				size="20"
+				required="true"
+			/>
+			<field
+				name="pickup_slot"
+				type="slotpicker"
+				class="pickup_slot"
+				label="PLG_SYSTEM_SELLACIOUSDELIVERY_PICKUP_FIELD_PICKUP_SLOT_LABEL"
+				description="PLG_SYSTEM_SELLACIOUSDELIVERY_PICKUP_FIELD_PICKUP_SLOT_DESC"
+				required="true"
+				picker_type="pickup"
+			>
+				<option value="">PLG_SYSTEM_SELLACIOUSDELIVERY_SELECT_PICKUP_SLOT</option>
+			</field>
+			<field
+				name="notes"
+				type="textarea"
+				label="PLG_SYSTEM_SELLACIOUSDELIVERY_PICKUP_FIELD_NOTES_LABEL"
+				description="PLG_SYSTEM_SELLACIOUSDELIVERY_PICKUP_FIELD_NOTES_DESC"
+				size="40"
+			/>
+		</fields>
+	</fieldset>
+</form>

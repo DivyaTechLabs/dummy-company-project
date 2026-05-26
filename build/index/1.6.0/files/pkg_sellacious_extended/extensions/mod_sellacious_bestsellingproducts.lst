@@ -1,0 +1,12 @@
+modules/mod_sellacious_bestsellingproducts/mod_sellacious_bestsellingproducts.php
+modules/mod_sellacious_bestsellingproducts/helper.php
+modules/mod_sellacious_bestsellingproducts/language/en-GB/en-GB.mod_sellacious_bestsellingproducts.ini
+modules/mod_sellacious_bestsellingproducts/language/en-GB/en-GB.mod_sellacious_bestsellingproducts.sys.ini
+modules/mod_sellacious_bestsellingproducts/tmpl/carousel.php
+modules/mod_sellacious_bestsellingproducts/tmpl/default.php
+modules/mod_sellacious_bestsellingproducts/tmpl/grid.php
+modules/mod_sellacious_bestsellingproducts/tmpl/list.php
+modules/mod_sellacious_bestsellingproducts/assets/css/owl.carousel.min.css
+modules/mod_sellacious_bestsellingproducts/assets/js/owl.carousel.js
+media/mod_sellacious_bestsellingproducts/css/style.css
+modules/mod_sellacious_bestsellingproducts/mod_sellacious_bestsellingproducts.xml

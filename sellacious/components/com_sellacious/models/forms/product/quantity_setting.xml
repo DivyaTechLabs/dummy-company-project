@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="basic" label="COM_SELLACIOUS_PRODUCT_FIELDSET_BASIC">
+		<fields name="basic">
+			<fields name="params">
+				<field
+					name="product_qty_title"
+					label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_DESC"
+					type="QuantityTitle"
+					class="small-input"
+					default="default"
+				>
+					<option value="default">COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_OPTION_DEFAULT</option>
+				</field>
+				<field
+					name="product_qty_title_other"
+					type="text"
+					label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_OTHER_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_QTY_TITLE_OTHER_DESC"
+					class="inputbox small-input"
+					showon="basic.params.product_qty_title:Other"
+					default="Qty"
+				/>
+			</fields>
+		</fields>
+	</fieldset>
+</form>

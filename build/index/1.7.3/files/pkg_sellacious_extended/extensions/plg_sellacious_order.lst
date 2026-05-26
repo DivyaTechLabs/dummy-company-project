@@ -1,0 +1,7 @@
+plugins/sellacious/order/tmpl/checkout_form.php
+plugins/sellacious/order/tmpl/shipping_params.php
+plugins/sellacious/order/forms/order.xml
+plugins/sellacious/order/language/en-GB/en-GB.plg_sellacious_order.ini
+plugins/sellacious/order/language/en-GB/en-GB.plg_sellacious_order.sys.ini
+plugins/sellacious/order/order.php
+plugins/sellacious/order/order.xml

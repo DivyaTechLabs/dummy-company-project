@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<extension type="package" version="3.7" method="upgrade">
+	<name>Sellacious Delivery Orders Package</name>
+	<packagename>sellacious_advancedreporting</packagename>
+	<author>Aditya Chakraborty</author>
+	<creationDate>June 10, 2019</creationDate>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<copyright>Copyright (C) 2012-2019 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<version>__DEPLOY_VERSION__</version>
+	<url>https://www.sellacious.com</url>
+	<packager>Codeacious Technologies Pvt Ltd</packager>
+	<packagerurl>https://www.sellacious.com</packagerurl>
+	<description>Sellacious Delivery Orders Package</description>
+	<scriptfile>installer.php</scriptfile>
+	<files folder="extensions">
+		<file type="component" id="com_sellaciousdelivery">com_sellaciousdelivery.zip</file>
+		<file type="plugin" group="system" id="sellaciousreportsdelivery">plg_system_sellaciousreportsdelivery.zip</file>
+	</files>
+</extension>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="params" label="COM_SELLACIOUS_FIELDSET_ADDITIONAL">
+			<field
+				name="default"
+				type="editor"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DEFAULT_TEXT_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DEFAULT_TEXT_DESC"
+				default=""
+				filter="safehtml"
+			/>
+			<field
+				type="hidden"
+				name="filter"
+				default="safehtml"
+				readonly="true"
+			/>
+		</fieldset>
+	</fields>
+</form>

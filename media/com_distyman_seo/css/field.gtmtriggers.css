@@ -1,0 +1,47 @@
+.jff-radiomatrix td, .jff-radiomatrix th {
+	padding: 5px;
+}
+
+.jff-radiomatrix label span.heading {
+	font-weight: bold !important;
+}
+
+.jff-radiomatrix.is-loading {
+	position: relative;
+}
+
+.jff-radiomatrix.is-loading::after {
+	content: 'Please wait...';
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: #ddd;
+	opacity: 0.75;
+	padding: 5px;
+	z-index: 99;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-weight: 700;
+	font-size: 1.5rem;
+}
+
+.jff-radiomatrix + .alert-text {
+	padding: 5px;
+}
+
+.select2-container-multi .select2-search-choice-close {
+	left: unset !important;
+	right: 3px !important;
+}
+
+.select2-container-multi .select2-choices .select2-search-choice {
+	background: #3276b1 !important;
+}
+
+.select2-container .select2-choice .select2-arrow b,
+.select2-search-choice-close {
+	background: unset !important;
+}

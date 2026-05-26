@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="security">
+		<fields name="cart_summary">
+			<field
+				name="captcha"
+				type="captcha"
+				validate="sellaciouscaptcha"
+				label=""
+				description=""
+				message="COM_SELLACIOUS_SECURITY_FIELD_CAPTCHA_MESSAGE"
+			/>
+		</fields>
+	</fieldset>
+</form>

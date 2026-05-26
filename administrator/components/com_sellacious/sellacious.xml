@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.0" method="upgrade">
+	<name>com_sellacious</name>
+	<author>Izhar Aazmi</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<description>COM_SELLACIOUS_XML_DESCRIPTION</description>
+	<install>
+		<sql>
+			<file driver="mysqli" charset="utf8">sql/com_sellacious.install.mysqli.sql</file>
+		</sql>
+	</install>
+	<uninstall>
+		<sql>
+			<file driver="mysqli" charset="utf8">sql/com_sellacious.uninstall.mysqli.sql</file>
+		</sql>
+	</uninstall>
+	<update>
+		<schemas>
+			<schemapath type="mysql">sql/updates/mysqli</schemapath>
+		</schemas>
+	</update>
+	<layouts folder="layouts" destination="sellacious">
+		<folder>pagination</folder>
+	</layouts>
+	<scriptfile>install.php</scriptfile>
+	<files folder="site">
+		<folder>src</folder>
+		<folder>controllers</folder>
+		<folder>language</folder>
+		<folder>layouts</folder>
+		<folder>models</folder>
+		<folder>tables</folder>
+		<folder>views</folder>
+		<folder>helpers</folder>
+		<filename>controller.php</filename>
+		<filename>router.php</filename>
+		<filename>sellacious.php</filename>
+	</files>
+	<media folder="media" destination="com_sellacious">
+		<folder>less</folder>
+		<folder>css</folder>
+		<folder>fonts</folder>
+		<folder>webfonts</folder>
+		<folder>images</folder>
+		<folder>js</folder>
+	</media>
+	<administration>
+		<files folder="administrator">
+			<folder>sql</folder>
+			<folder>schema</folder>
+			<folder>language</folder>
+			<folder>models</folder>
+			<folder>views</folder>
+			<filename>config.xml</filename>
+			<filename>controller.php</filename>
+			<filename>sellacious.php</filename>
+		</files>
+		<menu>COM_SELLACIOUS</menu>
+	</administration>
+	<updateservers>
+		<server type="extension" name="Sellacious Updates - com_sellacious">https://www.sellacious.com/release/updates/v1.6/com_sellacious.xml</server>
+	</updateservers>
+</extension>

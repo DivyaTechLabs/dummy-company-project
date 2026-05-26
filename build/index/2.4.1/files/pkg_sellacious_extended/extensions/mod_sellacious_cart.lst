@@ -1,0 +1,7 @@
+modules/mod_sellacious_cart/mod_sellacious_cart.php
+modules/mod_sellacious_cart/language/en-GB/en-GB.mod_sellacious_cart.ini
+modules/mod_sellacious_cart/language/en-GB/en-GB.mod_sellacious_cart.sys.ini
+modules/mod_sellacious_cart/tmpl/default.php
+media/mod_sellacious_cart/css/style.css
+media/mod_sellacious_cart/js/show-cart.js
+modules/mod_sellacious_cart/mod_sellacious_cart.xml

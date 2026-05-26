@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="com_sellacious">
+		<fieldset
+			name="com_sellacious_layout_admin"
+			label="COM_SELLACIOUS_CONFIG_FIELDSET_LAYOUT_ADMIN_LABEL">
+			<field
+				type="fieldgroup"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_BACKEND_DISPLAY_SUBSET_MENU_MANAGER_LABEL"
+			/>
+			<field
+				name="main_menutype"
+				type="menu"
+				label="COM_SELLACIOUS_CONFIG_MAIN_MENUTYPE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_MAIN_MENUTYPE_DESC"
+				default="*"
+				clientid="2"
+				class="medium-input"
+			>
+				<option value="*">COM_SELLACIOUS_CONFIG_MAIN_MENUTYPE_PRESET</option>
+			</field>
+			<field
+				name="dashboard_menutype"
+				type="menu"
+				label="COM_SELLACIOUS_CONFIG_DASHBOARD_MENUTYPE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_DASHBOARD_MENUTYPE_DESC"
+				default="*"
+				clientid="2"
+				class="medium-input"
+			>
+				<option value="*">COM_SELLACIOUS_CONFIG_DASHBOARD_MENUTYPE_PRESET</option>
+			</field>
+			<field
+				type="fieldgroup"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_BACKEND_DISPLAY_SUBSET_PRODUCT_CATALOGUE_LABEL"
+			/>
+			<field
+				name="show_ratings_in_catalogue"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CATALOGUE_SHOW_RATINGS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CATALOGUE_SHOW_RATINGS_DESC"
+				default="1"
+			>
+			</field>
+			<field
+				name="show_orders_in_catalogue"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CATALOGUE_SHOW_ORDERS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CATALOGUE_SHOW_ORDERS_DESC"
+				default="1"
+			>
+			</field>
+			<field
+				name="show_btn_code_in_catalogue"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CATALOGUE_SHOW_BTN_CODE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CATALOGUE_SHOW_BTN_CODE_DESC"
+				default="1"
+			>
+			</field>
+			<field
+				name="show_stock_in_catalogue"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CATALOGUE_SHOW_STOCK_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CATALOGUE_SHOW_STOCK_DESC"
+				default="1"
+			>
+			</field>
+			<field
+				type="fieldgroup"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_BACKEND_DISPLAY_SUBSET_PRODUCT_EDIT_LABEL"
+			/>
+			<field
+				name="productmedia_versions"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCTMEDIA_VERSIONS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCTMEDIA_VERSIONS_DESC"
+				default="1"
+			>
+			</field>
+			<field
+				name="product_introtext_allow_html"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_INTROTEXT_ALLOW_HTML_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_INTROTEXT_ALLOW_HTML_DESC"
+				default="0"
+			/>
+			<field
+				name="product_features_allow_html"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_FEATURES_ALLOW_HTML_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_FEATURES_ALLOW_HTML_DESC"
+				default="0"
+			/>
+			<field
+				name="allow_url_in_product_images"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_ALLOW_URL_IN_PRODUCT_IMAGES_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ALLOW_URL_IN_PRODUCT_IMAGES_DESC"
+				default="0"
+			/>
+			<field
+				name="allow_url_in_product_attachments"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_ALLOW_URL_IN_PRODUCT_ATTACHMENTS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ALLOW_URL_IN_PRODUCT_ATTACHMENTS_DESC"
+				default="0"
+			/>
+			<field
+				name="inaccessible_product_fields"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_INACCESSIBLE_PRODUCT_FIELDS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_INACCESSIBLE_PRODUCT_FIELDS_DESC"
+				default="0"
+				class="btn-group btn-group-yesno"
+			>
+				<option value="0">COM_SELLACIOUS_CONFIG_INACCESSIBLE_PRODUCT_FIELDS_OPTION_HIDE</option>
+				<option value="1">COM_SELLACIOUS_CONFIG_INACCESSIBLE_PRODUCT_FIELDS_OPTION_READONLY</option>
+			</field>
+			<field
+				name="product_fields"
+				type="CheckMatrix"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_FIELDS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_FIELDS_DESC"
+				pivot="column"
+			>
+				<column value="physical">COM_SELLACIOUS_CONFIG_PRODUCT_EDIT_SHOW_OPTION_PHYSICAL</column>
+				<column value="electronic">COM_SELLACIOUS_CONFIG_PRODUCT_EDIT_SHOW_OPTION_ELECTRONIC</column>
+				<column value="package">COM_SELLACIOUS_CONFIG_PRODUCT_EDIT_SHOW_OPTION_PACKAGE</column>
+
+				<row value="product_type">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_PRODUCT_TYPE</row>
+				<row value="product_category">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_PRODUCT_CATEGORY</row>
+				<row value="parent_product">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_PARENT_PRODUCT</row>
+				<row value="product_sku">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_PRODUCT_SKU</row>
+				<row value="product_barcode">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_PRODUCT_BARCODE</row>
+				<row value="seller_sku">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_SELLER_SKU</row>
+				<row value="seller_barcode">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_SELLER_BARCODE</row>
+				<row value="primary_image">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_PRIMARY_IMAGE</row>
+				<row value="primary_video_url">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_PRIMARY_VIDEO_URL</row>
+				<row value="other_images">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_OTHER_IMAGES</row>
+				<row value="manufacturer">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_MANUFACTURER</row>
+				<row value="manufacturer_sku">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_MANUFACTURER_SKU</row>
+				<row value="min_quantity">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_MIN_QUANTITY</row>
+				<row value="max_quantity">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_MAX_QUANTITY</row>
+				<row value="over_stock">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_OVER_STOCK</row>
+				<row value="whats_in_box">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_WHATS_IN_BOX</row>
+				<row value="product_features">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_PRODUCT_FEATURES</row>
+				<row value="short_description">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_SHORT_DESCRIPTION</row>
+				<row value="description">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_DESCRIPTION</row>
+				<row value="product_attachments">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_PRODUCT_ATTACHMENTS</row>
+				<row value="datasheet">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_DATASHEET</row>
+				<row value="seller_attachments">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_SELLER_ATTACHMENTS</row>
+				<row value="eproduct_delivery" columns="electronic">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_EPRODUCT_DELIVERY</row>
+				<row value="marketplace_sku">COM_SELLACIOUS_CONFIG_PRODUCT_FIELDS_OPTION_MARKETPLACE_SKU</row>
+			</field>
+			<field
+				type="fieldgroup"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_BACKEND_DISPLAY_SUBSET_ORDER_VIEW_SETTING_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELDSET_BACKEND_DISPLAY_SUBSET_ORDER_VIEW_SETTING_DESC"
+			/>
+			<fields name="order_view_settings">
+				<field
+					name="badge_click_action"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_BADGE_CLICK_ACTION_LABEL"
+					description="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_BADGE_CLICK_ACTION_DESC"
+					class="inputbox small-input"
+					default="1"
+					trueLabel="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_BADGE_TRUE_OPTION_LABEL"
+					falseLabel="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_BADGE_FALSE_OPTION_LABEL"
+				/>
+				<field
+					name="order_view_actions"
+					type="checkboxes"
+					label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_DISPLAY_LABEL"
+					description="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_DISPLAY_DESC"
+					layout="joomla.formfield.checkboxes.extended"
+					checked="history,invoice,transaction,receipt,resend_email_customer,resend_email_seller,resend_email_admin"
+				>
+					<option value="history">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_FIELDS_OPTION_HISTORY</option>
+					<option value="invoice">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_FIELDS_OPTION_INVOICE</option>
+					<option value="transaction">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_FIELDS_OPTION_TRANSACTION</option>
+					<option value="receipt">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_FIELDS_OPTION_RECEIPT</option>
+					<option value="resend_email_customer">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_FIELDS_OPTION_RESEND_EMAIL_CUSTOMER</option>
+					<option value="resend_email_seller">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_FIELDS_OPTION_RESEND_EMAIL_SELLER</option>
+					<option value="resend_email_admin">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_FIELDS_OPTION_RESEND_EMAIL_ADMIN</option>
+					<option value="invoice_customer">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_FIELDS_OPTION_INVOICE_CUSTOMER</option>
+					<option value="invoice_seller">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_FIELDS_OPTION_INVOICE_SELLER</option>
+					<option value="invoice_admin">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_ACTION_FIELDS_OPTION_INVOICE_ADMIN</option>
+				</field>
+				<field
+					name="order_status_change_fields"
+					type="checkboxes"
+					label="COM_SELLACIOUS_CONFIG_ORDER_STATUS_CHANGE_DISPLAY_LABEL"
+					description="COM_SELLACIOUS_CONFIG_ORDER_STATUS_CHANGE_DISPLAY_DESC"
+					layout="joomla.formfield.checkboxes.extended"
+					checked="customer_notes,notes"
+				>
+					<option value="customer_notes">COM_SELLACIOUS_CATEGORY_ORDER_STATUS_CHANGE_FIELDS_OPTION_CUSTOMER_NOTES</option>
+					<option value="notes">COM_SELLACIOUS_CATEGORY_ORDER_STATUS_CHANGE_FIELDS_OPTION_INTERNAL_NOTES</option>
+				</field>
+				<field
+					name="show_preferred_currency"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_PREFERRED_CURRENCY_LABEL"
+					description="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_PREFERRED_CURRENCY_DESC"
+					default="1"
+				/>
+				<field
+					name="show_modify_report"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_MODIFY_REPORT_LABEL"
+					description="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_MODIFY_REPORT_DESC"
+					default="1"
+				/>
+				<field
+					name="show_export_orders"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_EXPORT_ORDER_LABEL"
+					description="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_EXPORT_ORDER_DESC"
+					default="1"
+				/>
+				<field
+					name="delete_orders"
+					type="checkboxes"
+					label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_DELETE_ORDER_LABEL"
+					description="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_DELETE_ORDER_DESC"
+					layout="joomla.formfield.checkboxes.extended"
+					checked="delete_with_transaction,delete_without_transaction"
+				>
+					<option value="delete_with_transaction">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_DELETE_ORDER_FIELDS_OPTION_WITH_TRANSACTION</option>
+					<option value="delete_without_transaction">COM_SELLACIOUS_CONFIG_ORDERS_VIEW_DELETE_ORDER_FIELDS_OPTION_WITHOUT_TRANSACTION</option>
+				</field>
+				<field
+					name="order_view_status"
+					type="orderStatus"
+					label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_STATUS_LABEL"
+					description="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_STATUS_DESC"
+					multiple="true"
+					context="order"
+				/>
+				<field
+					name="fulfilment_pending_status"
+					type="orderStatus"
+					label="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FULFILMENT_PENDING_STATUS_LABEL"
+					description="COM_SELLACIOUS_CONFIG_ORDERS_VIEW_FULFILMENT_PENDING_STATUS_DESC"
+					multiple="true"
+					context="order.physical,order.electronic,order.package"
+					show_context="true"
+					class="inputbox small-input fulfilment-pending-status"
+				/>
+			</fields>
+		</fieldset>
+	</fields>
+</form>

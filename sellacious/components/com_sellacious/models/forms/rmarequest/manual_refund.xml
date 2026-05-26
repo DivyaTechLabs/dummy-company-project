@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset>
+		<field
+			name="note"
+			type="note"
+			label="COM_SELLACIOUS_ORDERSTATUS_FIELD_MANUAL_REFUND_NOTE_LABEL"
+			class="alert alert-info"
+			heading="p"
+		/>
+		<field
+			name="manual_payment"
+			type="radio"
+			label="COM_SELLACIOUS_ORDERSTATUS_FIELD_MANUAL_PAYMENT_LABEL"
+			description="COM_SELLACIOUS_ORDERSTATUS_FIELD_MANUAL_PAYMENT_DESC"
+			required="true"
+			class="btn btn-group"
+			default="0"
+		>
+			<option value="0">COM_SELLACIOUS_ORDERSTATUS_FIELD_MANUAL_PAYMENT_OPTION_EWALLET</option>
+			<option value="1">COM_SELLACIOUS_ORDERSTATUS_FIELD_MANUAL_PAYMENT_OPTION_MANUAL</option>
+		</field>
+		<field
+			name="payment_mode"
+			type="text"
+			label="COM_SELLACIOUS_ORDERSTATUS_FIELD_PAYMENT_MODE_LABEL"
+			description=""
+			class="form-control medium-input"
+			showon="manual_payment:1"
+		/>
+		<field
+			name="payment_comments"
+			type="textarea"
+			label="COM_SELLACIOUS_ORDERSTATUS_FIELD_PAYMENT_COMMENTS_LABEL"
+			description=""
+			class="textarea"
+			rows="4"
+			cols="50"
+			showon="manual_payment:1"
+		/>
+		<field
+			name="payment_date"
+			type="calendar"
+			label="COM_SELLACIOUS_ORDERSTATUS_FIELD_PAYMENT_DATE_LABEL"
+			description=""
+			format="%Y-%m-%d"
+			class="calendar-input"
+			showon="manual_payment:1"
+		/>
+		<field
+			name="payment_attachments"
+			type="uploader"
+			label="COM_SELLACIOUS_ORDERSTATUS_FIELD_PAYMENT_ATTACHMENTS_LABEL"
+			description=""
+			tableName="rma_request"
+			context="manual_refund"
+			recordId="0"
+			uploadLimit="0"
+			maxSize="5 MB"
+			extensions="jpg,png,jpeg,gif,pdf"
+			showPublish="false"
+			showRename="true"
+			showRemove="true"
+			showon="manual_payment:1"
+		/>
+	</fieldset>
+</form>

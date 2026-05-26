@@ -1,0 +1,93 @@
+.mfr-editor-tags {
+	margin: 0 0 6px -3px;
+	padding: 3px 3px 5px;
+	background: #ffffff;
+}
+.mfr-editor-tags:empty {
+	display: none;
+}
+.mfr-editor-tag {
+	padding: 4px;
+	background: #d1e3ff;
+	color: #000000;
+	border-radius: 2px;
+	margin: 2px;
+	font-size: 10px;
+}
+.remove-tag {
+	padding: 4px;
+	margin-right: -4px;
+	cursor: pointer;
+	color: red;
+	text-shadow: 0 0 3px #ffffff;
+}
+.mfr-editor-form {
+	margin-bottom: 3px;
+}
+.mfr-editor-form input {
+	padding: 1px 3px;
+	border: 1px solid #3e92ff;
+}
+.mfr-editor-form .btn-tag-add {
+	margin-left: -4px;
+	padding: 1px 4px;
+	height: 22px;
+	border-radius: 0;
+}
+
+.uploadform.overlay {
+	z-index: 100;
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	background: #d3d3d3;
+	opacity: 0.5;
+}
+
+.uploadform.content {
+	position: absolute;
+	top: 20px;
+	width: 600px;
+	left: 50%;
+	z-index: 200;
+	margin-left: -300px;
+	background: #fff;
+	opacity: 1.0;
+	border: 2px solid #9c9c9c;
+	border-radius: 4px;
+	box-shadow: 2px 2px #ccc;
+	padding: 15px;
+}
+
+.uploadform {
+	display: none;
+}
+
+.uploadform.active {
+	display: block;
+}
+
+.uploadform th {
+	white-space: nowrap;
+}
+
+.uploadform kbd {
+	padding: .1em .6em;
+	border: 1px solid #ccc;
+	font-size: 11px;
+	font-weight: normal;
+	font-family: Arial, Helvetica, sans-serif;
+	background-color: #f7f7f7;
+	color: #333;
+	-moz-box-shadow: 0 1px 0 rgba(0, 0, 0, 0.2), 0 0 0 2px #FFFFFF inset;
+	-webkit-box-shadow: 0 1px 0 rgba(0, 0, 0, 0.2), 0 0 0 2px #FFFFFF inset;
+	box-shadow: 0 1px 0 rgba(0, 0, 0, 0.2), 0 0 0 2px #FFFFFF inset;
+	border-radius: 3px;
+	display: inline-block;
+	margin: 0 .1em;
+	text-shadow: 0 1px 0 #fff;
+	line-height: 1.4;
+	white-space: nowrap;
+}

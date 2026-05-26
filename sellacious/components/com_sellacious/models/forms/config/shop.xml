@@ -1,0 +1,832 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="com_sellacious">
+		<fieldset name="com_sellacious_organisation" label="COM_SELLACIOUS_CONFIG_FIELDSET_ORG_LABEL">
+			<field
+				type="fieldgroup"
+				name="organisation"
+				label="COM_SELLACIOUS_CONFIG_ORG_GROUP_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_GROUP_DESC"
+			/>
+			<field
+				name="shop_name"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_ORG_NAME_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_NAME_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="shop_description"
+				type="textarea"
+				label="COM_SELLACIOUS_CONFIG_ORG_DESC_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_DESC_DESC"
+				class="textarea medium-input"
+				rows="5"
+			/>
+			<field
+				name="shop_logo"
+				type="uploader"
+				label="COM_SELLACIOUS_CONFIG_ORG_LOGO_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_LOGO_DESC"
+				tableName="config"
+				context="shop_logo"
+				recordId="1"
+				uploadLimit="1"
+				maxSize="5 MB"
+				extensions="bmp,gif,jpeg,png,webp,svg"
+				showPublish="false"
+				showRename="true"
+				showRemove="true"
+			/>
+			<field
+				name="shop_address"
+				type="textarea"
+				label="COM_SELLACIOUS_CONFIG_ORG_ADDRESS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_ADDRESS_DESC"
+				class="textarea medium-input"
+				rows="5"
+			/>
+			<field
+				name="shop_locality"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_ORG_LOCALITY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_LOCALITY_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="shop_region"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_ORG_REGION_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_REGION_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="shop_country"
+				type="location"
+				label="COM_SELLACIOUS_CONFIG_ORG_COUNTRY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_COUNTRY_DESC"
+				class="w100p medium-input"
+				autocomplete="off"
+				gl_type="country"
+				rel=""
+			/>
+			<field
+				name="shop_zip"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_ORG_ZIP_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_ZIP_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="shop_office_box_number"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_ORG_BOX_NUM_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_BOX_NUM_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="shop_phone1"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_ORG_PHONE_1_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_PHONE_1_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="shop_phone2"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_ORG_PHONE_2_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_PHONE_2_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="shop_email"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_ORG_EMAIL_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_EMAIL_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="shop_website"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_ORG_WEBSITE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_WEBSITE_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="global_currency"
+				type="currency"
+				label="COM_SELLACIOUS_CONFIG_ORG_CURRENCY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORG_CURRENCY_DESC"
+				class="medium-input"
+				default="INR"
+			/>
+		</fieldset>
+
+		<fieldset name="com_sellacious_shop"
+				  label="COM_SELLACIOUS_CONFIG_FIELDSET_SHOP_LABEL">
+			<field
+				name="backoffice_logo"
+				type="fileplus"
+				label="COM_SELLACIOUS_CONFIG_SHOP_BACK_OFFICE_LOGO_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOP_BACK_OFFICE_LOGO_DESC"
+				limit="1"
+				context="config.backoffice_logo"
+				record_id="1"
+				class="premium-input"
+			/>
+			<field
+				name="backoffice_logoicon"
+				type="fileplus"
+				label="COM_SELLACIOUS_CONFIG_SHOP_BACK_OFFICE_LOGO_ICON_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOP_BACK_OFFICE_LOGO_ICON_DESC"
+				limit="1"
+				context="config.backoffice_logoicon"
+				record_id="1"
+				rename="0"
+				accept=".jpg,.png"
+				class="premium-input"
+			/>
+			<field
+				name="backoffice_favicon"
+				type="fileplus"
+				label="COM_SELLACIOUS_CONFIG_SHOP_BACK_OFFICE_FAVICON_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOP_BACK_OFFICE_FAVICON_DESC"
+				limit="1"
+				context="config.backoffice_favicon"
+				record_id="1"
+				rename="0"
+				accept=".jpg,.png,.ico"
+				class="premium-input"
+			/>
+			<field
+				name="ip_country"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_SHOP_IP_DEFAULT_COUNTRY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOP_IP_DEFAULT_COUNTRY_DESC"
+				default="0"
+				class="inputbox medium-input"
+			>
+			</field>
+			<field
+				name="currency_denotation"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_CURRENCY_DENOTATION_LABEL"
+				description="COM_SELLACIOUS_CONFIG_CURRENCY_DENOTATION_DESC"
+				class="btn btn-group"
+				default="symbol"
+			>
+				<option value="symbol">COM_SELLACIOUS_CONFIG_CURRENCY_DENOTATION_OPTION_SYMBOL</option>
+				<option value="code_3">COM_SELLACIOUS_CONFIG_CURRENCY_DENOTATION_OPTION_CODE_3</option>
+			</field>
+			<field
+				name="shopping_complete_redirect"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_SHOPPING_COMPLETE_REDIRECT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_SHOPPING_COMPLETE_REDIRECT_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="zero_price_checkout"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_ZERO_PRICE_CHECKOUT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_ZERO_PRICE_CHECKOUT_DESC"
+				class="inputbox"
+				default="1"
+			>
+			</field>
+			<field
+				name="zero_stock_checkout"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_ZERO_STOCK_CHECKOUT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_ZERO_STOCK_CHECKOUT_DESC"
+				class="inputbox"
+				default="0"
+			/>
+			<field
+				name="build_main_product_url"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_BUILD_MAIN_PRODUCT_URL_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_BUILD_MAIN_PRODUCT_URL_DESC"
+				class="inputbox"
+				default="0"
+			/>
+			<field
+				name="enforce_main_product_redirect"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_ENFORCE_MAIN_PRODUCT_REDIRECT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_ENFORCE_MAIN_PRODUCT_REDIRECT_DESC"
+				class="inputbox"
+				default="0"
+			/>
+			<field
+				name="insufficient_stock_checkout"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_INSUFFICIENT_STOCK_CHECKOUT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_INSUFFICIENT_STOCK_CHECKOUT_DESC"
+				class="inputbox"
+				default="0"
+			/>
+			<field
+				name="user_currency"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_USER_CURRENCY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_USER_CURRENCY_DESC"
+				default="0"
+				class="inputbox">
+			</field>
+			<field
+				name="ip_currency"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_IP_CURRENCY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_IP_CURRENCY_DESC"
+				default="0"
+				class="inputbox">
+			</field>
+			<field
+				name="disable_checkout"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DISABLE_CHECKOUT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DISABLE_CHECKOUT_DESC"
+				default="0"
+			>
+			</field>
+			<field
+				name="min_checkout_value"
+				type="money"
+				label="COM_SELLACIOUS_CONFIG_FIELD_MIN_CHECKOUT_VALUE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_MIN_CHECKOUT_VALUE_DESC"
+				default="0"
+				validate="money"
+				filter="float"
+				currency="global"
+				sign="GEZ"
+			/>
+			<field
+				name="returnform"
+				type="formfieldsautocomplete"
+				label="COM_SELLACIOUS_CONFIG_FIELD_RETURNFORM_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_RETURNFORM_DESC"
+				class="small-input"
+				context="return"
+				multiple="true"
+				ajax_url="index.php?option=com_sellacious&amp;task=field.autoComplete&amp;format=json"
+				info_url="index.php?option=com_sellacious&amp;task=field.getInfoAjax&amp;format=json"
+				limit="20"
+			/>
+			<field
+				name="exchangeform"
+				type="formfieldsautocomplete"
+				label="COM_SELLACIOUS_CONFIG_FIELD_EXCHANGEFORM_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_EXCHANGEFORM_DESC"
+				class="small-input"
+				context="exchange"
+				multiple="true"
+				ajax_url="index.php?option=com_sellacious&amp;task=field.autoComplete&amp;format=json"
+				info_url="index.php?option=com_sellacious&amp;task=field.getInfoAjax&amp;format=json"
+				limit="20"
+			/>
+			<field
+				name="cancellationform"
+				type="formfieldsautocomplete"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CANCELLATIONFORM_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CANCELLATIONFORM_DESC"
+				class="small-input"
+				context="cancellation"
+				multiple="true"
+				ajax_url="index.php?option=com_sellacious&amp;task=field.autoComplete&amp;format=json"
+				info_url="index.php?option=com_sellacious&amp;task=field.getInfoAjax&amp;format=json"
+				limit="20"
+			/>
+			<field
+				name="checkoutform_global"
+				type="formFields"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CHECKOUTFORM_GLOBAL_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CHECKOUTFORM_GLOBAL_DESC"
+				context="checkoutform"
+				multiple="true"
+				showall="false"
+				readonly="true"
+				global="true"
+			/>
+			<field
+				name="checkoutform"
+				type="formfieldsautocomplete"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CHECKOUTFORM_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CHECKOUTFORM_DESC"
+				class="small-input"
+				context="checkoutform"
+				multiple="true"
+				ajax_url="index.php?option=com_sellacious&amp;task=field.autoComplete&amp;format=json"
+				info_url="index.php?option=com_sellacious&amp;task=field.getInfoAjax&amp;format=json"
+				limit="20"
+			/>
+			<field
+				name="checkout_type"
+				type="radio"
+				default="1"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CHECKOUT_TYPE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CHECKOUT_TYPE_DESC">
+				<option value="1">COM_SELLACIOUS_CHECKOUT_TYPE_STEPWISE</option>
+				<option value="2">COM_SELLACIOUS_CHECKOUT_TYPE_ONE_PAGE</option>
+			</field>
+			<field
+				name="checkout_as"
+				type="radioswitch"
+				default="0"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CHECKOUT_AS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CHECKOUT_AS_DESC"
+			/>
+			<field
+				name="opc_column_count"
+				type="radio"
+				default="3"
+				label="COM_SELLACIOUS_CONFIG_FIELD_OPC_COLUMN_COUNT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_OPC_COLUMN_COUNT_DESC"
+				showon="checkout_type:2">
+				<option value="2">COM_SELLACIOUS_CONFIG_FIELD_OPC_COLUMN_COUNT_2</option>
+				<option value="3">COM_SELLACIOUS_CONFIG_FIELD_OPC_COLUMN_COUNT_3</option>
+			</field>
+			<field
+				name="disable_guest_checkout"
+				type="radioswitch"
+				default="0"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DISABLE_GUEST_CHECKOUT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DISABLE_GUEST_CHECKOUT_DESC"
+			/>
+			<field
+				name="order_status_change"
+				type="radio"
+				default="0"
+				label="COM_SELLACIOUS_CONFIG_ORDER_STATUS_CHANGE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORDER_STATUS_CHANGE_DESC"
+				class="order-status-change"
+			>
+				<option value="0">COM_SELLACIOUS_CONFIG_ORDER_STATUS_CHANGE_PRODUCT_WISE</option>
+				<option value="1">COM_SELLACIOUS_CONFIG_ORDER_STATUS_CHANGE_ORDER_WISE</option>
+			</field>
+			<field
+				name="allow_order_address_change"
+				type="radioswitch"
+				default="0"
+				label="COM_SELLACIOUS_CONFIG_ALLOW_ORDER_ADDRESS_CHANGE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ALLOW_ORDER_ADDRESS_CHANGE_DESC"
+			>
+				<option value="0">JYES</option>
+				<option value="1">JNO</option>
+			</field>
+			<field
+				name="allow_delete_item_from_unpaid_order"
+				type="radioswitch"
+				default="0"
+				label="COM_SELLACIOUS_CONFIG_ALLOW_DELETE_ITEMS_FROM_ORDER_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ALLOW_DELETE_ITEMS_FROM_ORDER_DESC"
+			>
+				<option value="1">JYES</option>
+				<option value="0">JNO</option>
+			</field>
+			<field
+				name="product_unique_fields"
+				type="uniquefield"
+				default=""
+				multiple="true"
+				label="COM_SELLACIOUS_CONFIG_PRODUCT_UNIQUE_FIELDS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_PRODUCT_UNIQUE_FIELDS_DESC"
+				class="unique-fields"
+			/>
+
+			<field
+				name="allowed_barcode_fields"
+				type="BarcodeFields"
+				label="COM_SELLACIOUS_CONFIG_ALLOWED_BARCODE_FIELDS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ALLOWED_BARCODE_FIELDS_DESC"
+				class="w100p"
+			/>
+
+			<field
+				name="use_category_barcodes"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_USE_CATEGORY_BARCODES_LABEL"
+				description="COM_SELLACIOUS_CONFIG_USE_CATEGORY_BARCODES_DESC"
+			/>
+
+			<field
+				type="fieldgroup"
+				name="shop_fieldgroup_rounding_cart_total"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_SHOP_SUBSET_ROUNDING_CART_TOTAL_LABEL"
+			/>
+
+			<field
+				name="round_grand_total"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_ROUND_GRAND_TOTAL_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ROUND_GRAND_TOTAL_DESC"
+				default="0"
+				class="inputbox">
+			</field>
+
+			<field
+				name="grand_total_rounding_number"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_GRAND_TOTAL_ROUNDING_NUMBER_LABEL"
+				description="COM_SELLACIOUS_CONFIG_GRAND_TOTAL_ROUNDING_NUMBER_DESC"
+				class="inputbox tiny-input"
+				default="0.01"
+				showon="round_grand_total:1"
+			/>
+
+			<field
+				name="grand_total_rounding_direction"
+				label="COM_SELLACIOUS_CONFIG_GRAND_TOTAL_ROUNDING_DIRECTION_LABEL"
+				description="COM_SELLACIOUS_CONFIG_GRAND_TOTAL_ROUNDING_DIRECTION_DESC"
+				type="radio"
+				default="1"
+				class="inputbox"
+				showon="round_grand_total:1">
+				<option value="1">COM_SELLACIOUS_CONFIG_UP</option>
+				<option value="2">COM_SELLACIOUS_CONFIG_DOWN</option>
+			</field>
+<!--
+			<field
+				name="eproduct_image_watermark"
+				type="fileplus"
+				label="COM_SELLACIOUS_CONFIG_EPRODUCT_IMAGE_WATERMARK_LABEL"
+				description="COM_SELLACIOUS_CONFIG_EPRODUCT_IMAGE_WATERMARK_DESC"
+				class="inputbox"
+				context="config.eproduct_image_watermark"
+				filetype="image"
+				limit="1"
+				record_id="1"
+			/>
+-->
+			<field
+				type="fieldgroup"
+				name="shop_fieldgroup_order_number"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_SHOP_SUBSET_ORDER_NUMBER_LABEL"
+			/>
+			<field
+				name="order_number_pattern"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_ORDER_NUMBER_PATTERN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORDER_NUMBER_PATTERN_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="order_number_pad"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_ORDER_NUMBER_PAD_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORDER_NUMBER_PAD_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="order_number_shift"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_ORDER_NUMBER_SHIFT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_ORDER_NUMBER_SHIFT_DESC"
+				class="inputbox"
+			/>
+
+			<field
+				type="fieldgroup"
+				name="shop_fieldgroup_invoice"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_SHOP_SUBSET_INVOICE_LABEL"
+			/>
+			<field
+				name="invoice_order_status"
+				type="OrderStatus"
+				class="inputbox small-input invoice_order_status"
+				context="order.physical,order.electronic,order.package"
+				multiple="true"
+				show_context="true"
+				status_type="order_placed,paid,approved,delivered,shipped,packaged,waiting_pickup"
+				label="COM_SELLACIOUS_CONFIG_INVOICE_ORDER_STATUS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_INVOICE_ORDER_STATUS_DESC"
+			/>
+			<field
+				name="invoice_date_format"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_INVOICE_DATE_FORMAT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_INVOICE_DATE_FORMAT_DESC"
+				class="inputbox medium-input"
+				default="F d, Y h:i A"
+			/>
+			<field
+				name="invoice_number_pattern"
+				type="TemplatePattern"
+				label="COM_SELLACIOUS_CONFIG_INVOICE_NUMBER_PATTERN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_INVOICE_NUMBER_PATTERN_DESC"
+				class="inputbox medium-input"
+				template_class="Sellacious\Template\InvoiceNumberPatternTemplate"
+				default="INV{USERID}-{HASH}{YY}{M}{D}-{INVID}"
+			/>
+			<field
+				name="invoice_number_pad"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_INVOICE_NUMBER_PAD_LABEL"
+				description="COM_SELLACIOUS_CONFIG_INVOICE_NUMBER_PAD_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="invoice_number_shift"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_INVOICE_NUMBER_SHIFT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_INVOICE_NUMBER_SHIFT_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="invoice_filename_pattern"
+				type="TemplatePattern"
+				label="COM_SELLACIOUS_CONFIG_INVOICE_FILENAME_PATTERN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_INVOICE_FILENAME_PATTERN_DESC"
+				class="inputbox medium-input"
+				template_class="Sellacious\Template\InvoiceFileNamePatternTemplate"
+				default="Invoice_{ONUM}"
+			/>
+			<field
+				type="fieldgroup"
+				name="shop_fieldgroup_rma"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_SHOP_SUBSET_RMA_LABEL"
+			/>
+			<field
+				name="lock_funds_until"
+				type="list"
+				default=""
+				label="COM_SELLACIOUS_CONFIG_FIELD_LOCK_FUNDS_UNTIL_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_LOCK_FUNDS_UNTIL_DESC">
+				<option value="rma">COM_SELLACIOUS_CONFIG_FIELD_LOCK_FUNDS_UNTIL_OPTION_RMA</option>
+				<option value="rma_extra">COM_SELLACIOUS_CONFIG_FIELD_LOCK_FUNDS_UNTIL_OPTION_RMA_EXTRA</option>
+				<option value="custom">COM_SELLACIOUS_CONFIG_FIELD_LOCK_FUNDS_UNTIL_OPTION_CUSTOM</option>
+				<option value="">COM_SELLACIOUS_CONFIG_FIELD_LOCK_FUNDS_UNTIL_OPTION_DISABLE</option>
+			</field>
+			<field
+				name="lock_funds_until_days"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_FIELD_LOCK_FUNDS_UNTIL_DAYS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_LOCK_FUNDS_UNTIL_DAYS_DESC"
+				class="inputbox small-input"
+				default="0"
+				min="0"
+				validate="number"
+				showon="lock_funds_until:rma_extra[OR]lock_funds_until:custom"
+			/>
+			<field
+				name="lock_count_order_status"
+				type="OrderStatus"
+				class="inputbox small-input lock-count-order-status"
+				multiple="true"
+				context="order.physical,order.electronic,order.package"
+				show_context="true"
+				status_type="approved,completed,packaged,waiting_pickup,shipped,undelivered,delivered"
+				label="COM_SELLACIOUS_CONFIG_FIELD_LOCK_FUNDS_ORDER_STATUS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_LOCK_FUNDS_ORDER_STATUS_DESC"
+				showon="lock_funds_until:rma[OR]lock_funds_until:rma_extra[OR]lock_funds_until:custom"
+			>
+			</field>
+			<field
+				name="purchase_return"
+				type="list"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_DESC"
+				default="2"
+			>
+				<option value="0">COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_DISABLE</option>
+				<option value="1">COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_GLOBAL</option>
+				<option value="2">COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_PRODUCT</option>
+				<option value="3">COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_SELLER</option>
+			</field>
+			<field
+				name="purchase_return_icon"
+				type="document"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_ICON_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_ICON_DESC"
+				hint="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_ICON_HINT"
+				class="inputbox"
+				numeric="true"
+				context="config.purchase_return_icon"
+				record_id="2"
+				limit="100"
+				filetype="image"
+				showon="purchase_return:2[OR]purchase_return:3"
+			/>
+			<field
+				name="purchase_return_icon_global"
+				type="document"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_ICON_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_ICON_DESC"
+				hint="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_ICON_HINT"
+				class="inputbox"
+				numeric="true"
+				context="config.purchase_return_icon"
+				record_id="1"
+				limit="1"
+				filetype="image"
+				showon="purchase_return:1"
+			/>
+			<field
+				name="purchase_return_tnc"
+				type="editor"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_TNC_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_TNC_DESC"
+				class="inputbox"
+				filter="raw"
+				height="200"
+				showon="purchase_return:1[OR]purchase_return:2[OR]purchase_return:3"
+			/>
+			<field
+				name="purchase_return_show_notes_field"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_SHOW_NOTES_FIELD_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_RETURN_SHOW_NOTES_FIELD_DESC"
+				class="inputbox"
+				showon="purchase_return!:0"
+				default="1"
+			/>
+			<field
+				name="purchase_exchange"
+				type="list"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_DESC"
+				default="2"
+			>
+				<option value="0">COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_DISABLE</option>
+				<option value="1">COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_GLOBAL</option>
+				<option value="2">COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_PRODUCT</option>
+				<option value="3">COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_SELLER</option>
+			</field>
+			<field
+				name="purchase_exchange_icon"
+				type="document"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_ICON_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_ICON_DESC"
+				hint="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_ICON_HINT"
+				class="inputbox"
+				numeric="true"
+				context="config.purchase_exchange_icon"
+				record_id="2"
+				limit="100"
+				filetype="image"
+				showon="purchase_exchange:2[OR]purchase_exchange:3"
+			/>
+			<field
+				name="purchase_exchange_icon_global"
+				type="document"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_ICON_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_ICON_DESC"
+				hint="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_ICON_HINT"
+				class="inputbox"
+				numeric="true"
+				context="config.purchase_exchange_icon"
+				record_id="1"
+				limit="1"
+				filetype="image"
+				showon="purchase_exchange:1"
+			/>
+			<field
+				name="purchase_exchange_tnc"
+				type="editor"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_TNC_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_TNC_DESC"
+				class="inputbox"
+				filter="raw"
+				height="200"
+				showon="purchase_exchange:1[OR]purchase_exchange:2[OR]purchase_exchange:3"
+			/>
+			<field
+				name="purchase_exchange_show_notes_field"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_SHOW_NOTES_FIELD_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_EXCHANGE_SHOW_NOTES_FIELD_DESC"
+				class="inputbox"
+				showon="purchase_exchange!:0"
+				default="1"
+			/>
+			<field
+				name="rma_approval"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_FIELD_RMA_APPROVAL_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_RMA_APPROVAL_DESC"
+				class="inputbox"
+				default="admin_seller"
+			>
+				<option value="admin_seller">COM_SELLACIOUS_CONFIG_FIELD_RMA_APPROVAL_OPTION_BOTH</option>
+				<option value="admin">COM_SELLACIOUS_CONFIG_FIELD_RMA_APPROVAL_OPTION_ADMIN_ONLY</option>
+				<option value="seller">COM_SELLACIOUS_CONFIG_FIELD_RMA_APPROVAL_OPTION_SELLER_ONLY</option>
+			</field>
+			<field
+				name="purchase_cancellation"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_CANCELLATION_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_CANCELLATION_DESC"
+				class="inputbox"
+				default="1"
+			/>
+			<field
+				name="purchase_cancellation_show_notes_field"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_CANCELLATION_SHOW_NOTES_FIELD_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PURCHASE_CANCELLATION_SHOW_NOTES_FIELD_DESC"
+				class="inputbox"
+				default="1"
+				showon="purchase_cancellation:1"
+			/>
+			<field
+				name="cancellation_refund"
+				type="list"
+				label="COM_SELLACIOUS_CONFIG_FIELD_CANCELLATION_REFUND_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_CANCELLATION_REFUND_DESC"
+				class="inputbox"
+				default="request"
+				showon="purchase_cancellation:1"
+			>
+				<option value="automatic">COM_SELLACIOUS_CONFIG_FIELD_CANCELLATION_REFUND_OPTION_AUTOMATIC</option>
+				<option value="request">COM_SELLACIOUS_CONFIG_FIELD_CANCELLATION_REFUND_OPTION_REQUEST</option>
+				<option value="none">COM_SELLACIOUS_CONFIG_FIELD_CANCELLATION_REFUND_OPTION_NONE</option>
+			</field>
+		</fieldset>
+		<fieldset name="com_sellacious_stock_management"
+				  label="COM_SELLACIOUS_CONFIG_FIELDSET_STOCK_MANAGEMENT_LABEL">
+			<field
+					name="stock_management"
+					type="list"
+					default="product"
+					label="COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_DESC">
+				<option value="global">COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_OPTION_GLOBAL</option>
+				<option value="category">COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_OPTION_CATEGORY</option>
+				<option value="product">COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_OPTION_PRODUCT</option>
+				<option class="hidden" value="none">COM_SELLACIOUS_CONFIG_FIELD_STOCK_MANAGEMENT_OPTION_NONE</option>
+			</field>
+			<field
+					name="stock_default"
+					type="number"
+					label="COM_SELLACIOUS_CONFIG_FIELD_STOCK_DEFAULT_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_STOCK_DEFAULT_DESC"
+					class="inputbox small-input"
+					default="1"
+			/>
+			<field
+					name="stock_over_default"
+					type="number"
+					label="COM_SELLACIOUS_CONFIG_FIELD_STOCK_OVER_DEFAULT_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_STOCK_OVER_DEFAULT_DESC"
+					class="inputbox small-input"
+					default="0"
+			/>
+			<field
+					name="frontend_stock_check"
+					type="radioswitch"
+					label="COM_SELLACIOUS_CONFIG_FIELD_FRONTEND_STOCK_CHECK_LABEL"
+					description="COM_SELLACIOUS_CONFIG_FIELD_FRONTEND_STOCK_CHECK_DESC"
+					class="inputbox"
+			>
+			</field>
+
+			<field
+				name="enable_random_stock"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_ENABLE_RANDOM_WHEN_OUT_OF_STOCK_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_ENABLE_RANDOM_WHEN_OUT_OF_STOCK_DESC"
+				class="btn-group btn-group-yesno"
+				default="0"
+				filter="integer"
+			/>
+
+			<field
+				name="random_stock_min"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_STOCK_MIN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_STOCK_MIN_DESC"
+				class="inputbox small-input"
+				default="1"
+				min="1"
+				validate="number"
+				showon="enable_random_stock:1"
+				required="true"
+				filter="integer"
+			/>
+
+			<field
+				name="random_stock_max"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_STOCK_MAX_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_STOCK_MAX_DESC"
+				class="inputbox small-input"
+				default="1000"
+				min="1"
+				validate="number"
+				showon="enable_random_stock:1"
+				required="true"
+				filter="integer"
+			/>
+			<field
+				name="stock_thousand_sep"
+				type="text"
+				label="COM_SELLACIOUS_STOCK_FIELD_THOUSAND_SEP_LABEL"
+				description="COM_SELLACIOUS_STOCK_FIELD_THOUSAND_SEP_DESC"
+				class="inputbox"
+				size="20"
+				default=""
+				maxlength="1"
+			/>
+		</fieldset>
+	</fields>
+</form>

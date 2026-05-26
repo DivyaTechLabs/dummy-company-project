@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="profile">
+		<fieldset name="test_mode" label="COM_SELLACIOUS_PROFILE_FIELDSET_TEST_MODE">
+			<fields name="params">
+				<field
+					name="allow_test_mode"
+					type="radioswitch"
+					label="COM_SELLACIOUS_PROFILE_FIELD_ALLOW_TEST_MODE_LABEL"
+					description="COM_SELLACIOUS_PROFILE_FIELD_ALLOW_TEST_MODE_DESC"
+				/>
+				<field
+					name="test_mode_sellers"
+					type="sellacious.emails"
+					label="COM_SELLACIOUS_PROFILE_FIELD_TEST_MODE_SELLERS_LABEL"
+					description="COM_SELLACIOUS_PROFILE_FIELD_TEST_MODE_SELLERS_DESC"
+					class="inputbox medium-input"
+					showon="allow_test_mode:1"
+				/>
+				<field
+					name="test_mode_clients"
+					type="sellacious.emails"
+					label="COM_SELLACIOUS_PROFILE_FIELD_TEST_MODE_CLIENTS_LABEL"
+					description="COM_SELLACIOUS_PROFILE_FIELD_TEST_MODE_CLIENTS_DESC"
+					class="inputbox medium-input"
+					showon="allow_test_mode:1"
+				/>
+			</fields>
+		</fieldset>
+	</fields>
+</form>

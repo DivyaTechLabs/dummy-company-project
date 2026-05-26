@@ -1,0 +1,1781 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../schema.xsd" version="2.6.2">
+	<table name="#__action_logs" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="message_language_key" type="varchar(255)" default=""/>
+		<column name="message" type="text"/>
+		<column name="log_date" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="extension" type="varchar(50)" default=""/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="item_id" type="int" default="0"/>
+		<column name="ip_address" type="varchar(40)" default="0.0.0.0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_user_id" type="BTREE">
+			<column>user_id</column>
+		</index>
+		<index name="idx_user_id_logdate" type="BTREE">
+			<column>user_id</column>
+			<column>log_date</column>
+		</index>
+		<index name="idx_user_id_extension" type="BTREE">
+			<column>user_id</column>
+			<column>extension</column>
+		</index>
+		<index name="idx_extension_item_id" type="BTREE">
+			<column>extension</column>
+			<column>item_id</column>
+		</index>
+	</table>
+	<table name="#__action_logs_extensions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="extension" type="varchar(255)" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__action_logs_users" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="user_id" type="int(10) unsigned"/>
+		<column name="notify" type="tinyint(3) unsigned"/>
+		<column name="extensions" type="text"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>user_id</column>
+		</index>
+		<index name="idx_notify" type="BTREE">
+			<column>notify</column>
+		</index>
+	</table>
+	<table name="#__action_log_config" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="type_title" type="varchar(255)" default=""/>
+		<column name="type_alias" type="varchar(255)" default=""/>
+		<column name="id_holder" type="varchar(255)" null="true" default="NULL"/>
+		<column name="title_holder" type="varchar(255)" null="true" default="NULL"/>
+		<column name="table_name" type="varchar(255)" null="true" default="NULL"/>
+		<column name="text_prefix" type="varchar(255)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__assets" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="parent_id" type="int" default="0"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="level" type="int(10) unsigned"/>
+		<column name="name" type="varchar(50)"/>
+		<column name="title" type="varchar(100)"/>
+		<column name="rules" type="varchar(5120)"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_asset_name" unique="true" type="BTREE">
+			<column>name</column>
+		</index>
+		<index name="idx_lft_rgt" type="BTREE">
+			<column>lft</column>
+			<column>rgt</column>
+		</index>
+		<index name="idx_parent_id" type="BTREE">
+			<column>parent_id</column>
+		</index>
+	</table>
+	<table name="#__associations" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int"/>
+		<column name="context" type="varchar(50)"/>
+		<column name="key" type="char(32)"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>context</column>
+			<column>id</column>
+		</index>
+		<index name="idx_key" type="BTREE">
+			<column>key</column>
+		</index>
+	</table>
+	<table name="#__banners" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="cid" type="int" default="0"/>
+		<column name="type" type="int" default="0"/>
+		<column name="name" type="varchar(255)" default=""/>
+		<column name="alias" type="varchar(400)" default=""/>
+		<column name="imptotal" type="int" default="0"/>
+		<column name="impmade" type="int" default="0"/>
+		<column name="clicks" type="int" default="0"/>
+		<column name="clickurl" type="varchar(200)" default=""/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="catid" type="int(10) unsigned" default="0"/>
+		<column name="description" type="text"/>
+		<column name="custombannercode" type="varchar(2048)"/>
+		<column name="sticky" type="tinyint(3) unsigned" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="metakey" type="text"/>
+		<column name="params" type="text"/>
+		<column name="own_prefix" type="tinyint(4)" default="0"/>
+		<column name="metakey_prefix" type="varchar(400)" default=""/>
+		<column name="purchase_type" type="tinyint(4)" default="-1"/>
+		<column name="track_clicks" type="tinyint(4)" default="-1"/>
+		<column name="track_impressions" type="tinyint(4)" default="-1"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_up" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_down" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="reset" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="created" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="language" type="char(7)" default=""/>
+		<column name="created_by" type="int(10) unsigned" default="0"/>
+		<column name="created_by_alias" type="varchar(255)" default=""/>
+		<column name="modified" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int(10) unsigned" default="0"/>
+		<column name="version" type="int(10) unsigned" default="1"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_state" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="idx_own_prefix" type="BTREE">
+			<column>own_prefix</column>
+		</index>
+		<index name="idx_metakey_prefix" type="BTREE">
+			<column>metakey_prefix</column>
+		</index>
+		<index name="idx_banner_catid" type="BTREE">
+			<column>catid</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>language</column>
+		</index>
+	</table>
+	<table name="#__banner_clients" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="name" type="varchar(255)" default=""/>
+		<column name="contact" type="varchar(255)" default=""/>
+		<column name="email" type="varchar(255)" default=""/>
+		<column name="extrainfo" type="text"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="metakey" type="text"/>
+		<column name="own_prefix" type="tinyint(4)" default="0"/>
+		<column name="metakey_prefix" type="varchar(400)" default=""/>
+		<column name="purchase_type" type="tinyint(4)" default="-1"/>
+		<column name="track_clicks" type="tinyint(4)" default="-1"/>
+		<column name="track_impressions" type="tinyint(4)" default="-1"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_own_prefix" type="BTREE">
+			<column>own_prefix</column>
+		</index>
+		<index name="idx_metakey_prefix" type="BTREE">
+			<column>metakey_prefix</column>
+		</index>
+	</table>
+	<table name="#__banner_tracks" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="track_date" type="datetime"/>
+		<column name="track_type" type="int(10) unsigned"/>
+		<column name="banner_id" type="int(10) unsigned"/>
+		<column name="count" type="int(10) unsigned" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>track_date</column>
+			<column>track_type</column>
+			<column>banner_id</column>
+		</index>
+		<index name="idx_track_date" type="BTREE">
+			<column>track_date</column>
+		</index>
+		<index name="idx_track_type" type="BTREE">
+			<column>track_type</column>
+		</index>
+		<index name="idx_banner_id" type="BTREE">
+			<column>banner_id</column>
+		</index>
+	</table>
+	<table name="#__categories" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="asset_id" type="int(10) unsigned" default="0"/>
+		<column name="parent_id" type="int(10) unsigned" default="0"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="level" type="int(10) unsigned" default="0"/>
+		<column name="path" type="varchar(400)" default=""/>
+		<column name="extension" type="varchar(50)" default=""/>
+		<column name="title" type="varchar(255)" default=""/>
+		<column name="alias" type="varchar(400)" default=""/>
+		<column name="note" type="varchar(255)" default=""/>
+		<column name="description" type="mediumtext" null="true" default="NULL"/>
+		<column name="published" type="tinyint(4)" default="0"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="access" type="int(10) unsigned" default="0"/>
+		<column name="params" type="text" null="true" default="NULL"/>
+		<column name="metadesc" type="varchar(1024)" default=""/>
+		<column name="metakey" type="varchar(1024)" default=""/>
+		<column name="metadata" type="varchar(2048)" default=""/>
+		<column name="created_user_id" type="int(10) unsigned" default="0"/>
+		<column name="created_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="modified_user_id" type="int(10) unsigned" default="0"/>
+		<column name="modified_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="hits" type="int(10) unsigned" default="0"/>
+		<column name="language" type="char(7)" default=""/>
+		<column name="version" type="int(10) unsigned" default="1"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="cat_idx" type="BTREE">
+			<column>extension</column>
+			<column>published</column>
+			<column>access</column>
+		</index>
+		<index name="idx_access" type="BTREE">
+			<column>access</column>
+		</index>
+		<index name="idx_checkout" type="BTREE">
+			<column>checked_out</column>
+		</index>
+		<index name="idx_path" type="BTREE">
+			<column>path</column>
+		</index>
+		<index name="idx_left_right" type="BTREE">
+			<column>lft</column>
+			<column>rgt</column>
+		</index>
+		<index name="idx_alias" type="BTREE">
+			<column>alias</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>language</column>
+		</index>
+	</table>
+	<table name="#__contact_details" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="name" type="varchar(255)"/>
+		<column name="alias" type="varchar(400)"/>
+		<column name="con_position" type="varchar(255)" null="true" default="NULL"/>
+		<column name="address" type="text" null="true" default="NULL"/>
+		<column name="suburb" type="varchar(100)" null="true" default="NULL"/>
+		<column name="state" type="varchar(100)" null="true" default="NULL"/>
+		<column name="country" type="varchar(100)" null="true" default="NULL"/>
+		<column name="postcode" type="varchar(100)" null="true" default="NULL"/>
+		<column name="telephone" type="varchar(255)" null="true" default="NULL"/>
+		<column name="fax" type="varchar(255)" null="true" default="NULL"/>
+		<column name="misc" type="mediumtext" null="true" default="NULL"/>
+		<column name="image" type="varchar(255)" null="true" default="NULL"/>
+		<column name="email_to" type="varchar(255)" null="true" default="NULL"/>
+		<column name="default_con" type="tinyint(3) unsigned" default="0"/>
+		<column name="published" type="tinyint(4)" default="0"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="params" type="text"/>
+		<column name="user_id" type="int" default="0"/>
+		<column name="catid" type="int" default="0"/>
+		<column name="access" type="int(10) unsigned" default="0"/>
+		<column name="mobile" type="varchar(255)" default=""/>
+		<column name="webpage" type="varchar(255)" default=""/>
+		<column name="sortname1" type="varchar(255)" default=""/>
+		<column name="sortname2" type="varchar(255)" default=""/>
+		<column name="sortname3" type="varchar(255)" default=""/>
+		<column name="language" type="varchar(7)"/>
+		<column name="created" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int(10) unsigned" default="0"/>
+		<column name="created_by_alias" type="varchar(255)" default=""/>
+		<column name="modified" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int(10) unsigned" default="0"/>
+		<column name="metakey" type="text"/>
+		<column name="metadesc" type="text"/>
+		<column name="metadata" type="text"/>
+		<column name="featured" type="tinyint(3) unsigned" default="0"/>
+		<column name="xreference" type="varchar(50)" default=""/>
+		<column name="publish_up" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_down" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="version" type="int(10) unsigned" default="1"/>
+		<column name="hits" type="int(10) unsigned" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_access" type="BTREE">
+			<column>access</column>
+		</index>
+		<index name="idx_checkout" type="BTREE">
+			<column>checked_out</column>
+		</index>
+		<index name="idx_state" type="BTREE">
+			<column>published</column>
+		</index>
+		<index name="idx_catid" type="BTREE">
+			<column>catid</column>
+		</index>
+		<index name="idx_createdby" type="BTREE">
+			<column>created_by</column>
+		</index>
+		<index name="idx_featured_catid" type="BTREE">
+			<column>featured</column>
+			<column>catid</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>language</column>
+		</index>
+		<index name="idx_xreference" type="BTREE">
+			<column>xreference</column>
+		</index>
+	</table>
+	<table name="#__content" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="asset_id" type="int(10) unsigned" default="0"/>
+		<column name="title" type="varchar(255)" default=""/>
+		<column name="alias" type="varchar(400)" default=""/>
+		<column name="introtext" type="mediumtext"/>
+		<column name="fulltext" type="mediumtext"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="catid" type="int(10) unsigned" default="0"/>
+		<column name="created" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int(10) unsigned" default="0"/>
+		<column name="created_by_alias" type="varchar(255)" default=""/>
+		<column name="modified" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int(10) unsigned" default="0"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_up" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_down" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="images" type="text"/>
+		<column name="urls" type="text"/>
+		<column name="attribs" type="varchar(5120)"/>
+		<column name="version" type="int(10) unsigned" default="1"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="metakey" type="text"/>
+		<column name="metadesc" type="text"/>
+		<column name="access" type="int(10) unsigned" default="0"/>
+		<column name="hits" type="int(10) unsigned" default="0"/>
+		<column name="metadata" type="text"/>
+		<column name="featured" type="tinyint(3) unsigned" default="0"/>
+		<column name="language" type="char(7)"/>
+		<column name="xreference" type="varchar(50)" default=""/>
+		<column name="note" type="varchar(255)" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_access" type="BTREE">
+			<column>access</column>
+		</index>
+		<index name="idx_checkout" type="BTREE">
+			<column>checked_out</column>
+		</index>
+		<index name="idx_state" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="idx_catid" type="BTREE">
+			<column>catid</column>
+		</index>
+		<index name="idx_createdby" type="BTREE">
+			<column>created_by</column>
+		</index>
+		<index name="idx_featured_catid" type="BTREE">
+			<column>featured</column>
+			<column>catid</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>language</column>
+		</index>
+		<index name="idx_xreference" type="BTREE">
+			<column>xreference</column>
+		</index>
+		<index name="idx_alias" type="BTREE">
+			<column>alias</column>
+		</index>
+	</table>
+	<table name="#__contentitem_tag_map" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci" comment="Maps items from content tables to tags">
+		<column name="type_alias" type="varchar(255)" default=""/>
+		<column name="core_content_id" type="int(10) unsigned"/>
+		<column name="content_item_id" type="int"/>
+		<column name="tag_id" type="int(10) unsigned"/>
+		<column name="tag_date" type="timestamp" default="CURRENT_TIMESTAMP" extra="ON UPDATE CURRENT_TIMESTAMP"/>
+		<column name="type_id" type="mediumint(9)"/>
+		<index name="uc_ItemnameTagid" unique="true" type="BTREE">
+			<column>type_id</column>
+			<column>content_item_id</column>
+			<column>tag_id</column>
+		</index>
+		<index name="idx_tag_type" type="BTREE">
+			<column>tag_id</column>
+			<column>type_id</column>
+		</index>
+		<index name="idx_date_id" type="BTREE">
+			<column>tag_date</column>
+			<column>tag_id</column>
+		</index>
+		<index name="idx_core_content_id" type="BTREE">
+			<column>core_content_id</column>
+		</index>
+	</table>
+	<table name="#__content_frontpage" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="content_id" type="int" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>content_id</column>
+		</index>
+	</table>
+	<table name="#__content_rating" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="content_id" type="int" default="0"/>
+		<column name="rating_sum" type="int(10) unsigned" default="0"/>
+		<column name="rating_count" type="int(10) unsigned" default="0"/>
+		<column name="lastip" type="varchar(50)" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>content_id</column>
+		</index>
+	</table>
+	<table name="#__content_types" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="type_id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="type_title" type="varchar(255)" default=""/>
+		<column name="type_alias" type="varchar(400)" default=""/>
+		<column name="table" type="varchar(255)" default=""/>
+		<column name="rules" type="text"/>
+		<column name="field_mappings" type="text"/>
+		<column name="router" type="varchar(255)" default=""/>
+		<column name="content_history_options" type="varchar(5120)" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>type_id</column>
+		</index>
+		<index name="idx_alias" type="BTREE">
+			<column>type_alias</column>
+		</index>
+	</table>
+	<table name="#__core_log_searches" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="search_term" type="varchar(128)" default=""/>
+		<column name="hits" type="int(10) unsigned" default="0"/>
+	</table>
+	<table name="#__extensions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="extension_id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="package_id" type="int" default="0"/>
+		<column name="name" type="varchar(100)"/>
+		<column name="type" type="varchar(20)"/>
+		<column name="element" type="varchar(100)"/>
+		<column name="folder" type="varchar(100)"/>
+		<column name="client_id" type="tinyint(4)"/>
+		<column name="enabled" type="tinyint(4)" default="0"/>
+		<column name="access" type="int(10) unsigned" default="1"/>
+		<column name="protected" type="tinyint(4)" default="0"/>
+		<column name="manifest_cache" type="text"/>
+		<column name="params" type="text"/>
+		<column name="custom_data" type="text"/>
+		<column name="system_data" type="text"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="ordering" type="int" null="true" default="0"/>
+		<column name="state" type="int" null="true" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>extension_id</column>
+		</index>
+		<index name="element_clientid" type="BTREE">
+			<column>element</column>
+			<column>client_id</column>
+		</index>
+		<index name="element_folder_clientid" type="BTREE">
+			<column>element</column>
+			<column>folder</column>
+			<column>client_id</column>
+		</index>
+		<index name="extension" type="BTREE">
+			<column>type</column>
+			<column>element</column>
+			<column>folder</column>
+			<column>client_id</column>
+		</index>
+	</table>
+	<table name="#__fields" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="asset_id" type="int(10) unsigned" default="0"/>
+		<column name="context" type="varchar(255)" default=""/>
+		<column name="group_id" type="int(10) unsigned" default="0"/>
+		<column name="title" type="varchar(255)" default=""/>
+		<column name="name" type="varchar(255)" default=""/>
+		<column name="label" type="varchar(255)" default=""/>
+		<column name="default_value" type="text" null="true" default="NULL"/>
+		<column name="type" type="varchar(255)" default="text"/>
+		<column name="note" type="varchar(255)" default=""/>
+		<column name="description" type="text"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="required" type="tinyint(4)" default="0"/>
+		<column name="checked_out" type="int" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="params" type="text"/>
+		<column name="fieldparams" type="text"/>
+		<column name="language" type="char(7)" default=""/>
+		<column name="created_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="created_user_id" type="int(10) unsigned" default="0"/>
+		<column name="modified_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int(10) unsigned" default="0"/>
+		<column name="access" type="int" default="1"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_checkout" type="BTREE">
+			<column>checked_out</column>
+		</index>
+		<index name="idx_state" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="idx_created_user_id" type="BTREE">
+			<column>created_user_id</column>
+		</index>
+		<index name="idx_access" type="BTREE">
+			<column>access</column>
+		</index>
+		<index name="idx_context" type="BTREE">
+			<column>context</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>language</column>
+		</index>
+	</table>
+	<table name="#__fields_categories" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="field_id" type="int" default="0"/>
+		<column name="category_id" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>field_id</column>
+			<column>category_id</column>
+		</index>
+	</table>
+	<table name="#__fields_groups" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="asset_id" type="int(10) unsigned" default="0"/>
+		<column name="context" type="varchar(255)" default=""/>
+		<column name="title" type="varchar(255)" default=""/>
+		<column name="note" type="varchar(255)" default=""/>
+		<column name="description" type="text"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="checked_out" type="int" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="params" type="text"/>
+		<column name="language" type="char(7)" default=""/>
+		<column name="created" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int(10) unsigned" default="0"/>
+		<column name="modified" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int(10) unsigned" default="0"/>
+		<column name="access" type="int" default="1"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_checkout" type="BTREE">
+			<column>checked_out</column>
+		</index>
+		<index name="idx_state" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="idx_created_by" type="BTREE">
+			<column>created_by</column>
+		</index>
+		<index name="idx_access" type="BTREE">
+			<column>access</column>
+		</index>
+		<index name="idx_context" type="BTREE">
+			<column>context</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>language</column>
+		</index>
+	</table>
+	<table name="#__fields_values" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="field_id" type="int(10) unsigned"/>
+		<column name="item_id" type="varchar(255)"/>
+		<column name="value" type="text" null="true" default="NULL"/>
+		<index name="idx_field_id" type="BTREE">
+			<column>field_id</column>
+		</index>
+		<index name="idx_item_id" type="BTREE">
+			<column>item_id</column>
+		</index>
+	</table>
+	<table name="#__finder_filters" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="filter_id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(255)"/>
+		<column name="alias" type="varchar(255)"/>
+		<column name="state" type="tinyint(4)" default="1"/>
+		<column name="created" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int(10) unsigned"/>
+		<column name="created_by_alias" type="varchar(255)"/>
+		<column name="modified" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int(10) unsigned" default="0"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="map_count" type="int(10) unsigned" default="0"/>
+		<column name="data" type="text"/>
+		<column name="params" type="mediumtext" null="true" default="NULL"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>filter_id</column>
+		</index>
+	</table>
+	<table name="#__finder_links" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="url" type="varchar(255)"/>
+		<column name="route" type="varchar(255)"/>
+		<column name="title" type="varchar(400)" null="true" default="NULL"/>
+		<column name="description" type="text" null="true" default="NULL"/>
+		<column name="indexdate" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="md5sum" type="varchar(32)" null="true" default="NULL"/>
+		<column name="published" type="tinyint(4)" default="1"/>
+		<column name="state" type="int" null="true" default="1"/>
+		<column name="access" type="int" null="true" default="0"/>
+		<column name="language" type="varchar(8)"/>
+		<column name="publish_start_date" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_end_date" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="start_date" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="end_date" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="list_price" type="double unsigned" default="0"/>
+		<column name="sale_price" type="double unsigned" default="0"/>
+		<column name="type_id" type="int"/>
+		<column name="object" type="mediumblob"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+		</index>
+		<index name="idx_type" type="BTREE">
+			<column>type_id</column>
+		</index>
+		<index name="idx_title" type="BTREE">
+			<column>title</column>
+		</index>
+		<index name="idx_md5" type="BTREE">
+			<column>md5sum</column>
+		</index>
+		<index name="idx_url" type="BTREE">
+			<column>url</column>
+		</index>
+		<index name="idx_published_list" type="BTREE">
+			<column>published</column>
+			<column>state</column>
+			<column>access</column>
+			<column>publish_start_date</column>
+			<column>publish_end_date</column>
+			<column>list_price</column>
+		</index>
+		<index name="idx_published_sale" type="BTREE">
+			<column>published</column>
+			<column>state</column>
+			<column>access</column>
+			<column>publish_start_date</column>
+			<column>publish_end_date</column>
+			<column>sale_price</column>
+		</index>
+	</table>
+	<table name="#__finder_links_terms0" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_terms1" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_terms2" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_terms3" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_terms4" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_terms5" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_terms6" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_terms7" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_terms8" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_terms9" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_termsa" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_termsb" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_termsc" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_termsd" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_termse" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_links_termsf" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="weight" type="float unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+		</index>
+		<index name="idx_term_weight" type="BTREE">
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+		<index name="idx_link_term_weight" type="BTREE">
+			<column>link_id</column>
+			<column>term_id</column>
+			<column>weight</column>
+		</index>
+	</table>
+	<table name="#__finder_taxonomy" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="parent_id" type="int(10) unsigned" default="0"/>
+		<column name="title" type="varchar(255)"/>
+		<column name="state" type="tinyint(3) unsigned" default="1"/>
+		<column name="access" type="tinyint(3) unsigned" default="0"/>
+		<column name="ordering" type="tinyint(3) unsigned" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="parent_id" type="BTREE">
+			<column>parent_id</column>
+		</index>
+		<index name="state" type="BTREE">
+			<column>state</column>
+		</index>
+		<index name="ordering" type="BTREE">
+			<column>ordering</column>
+		</index>
+		<index name="access" type="BTREE">
+			<column>access</column>
+		</index>
+		<index name="idx_parent_published" type="BTREE">
+			<column>parent_id</column>
+			<column>state</column>
+			<column>access</column>
+		</index>
+	</table>
+	<table name="#__finder_taxonomy_map" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="link_id" type="int(10) unsigned"/>
+		<column name="node_id" type="int(10) unsigned"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>link_id</column>
+			<column>node_id</column>
+		</index>
+		<index name="link_id" type="BTREE">
+			<column>link_id</column>
+		</index>
+		<index name="node_id" type="BTREE">
+			<column>node_id</column>
+		</index>
+	</table>
+	<table name="#__finder_terms" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="term_id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="term" type="varchar(75)"/>
+		<column name="stem" type="varchar(75)"/>
+		<column name="common" type="tinyint(3) unsigned" default="0"/>
+		<column name="phrase" type="tinyint(3) unsigned" default="0"/>
+		<column name="weight" type="float unsigned" default="0"/>
+		<column name="soundex" type="varchar(75)"/>
+		<column name="links" type="int" default="0"/>
+		<column name="language" type="char(3)" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>term_id</column>
+		</index>
+		<index name="idx_term" unique="true" type="BTREE">
+			<column>term</column>
+		</index>
+		<index name="idx_term_phrase" type="BTREE">
+			<column>term</column>
+			<column>phrase</column>
+		</index>
+		<index name="idx_stem_phrase" type="BTREE">
+			<column>stem</column>
+			<column>phrase</column>
+		</index>
+		<index name="idx_soundex_phrase" type="BTREE">
+			<column>soundex</column>
+			<column>phrase</column>
+		</index>
+	</table>
+	<table name="#__finder_terms_common" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="term" type="varchar(75)"/>
+		<column name="language" type="varchar(3)"/>
+		<index name="idx_word_lang" type="BTREE">
+			<column>term</column>
+			<column>language</column>
+		</index>
+		<index name="idx_lang" type="BTREE">
+			<column>language</column>
+		</index>
+	</table>
+	<table name="#__finder_tokens" engine="MEMORY" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="term" type="varchar(75)"/>
+		<column name="stem" type="varchar(75)"/>
+		<column name="common" type="tinyint(3) unsigned" default="0"/>
+		<column name="phrase" type="tinyint(3) unsigned" default="0"/>
+		<column name="weight" type="float unsigned" default="1"/>
+		<column name="context" type="tinyint(3) unsigned" default="2"/>
+		<column name="language" type="char(3)" default=""/>
+		<index name="idx_word" type="HASH">
+			<column>term</column>
+		</index>
+		<index name="idx_context" type="HASH">
+			<column>context</column>
+		</index>
+	</table>
+	<table name="#__finder_tokens_aggregate" engine="MEMORY" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="term_id" type="int(10) unsigned"/>
+		<column name="map_suffix" type="char(1)"/>
+		<column name="term" type="varchar(75)"/>
+		<column name="stem" type="varchar(75)"/>
+		<column name="common" type="tinyint(3) unsigned" default="0"/>
+		<column name="phrase" type="tinyint(3) unsigned" default="0"/>
+		<column name="term_weight" type="float unsigned"/>
+		<column name="context" type="tinyint(3) unsigned" default="2"/>
+		<column name="context_weight" type="float unsigned"/>
+		<column name="total_weight" type="float unsigned"/>
+		<column name="language" type="char(3)" default=""/>
+		<index name="token" type="HASH">
+			<column>term</column>
+		</index>
+		<index name="keyword_id" type="HASH">
+			<column>term_id</column>
+		</index>
+	</table>
+	<table name="#__finder_types" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_general_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)"/>
+		<column name="mime" type="varchar(100)"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="title" unique="true" type="BTREE">
+			<column>title</column>
+		</index>
+	</table>
+	<table name="#__languages" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="lang_id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="asset_id" type="int(10) unsigned" default="0"/>
+		<column name="lang_code" type="char(7)"/>
+		<column name="title" type="varchar(50)"/>
+		<column name="title_native" type="varchar(50)"/>
+		<column name="sef" type="varchar(50)"/>
+		<column name="image" type="varchar(50)"/>
+		<column name="description" type="varchar(512)"/>
+		<column name="metakey" type="text"/>
+		<column name="metadesc" type="text"/>
+		<column name="sitename" type="varchar(1024)" default=""/>
+		<column name="published" type="int" default="0"/>
+		<column name="access" type="int(10) unsigned" default="0"/>
+		<column name="ordering" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>lang_id</column>
+		</index>
+		<index name="idx_sef" unique="true" type="BTREE">
+			<column>sef</column>
+		</index>
+		<index name="idx_langcode" unique="true" type="BTREE">
+			<column>lang_code</column>
+		</index>
+		<index name="idx_access" type="BTREE">
+			<column>access</column>
+		</index>
+		<index name="idx_ordering" type="BTREE">
+			<column>ordering</column>
+		</index>
+	</table>
+	<table name="#__menu" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="menutype" type="varchar(24)"/>
+		<column name="title" type="varchar(255)"/>
+		<column name="alias" type="varchar(400)"/>
+		<column name="note" type="varchar(255)" default=""/>
+		<column name="path" type="varchar(1024)"/>
+		<column name="link" type="varchar(1024)"/>
+		<column name="type" type="varchar(16)"/>
+		<column name="published" type="tinyint(4)" default="0"/>
+		<column name="parent_id" type="int(10) unsigned" default="1"/>
+		<column name="level" type="int(10) unsigned" default="0"/>
+		<column name="component_id" type="int(10) unsigned" default="0"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="browserNav" type="tinyint(4)" default="0"/>
+		<column name="access" type="int(10) unsigned" default="0"/>
+		<column name="img" type="varchar(255)"/>
+		<column name="template_style_id" type="int(10) unsigned" default="0"/>
+		<column name="params" type="text"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="home" type="tinyint(3) unsigned" default="0"/>
+		<column name="language" type="char(7)" default=""/>
+		<column name="client_id" type="tinyint(4)" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_client_id_parent_id_alias_language" unique="true" type="BTREE">
+			<column>client_id</column>
+			<column>parent_id</column>
+			<column>alias</column>
+			<column>language</column>
+		</index>
+		<index name="idx_componentid" type="BTREE">
+			<column>component_id</column>
+			<column>menutype</column>
+			<column>published</column>
+			<column>access</column>
+		</index>
+		<index name="idx_menutype" type="BTREE">
+			<column>menutype</column>
+		</index>
+		<index name="idx_left_right" type="BTREE">
+			<column>lft</column>
+			<column>rgt</column>
+		</index>
+		<index name="idx_alias" type="BTREE">
+			<column>alias</column>
+		</index>
+		<index name="idx_path" type="BTREE">
+			<column>path</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>language</column>
+		</index>
+	</table>
+	<table name="#__menu_types" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="asset_id" type="int(10) unsigned" default="0"/>
+		<column name="menutype" type="varchar(24)"/>
+		<column name="title" type="varchar(48)"/>
+		<column name="description" type="varchar(255)" default=""/>
+		<column name="client_id" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_menutype" unique="true" type="BTREE">
+			<column>menutype</column>
+		</index>
+	</table>
+	<table name="#__messages" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="message_id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="user_id_from" type="int(10) unsigned" default="0"/>
+		<column name="user_id_to" type="int(10) unsigned" default="0"/>
+		<column name="folder_id" type="tinyint(3) unsigned" default="0"/>
+		<column name="date_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="priority" type="tinyint(3) unsigned" default="0"/>
+		<column name="subject" type="varchar(255)" default=""/>
+		<column name="message" type="text"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>message_id</column>
+		</index>
+		<index name="useridto_state" type="BTREE">
+			<column>user_id_to</column>
+			<column>state</column>
+		</index>
+	</table>
+	<table name="#__messages_cfg" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="user_id" type="int(10) unsigned" default="0"/>
+		<column name="cfg_name" type="varchar(100)" default=""/>
+		<column name="cfg_value" type="varchar(255)" default=""/>
+		<index name="idx_user_var_name" unique="true" type="BTREE">
+			<column>user_id</column>
+			<column>cfg_name</column>
+		</index>
+	</table>
+	<table name="#__modules" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="asset_id" type="int(10) unsigned" default="0"/>
+		<column name="title" type="varchar(100)" default=""/>
+		<column name="note" type="varchar(255)" default=""/>
+		<column name="content" type="text" null="true" default="NULL"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="position" type="varchar(50)" default=""/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_up" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_down" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="published" type="tinyint(4)" default="0"/>
+		<column name="module" type="varchar(50)" null="true" default="NULL"/>
+		<column name="access" type="int(10) unsigned" default="0"/>
+		<column name="showtitle" type="tinyint(3) unsigned" default="1"/>
+		<column name="params" type="text"/>
+		<column name="client_id" type="tinyint(4)" default="0"/>
+		<column name="language" type="char(7)"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="published" type="BTREE">
+			<column>published</column>
+			<column>access</column>
+		</index>
+		<index name="newsfeeds" type="BTREE">
+			<column>module</column>
+			<column>published</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>language</column>
+		</index>
+	</table>
+	<table name="#__modules_menu" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="moduleid" type="int" default="0"/>
+		<column name="menuid" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>moduleid</column>
+			<column>menuid</column>
+		</index>
+	</table>
+	<table name="#__newsfeeds" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="catid" type="int" default="0"/>
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="name" type="varchar(100)" default=""/>
+		<column name="alias" type="varchar(400)" default=""/>
+		<column name="link" type="varchar(2048)" default=""/>
+		<column name="published" type="tinyint(4)" default="0"/>
+		<column name="numarticles" type="int(10) unsigned" default="1"/>
+		<column name="cache_time" type="int(10) unsigned" default="3600"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="rtl" type="tinyint(4)" default="0"/>
+		<column name="access" type="int(10) unsigned" default="0"/>
+		<column name="language" type="char(7)" default=""/>
+		<column name="params" type="text"/>
+		<column name="created" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="created_by" type="int(10) unsigned" default="0"/>
+		<column name="created_by_alias" type="varchar(255)" default=""/>
+		<column name="modified" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="modified_by" type="int(10) unsigned" default="0"/>
+		<column name="metakey" type="text"/>
+		<column name="metadesc" type="text"/>
+		<column name="metadata" type="text"/>
+		<column name="xreference" type="varchar(50)" default=""/>
+		<column name="publish_up" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_down" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="description" type="text"/>
+		<column name="version" type="int(10) unsigned" default="1"/>
+		<column name="hits" type="int(10) unsigned" default="0"/>
+		<column name="images" type="text"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_access" type="BTREE">
+			<column>access</column>
+		</index>
+		<index name="idx_checkout" type="BTREE">
+			<column>checked_out</column>
+		</index>
+		<index name="idx_state" type="BTREE">
+			<column>published</column>
+		</index>
+		<index name="idx_catid" type="BTREE">
+			<column>catid</column>
+		</index>
+		<index name="idx_createdby" type="BTREE">
+			<column>created_by</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>language</column>
+		</index>
+		<index name="idx_xreference" type="BTREE">
+			<column>xreference</column>
+		</index>
+	</table>
+	<table name="#__overrider" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="constant" type="varchar(255)"/>
+		<column name="string" type="text"/>
+		<column name="file" type="varchar(255)"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__postinstall_messages" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="postinstall_message_id" type="bigint(20) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="extension_id" type="bigint(20)" default="700"/>
+		<column name="title_key" type="varchar(255)" default=""/>
+		<column name="description_key" type="varchar(255)" default=""/>
+		<column name="action_key" type="varchar(255)" default=""/>
+		<column name="language_extension" type="varchar(255)" default="com_postinstall"/>
+		<column name="language_client_id" type="tinyint(4)" default="1"/>
+		<column name="type" type="varchar(10)" default="link"/>
+		<column name="action_file" type="varchar(255)" null="true" default=""/>
+		<column name="action" type="varchar(255)" null="true" default=""/>
+		<column name="condition_file" type="varchar(255)" null="true" default="NULL"/>
+		<column name="condition_method" type="varchar(255)" null="true" default="NULL"/>
+		<column name="version_introduced" type="varchar(50)" default="3.2.0"/>
+		<column name="enabled" type="tinyint(4)" default="1"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>postinstall_message_id</column>
+		</index>
+	</table>
+	<table name="#__privacy_consents" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int(10) unsigned" default="0"/>
+		<column name="state" type="int" default="1"/>
+		<column name="created" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="subject" type="varchar(255)" default=""/>
+		<column name="body" type="text"/>
+		<column name="remind" type="tinyint(4)" default="0"/>
+		<column name="token" type="varchar(100)" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_user_id" type="BTREE">
+			<column>user_id</column>
+		</index>
+	</table>
+	<table name="#__privacy_requests" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="email" type="varchar(100)" default=""/>
+		<column name="requested_at" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="status" type="tinyint(4)" default="0"/>
+		<column name="request_type" type="varchar(25)" default=""/>
+		<column name="confirm_token" type="varchar(100)" default=""/>
+		<column name="confirm_token_created_at" type="datetime" default="0000-00-00 00:00:00"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+	</table>
+	<table name="#__redirect_links" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="old_url" type="varchar(2048)"/>
+		<column name="new_url" type="varchar(2048)" null="true" default="NULL"/>
+		<column name="referer" type="varchar(2048)"/>
+		<column name="comment" type="varchar(255)" default=""/>
+		<column name="hits" type="int(10) unsigned" default="0"/>
+		<column name="published" type="tinyint(4)"/>
+		<column name="created_date" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="modified_date" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="header" type="smallint(6)" default="301"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_old_url" type="BTREE">
+			<column>old_url</column>
+		</index>
+		<index name="idx_link_modifed" type="BTREE">
+			<column>modified_date</column>
+		</index>
+	</table>
+	<table name="#__schemas" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="extension_id" type="int"/>
+		<column name="version_id" type="varchar(20)"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>extension_id</column>
+			<column>version_id</column>
+		</index>
+	</table>
+	<table name="#__session" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="session_id" type="varbinary(192)"/>
+		<column name="client_id" type="tinyint(3) unsigned" null="true" default="NULL"/>
+		<column name="guest" type="tinyint(3) unsigned" null="true" default="1"/>
+		<column name="time" type="int" default="0"/>
+		<column name="data" type="mediumtext" null="true" default="NULL"/>
+		<column name="userid" type="int" null="true" default="0"/>
+		<column name="username" type="varchar(150)" null="true" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>session_id</column>
+		</index>
+		<index name="userid" type="BTREE">
+			<column>userid</column>
+		</index>
+		<index name="time" type="BTREE">
+			<column>time</column>
+		</index>
+		<index name="client_id_guest" type="BTREE">
+			<column>client_id</column>
+			<column>guest</column>
+		</index>
+	</table>
+	<table name="#__tags" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="parent_id" type="int(10) unsigned" default="0"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="level" type="int(10) unsigned" default="0"/>
+		<column name="path" type="varchar(400)" default=""/>
+		<column name="title" type="varchar(255)"/>
+		<column name="alias" type="varchar(400)" default=""/>
+		<column name="note" type="varchar(255)" default=""/>
+		<column name="description" type="mediumtext"/>
+		<column name="published" type="tinyint(4)" default="0"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="access" type="int(10) unsigned" default="0"/>
+		<column name="params" type="text"/>
+		<column name="metadesc" type="varchar(1024)"/>
+		<column name="metakey" type="varchar(1024)"/>
+		<column name="metadata" type="varchar(2048)"/>
+		<column name="created_user_id" type="int(10) unsigned" default="0"/>
+		<column name="created_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="created_by_alias" type="varchar(255)" default=""/>
+		<column name="modified_user_id" type="int(10) unsigned" default="0"/>
+		<column name="modified_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="images" type="text"/>
+		<column name="urls" type="text"/>
+		<column name="hits" type="int(10) unsigned" default="0"/>
+		<column name="language" type="char(7)"/>
+		<column name="version" type="int(10) unsigned" default="1"/>
+		<column name="publish_up" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_down" type="datetime" default="0000-00-00 00:00:00"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="tag_idx" type="BTREE">
+			<column>published</column>
+			<column>access</column>
+		</index>
+		<index name="idx_access" type="BTREE">
+			<column>access</column>
+		</index>
+		<index name="idx_checkout" type="BTREE">
+			<column>checked_out</column>
+		</index>
+		<index name="idx_path" type="BTREE">
+			<column>path</column>
+		</index>
+		<index name="idx_left_right" type="BTREE">
+			<column>lft</column>
+			<column>rgt</column>
+		</index>
+		<index name="idx_alias" type="BTREE">
+			<column>alias</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>language</column>
+		</index>
+	</table>
+	<table name="#__template_styles" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="template" type="varchar(50)" default=""/>
+		<column name="client_id" type="tinyint(3) unsigned" default="0"/>
+		<column name="home" type="char(7)" default="0"/>
+		<column name="title" type="varchar(255)" default=""/>
+		<column name="inheritable" type="tinyint(4)" default="0"/>
+		<column name="parent" type="varchar(50)" null="true" default=""/>
+		<column name="params" type="text"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_template" type="BTREE">
+			<column>template</column>
+		</index>
+		<index name="idx_client_id" type="BTREE">
+			<column>client_id</column>
+		</index>
+		<index name="idx_client_id_home" type="BTREE">
+			<column>client_id</column>
+			<column>home</column>
+		</index>
+	</table>
+	<table name="#__ucm_base" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="ucm_id" type="int(10) unsigned"/>
+		<column name="ucm_item_id" type="int"/>
+		<column name="ucm_type_id" type="int"/>
+		<column name="ucm_language_id" type="int"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>ucm_id</column>
+		</index>
+		<index name="idx_ucm_item_id" type="BTREE">
+			<column>ucm_item_id</column>
+		</index>
+		<index name="idx_ucm_type_id" type="BTREE">
+			<column>ucm_type_id</column>
+		</index>
+		<index name="idx_ucm_language_id" type="BTREE">
+			<column>ucm_language_id</column>
+		</index>
+	</table>
+	<table name="#__ucm_content" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci" comment="Contains core content data in name spaced fields">
+		<column name="core_content_id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="core_type_alias" type="varchar(400)" default=""/>
+		<column name="core_title" type="varchar(400)" default=""/>
+		<column name="core_alias" type="varchar(400)" default=""/>
+		<column name="core_body" type="mediumtext" null="true" default="NULL"/>
+		<column name="core_state" type="tinyint(4)" default="0"/>
+		<column name="core_checked_out_time" type="varchar(255)" default="0000-00-00 00:00:00"/>
+		<column name="core_checked_out_user_id" type="int(10) unsigned" default="0"/>
+		<column name="core_access" type="int(10) unsigned" default="0"/>
+		<column name="core_params" type="text" null="true" default="NULL"/>
+		<column name="core_featured" type="tinyint(3) unsigned" default="0"/>
+		<column name="core_metadata" type="varchar(2048)" default=""/>
+		<column name="core_created_user_id" type="int(10) unsigned" default="0"/>
+		<column name="core_created_by_alias" type="varchar(255)" default=""/>
+		<column name="core_created_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="core_modified_user_id" type="int(10) unsigned" default="0"/>
+		<column name="core_modified_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="core_language" type="char(7)" default=""/>
+		<column name="core_publish_up" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="core_publish_down" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="core_content_item_id" type="int(10) unsigned" default="0"/>
+		<column name="asset_id" type="int(10) unsigned" default="0"/>
+		<column name="core_images" type="text" null="true" default="NULL"/>
+		<column name="core_urls" type="text" null="true" default="NULL"/>
+		<column name="core_hits" type="int(10) unsigned" default="0"/>
+		<column name="core_version" type="int(10) unsigned" default="1"/>
+		<column name="core_ordering" type="int" default="0"/>
+		<column name="core_metakey" type="text" null="true" default="NULL"/>
+		<column name="core_metadesc" type="text" null="true" default="NULL"/>
+		<column name="core_catid" type="int(10) unsigned" default="0"/>
+		<column name="core_xreference" type="varchar(50)" default=""/>
+		<column name="core_type_id" type="int(10) unsigned" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>core_content_id</column>
+		</index>
+		<index name="tag_idx" type="BTREE">
+			<column>core_state</column>
+			<column>core_access</column>
+		</index>
+		<index name="idx_access" type="BTREE">
+			<column>core_access</column>
+		</index>
+		<index name="idx_alias" type="BTREE">
+			<column>core_alias</column>
+		</index>
+		<index name="idx_language" type="BTREE">
+			<column>core_language</column>
+		</index>
+		<index name="idx_title" type="BTREE">
+			<column>core_title</column>
+		</index>
+		<index name="idx_modified_time" type="BTREE">
+			<column>core_modified_time</column>
+		</index>
+		<index name="idx_created_time" type="BTREE">
+			<column>core_created_time</column>
+		</index>
+		<index name="idx_content_type" type="BTREE">
+			<column>core_type_alias</column>
+		</index>
+		<index name="idx_core_modified_user_id" type="BTREE">
+			<column>core_modified_user_id</column>
+		</index>
+		<index name="idx_core_checked_out_user_id" type="BTREE">
+			<column>core_checked_out_user_id</column>
+		</index>
+		<index name="idx_core_created_user_id" type="BTREE">
+			<column>core_created_user_id</column>
+		</index>
+		<index name="idx_core_type_id" type="BTREE">
+			<column>core_type_id</column>
+		</index>
+	</table>
+	<table name="#__ucm_history" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="version_id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="ucm_item_id" type="int(10) unsigned"/>
+		<column name="ucm_type_id" type="int(10) unsigned"/>
+		<column name="version_note" type="varchar(255)" default=""/>
+		<column name="save_date" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="editor_user_id" type="int(10) unsigned" default="0"/>
+		<column name="character_count" type="int(10) unsigned" default="0"/>
+		<column name="sha1_hash" type="varchar(50)" default=""/>
+		<column name="version_data" type="mediumtext"/>
+		<column name="keep_forever" type="tinyint(4)" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>version_id</column>
+		</index>
+		<index name="idx_ucm_item_id" type="BTREE">
+			<column>ucm_type_id</column>
+			<column>ucm_item_id</column>
+		</index>
+		<index name="idx_save_date" type="BTREE">
+			<column>save_date</column>
+		</index>
+	</table>
+	<table name="#__updates" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci" comment="Available Updates">
+		<column name="update_id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="update_site_id" type="int" null="true" default="0"/>
+		<column name="extension_id" type="int" null="true" default="0"/>
+		<column name="name" type="varchar(100)" null="true" default=""/>
+		<column name="description" type="text"/>
+		<column name="element" type="varchar(100)" null="true" default=""/>
+		<column name="type" type="varchar(20)" null="true" default=""/>
+		<column name="folder" type="varchar(20)" null="true" default=""/>
+		<column name="client_id" type="tinyint(4)" null="true" default="0"/>
+		<column name="version" type="varchar(32)" null="true" default=""/>
+		<column name="data" type="text"/>
+		<column name="detailsurl" type="text"/>
+		<column name="infourl" type="text"/>
+		<column name="extra_query" type="varchar(1000)" null="true" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>update_id</column>
+		</index>
+	</table>
+	<table name="#__update_sites" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci" comment="Update Sites">
+		<column name="update_site_id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="name" type="varchar(100)" null="true" default=""/>
+		<column name="type" type="varchar(20)" null="true" default=""/>
+		<column name="location" type="text"/>
+		<column name="enabled" type="int" null="true" default="0"/>
+		<column name="last_check_timestamp" type="bigint(20)" null="true" default="0"/>
+		<column name="extra_query" type="varchar(1000)" null="true" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>update_site_id</column>
+		</index>
+	</table>
+	<table name="#__update_sites_extensions" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci" comment="Links extensions to update sites">
+		<column name="update_site_id" type="int" default="0"/>
+		<column name="extension_id" type="int" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>update_site_id</column>
+			<column>extension_id</column>
+		</index>
+	</table>
+	<table name="#__usergroups" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="parent_id" type="int(10) unsigned" default="0"/>
+		<column name="lft" type="int" default="0"/>
+		<column name="rgt" type="int" default="0"/>
+		<column name="title" type="varchar(100)" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_usergroup_parent_title_lookup" unique="true" type="BTREE">
+			<column>parent_id</column>
+			<column>title</column>
+		</index>
+		<index name="idx_usergroup_title_lookup" type="BTREE">
+			<column>title</column>
+		</index>
+		<index name="idx_usergroup_adjacency_lookup" type="BTREE">
+			<column>parent_id</column>
+		</index>
+		<index name="idx_usergroup_nested_set_lookup" type="BTREE">
+			<column>lft</column>
+			<column>rgt</column>
+		</index>
+	</table>
+	<table name="#__users" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int" extra="AUTO_INCREMENT"/>
+		<column name="name" type="varchar(400)" default=""/>
+		<column name="username" type="varchar(150)" default=""/>
+		<column name="email" type="varchar(100)" default=""/>
+		<column name="password" type="varchar(100)" default=""/>
+		<column name="block" type="tinyint(4)" default="0"/>
+		<column name="sendEmail" type="tinyint(4)" null="true" default="0"/>
+		<column name="registerDate" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="lastvisitDate" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="activation" type="varchar(100)" default=""/>
+		<column name="params" type="text"/>
+		<column name="lastResetTime" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="resetCount" type="int" default="0"/>
+		<column name="otpKey" type="varchar(1000)" default=""/>
+		<column name="otep" type="varchar(1000)" default=""/>
+		<column name="requireReset" type="tinyint(4)" default="0"/>
+		<column name="authProvider" type="varchar(100)" default=""/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_username" unique="true" type="BTREE">
+			<column>username</column>
+		</index>
+		<index name="idx_name" type="BTREE">
+			<column>name</column>
+		</index>
+		<index name="idx_block" type="BTREE">
+			<column>block</column>
+		</index>
+		<index name="email" type="BTREE">
+			<column>email</column>
+		</index>
+	</table>
+	<table name="#__user_keys" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="varchar(150)"/>
+		<column name="token" type="varchar(255)"/>
+		<column name="series" type="varchar(191)"/>
+		<column name="invalid" type="tinyint(4)"/>
+		<column name="time" type="varchar(200)"/>
+		<column name="uastring" type="varchar(255)"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="series" unique="true" type="BTREE">
+			<column>series</column>
+		</index>
+		<index name="user_id" type="BTREE">
+			<column>user_id</column>
+		</index>
+	</table>
+	<table name="#__user_notes" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="user_id" type="int(10) unsigned" default="0"/>
+		<column name="catid" type="int(10) unsigned" default="0"/>
+		<column name="subject" type="varchar(100)" default=""/>
+		<column name="body" type="text"/>
+		<column name="state" type="tinyint(4)" default="0"/>
+		<column name="checked_out" type="int(10) unsigned" default="0"/>
+		<column name="checked_out_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="created_user_id" type="int(10) unsigned" default="0"/>
+		<column name="created_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="modified_user_id" type="int(10) unsigned"/>
+		<column name="modified_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="review_time" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_up" type="datetime" default="0000-00-00 00:00:00"/>
+		<column name="publish_down" type="datetime" default="0000-00-00 00:00:00"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_user_id" type="BTREE">
+			<column>user_id</column>
+		</index>
+		<index name="idx_category_id" type="BTREE">
+			<column>catid</column>
+		</index>
+	</table>
+	<table name="#__user_profiles" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci" comment="Simple user profile storage table">
+		<column name="user_id" type="int"/>
+		<column name="profile_key" type="varchar(100)"/>
+		<column name="profile_value" type="text"/>
+		<column name="ordering" type="int" default="0"/>
+		<index name="idx_user_id_profile_key" unique="true" type="BTREE">
+			<column>user_id</column>
+			<column>profile_key</column>
+		</index>
+	</table>
+	<table name="#__user_usergroup_map" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="user_id" type="int(10) unsigned" default="0"/>
+		<column name="group_id" type="int(10) unsigned" default="0"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>user_id</column>
+			<column>group_id</column>
+		</index>
+	</table>
+	<table name="#__utf8_conversion" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="converted" type="tinyint(4)" default="0"/>
+	</table>
+	<table name="#__viewlevels" engine="InnoDB" charset="utf8mb4" collation="utf8mb4_unicode_ci">
+		<column name="id" type="int(10) unsigned" extra="AUTO_INCREMENT"/>
+		<column name="title" type="varchar(100)" default=""/>
+		<column name="ordering" type="int" default="0"/>
+		<column name="rules" type="varchar(5120)"/>
+		<index name="PRIMARY" unique="true" type="BTREE">
+			<column>id</column>
+		</index>
+		<index name="idx_assetgroup_title_lookup" unique="true" type="BTREE">
+			<column>title</column>
+		</index>
+	</table>
+</schema>

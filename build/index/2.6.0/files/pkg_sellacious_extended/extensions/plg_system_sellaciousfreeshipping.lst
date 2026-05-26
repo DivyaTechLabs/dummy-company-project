@@ -1,0 +1,7 @@
+plugins/system/sellaciousfreeshipping/sellaciousfreeshipping.php
+plugins/system/sellaciousfreeshipping/language/en-GB/en-GB.plg_system_sellaciousfreeshipping.ini
+plugins/system/sellaciousfreeshipping/language/en-GB/en-GB.plg_system_sellaciousfreeshipping.sys.ini
+plugins/system/sellaciousfreeshipping/forms/shippingrule.xml
+plugins/system/sellaciousfreeshipping/tables/shippingfreerule.php
+plugins/system/sellaciousfreeshipping/schema/structure.xml
+plugins/system/sellaciousfreeshipping/sellaciousfreeshipping.xml

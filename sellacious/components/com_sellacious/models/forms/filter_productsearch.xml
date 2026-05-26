@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="filter">
+		<field
+			name="search"
+			type="text"
+			hint="JSEARCH_FILTER"
+			class="js-stools-search-string inputbox form-control"
+		/>
+		<field
+			name="product_unique_fields"
+			type="uniquefield"
+			default=""
+			multiple="true"
+			from_config="true"
+			onchange="this.form.submit();"
+		/>
+	</fields>
+
+	<fields name="list">
+		<field
+			name="fullordering"
+			type="groupedList"
+			onchange="this.form.submit();"
+			default="listing_start ASC"
+			class="inputbox"
+		>
+			<option value="">JGLOBAL_SORT_BY</option>
+			<group name="ASC" label="COM_SELLACIOUS_SORT_ASCENDING">
+				<option value="product_id ASC">JGRID_HEADING_ID_ASC</option>
+				<option value="product_title ASC">JGLOBAL_TITLE_ASC</option>
+				<option value="seller_company ASC">COM_SELLACIOUS_PRODUCT_HEADING_SELLER_COMPANY_ASC</option>
+				<option value="product_price ASC">COM_SELLACIOUS_PRODUCT_HEADING_SALES_PRICE_ASC</option>
+			</group>
+			<group name="DESC" label="COM_SELLACIOUS_SORT_DESCENDING">
+				<option value="product_id DESC">JGRID_HEADING_ID_DESC</option>
+				<option value="product_title DESC">JGLOBAL_TITLE_DESC</option>
+				<option value="seller_company DESC">COM_SELLACIOUS_PRODUCT_HEADING_SELLER_COMPANY_DESC</option>
+				<option value="product_price DESC">COM_SELLACIOUS_PRODUCT_HEADING_SALES_PRICE_DESC</option>
+			</group>
+		</field>
+		<field
+			name="limit"
+			type="limitbox"
+			class="inputbox input-mini inputbox"
+			default="20"
+			onchange="this.form.submit();"
+		/>
+	</fields>
+</form>

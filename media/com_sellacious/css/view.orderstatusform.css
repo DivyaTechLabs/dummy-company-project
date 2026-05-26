@@ -1,0 +1,80 @@
+.orderstatus-form {
+	border: 1px solid #eeeeee;
+	padding: 14px 21px;
+	margin: 0 10px;
+}
+
+table.status-form-table > * > tr > td, table.status-form-table > * > tr:hover > td {
+	background: #ffffff !important;
+	padding: 3px;
+}
+
+.ajax-success:not(button) {
+	background: #c9ffbc !important;
+	border: 1px solid #008000 !important;
+}
+
+.ajax-failed:not(button) {
+	background: #ffd3c2 !important;
+	border: 1px solid #ff0000 !important;
+}
+
+.status-form-table .order_item_cancellation {
+	color: red;
+}
+
+.orderstatus-form fieldset.checkboxes label.checkbox-inline {
+	width: auto;
+}
+
+.orderstatus-form-product-title {
+	max-width: 120px;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	padding: 0;
+	margin: 0;
+	float: left;
+}
+
+.ctech-col-form-input .select2-container {
+	width: 100%;
+}
+
+.d-none {
+	display: none !important;
+}
+
+.mfr-list {
+	padding: 0 15px;
+}
+
+.status-form-table .form-label .row {
+	margin-left: -7px;
+	margin-right: 0;
+}
+.status-form-table .form-label .row {
+	margin-left: -5px;
+	margin-right: 0;
+}
+
+.status-form-table .oi-status-list ,
+.status-form-table .order-status-list,
+.status-form-table .order-sellers-list {
+	display: block;
+	width: calc(70% + 2px);
+	margin-left: 0;
+}
+
+@media (max-width: 400px) {
+	.status-form-table .oi-status-list,
+	.status-form-table .order-status-list,
+	.status-form-table .order-sellers-list {
+		margin-left: -5px;
+		width: 100%;
+	}
+}
+
+.status-form-field td.input-column .row.input-row {
+	margin-left: -5px;
+}

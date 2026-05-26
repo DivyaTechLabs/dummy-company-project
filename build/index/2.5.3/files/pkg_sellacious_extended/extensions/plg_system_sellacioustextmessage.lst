@@ -1,0 +1,6 @@
+plugins/system/sellacioustextmessage/forms/textmessage.xml
+plugins/system/sellacioustextmessage/language/en-GB/en-GB.plg_system_sellacioustextmessage.ini
+plugins/system/sellacioustextmessage/language/en-GB/en-GB.plg_system_sellacioustextmessage.sys.ini
+plugins/system/sellacioustextmessage/libraries/src/Sellacious/Communication/Message/TextMessage.php
+plugins/system/sellacioustextmessage/sellacioustextmessage.php
+plugins/system/sellacioustextmessage/sellacioustextmessage.xml

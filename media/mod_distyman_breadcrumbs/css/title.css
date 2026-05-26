@@ -1,0 +1,66 @@
+.breadcrumb-container {
+    background: rgba(244, 244, 244, 1);
+    padding: 20px 0 20px 0;
+    text-align: center;
+    justify-content: center;
+}
+
+.breadcrumb-container > .breadcrumb-title,
+.breadcrumb-container > .breadcrumb > .breadcrumb-item > a,
+.breadcrumb-container > .breadcrumb > .breadcrumb-item > span {
+    text-transform: uppercase;
+}
+
+.breadcrumb-container > .breadcrumb > .breadcrumb-item:not(:hover) > a,
+.breadcrumb-container > .breadcrumb > .breadcrumb-item:not(:hover) > span {
+    color: rgba(25, 25, 25, 1);
+}
+
+.breadcrumb-container > .breadcrumb-title {
+    font-size: 50px;
+    font-weight: 500;
+    line-height: 60px;
+    letter-spacing: 3.6px;
+}
+
+.breadcrumb-container > .breadcrumb {
+    background: transparent;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 0;
+}
+
+.breadcrumb-container > .breadcrumb > .breadcrumb-item > a,
+.breadcrumb-container > .breadcrumb > .breadcrumb-item > span {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 3.6px;
+}
+
+.breadcrumb-container > .breadcrumb > .breadcrumb-item.active > a,
+.breadcrumb-container > .breadcrumb > .breadcrumb-item.active > span {
+    color: rgba(25, 25, 25, 0.5);
+}
+
+@media screen and (max-width: 767px) {
+    .breadcrumb-container {
+        padding: 10px 0 10px 0;
+    }
+
+    .breadcrumb-container > .breadcrumb-title {
+        font-size: 14px;
+        line-height: 17px;
+    }
+
+    .breadcrumb-container > .breadcrumb > .breadcrumb-item > a,
+    .breadcrumb-container > .breadcrumb > .breadcrumb-item > span {
+        font-size: 8px;
+        line-height: 1.6px;
+    }
+
+    .breadcrumb-container > .breadcrumb > .breadcrumb-item + .breadcrumb-item::before {
+        font-size: 8px;
+        line-height: 30px;
+    }
+}

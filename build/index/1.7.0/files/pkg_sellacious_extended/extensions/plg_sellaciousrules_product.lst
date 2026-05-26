@@ -1,0 +1,5 @@
+plugins/sellaciousrules/product/forms/product.xml
+plugins/sellaciousrules/product/language/en-GB/en-GB.plg_sellaciousrules_product.ini
+plugins/sellaciousrules/product/language/en-GB/en-GB.plg_sellaciousrules_product.sys.ini
+plugins/sellaciousrules/product/product.php
+plugins/sellaciousrules/product/product.xml

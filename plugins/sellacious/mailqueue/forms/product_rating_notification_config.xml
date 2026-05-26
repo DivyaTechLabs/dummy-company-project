@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="com_sellacious">
+        <fieldset name="com_sellacious_ratings" label="PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_FIELDSET_CONFIG">
+            <field
+                    type="note"
+                    heading="p"
+                    class="alert alert-info"
+                    label="PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_FIELD_MESSAGE"
+            />
+            <field
+                    name="prn_cron"
+                    type="radio"
+                    class="btn-group btn-group-yesno"
+                    label="PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_FIELD_CRON_LABEL"
+                    description="PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_FIELD_CRON_DESC"
+                    default="1"
+            >
+                <option value="1">PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_FIELD_CRON_OPTION_CRON</option>
+                <option value="0">PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_FIELD_CRON_OPTION_PAGE</option>
+            </field>
+            <field
+                    type="note"
+                    heading="p"
+                    class="alert alert-info"
+                    label="PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_FIELD_CRON_KEY_MESSAGE"
+            />
+            <field
+                    name="prn_cron_key"
+                    type="text"
+                    label="PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_FIELD_CRON_KEY_LABEL"
+                    description="PLG_SELLACIOUS_MAILQUEUE_PRODUCT_RATING_NOTIFICATION_FIELD_CRON_KEY_DESC"
+                    default=""
+                    class="inputbox"
+            />
+        </fieldset>
+    </fields>
+</form>

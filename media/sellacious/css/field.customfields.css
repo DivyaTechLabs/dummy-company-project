@@ -1,0 +1,77 @@
+.category-fields-wrapper {
+    width: 100%;
+    margin-top: 5px;
+}
+.category-fields-wrapper .row {
+    margin-left: -6px;
+}
+.field-header-row,
+.category-field-row {
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+.field-row-col {
+    width: 100%;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.category-field-header .field-header-row {
+    font-weight: bold;
+}
+.category-fields-wrapper .row.category-field-row {
+    padding: 5px;
+    margin-left: -13px;
+    transition: all 100ms ease-out;
+}
+.category-fields-wrapper .row.category-field-row.newly-added {
+    background: #d0ecc1;
+}
+.sff-custom-fields-container .vs__search::placeholder {
+    opacity: 0.5;
+}
+.category-field-row a.category-field-remove {
+    margin-top: 5px;
+    float: left;
+}
+.sff-custom-fields-container .sff-custom-fields-dropdown .sff-suggest-field {
+    width: 300px;
+    margin-right: 10px;
+}
+.sff-custom-fields-container .category-fields-wrapper .field-scope-select {
+    float: left;
+    width: 76%;
+    margin-right: 8px;
+}
+.sff-custom-fields-container .category-fields-wrapper .drag-icon {
+    float: left;
+    width: 20px;
+    text-align: center;
+    padding-right: 5px;
+    margin-top: 5px;
+    cursor: all-scroll;
+}
+.sff-custom-fields-container .category-fields-wrapper .global-field .drag-icon {
+    cursor: not-allowed;
+}
+.sff-custom-fields-container .sff-custom-fields-dropdown .btn-inherited-fields {
+    border: 1px solid #3e6f8a;
+    color: #646c9a;
+    background: none;
+}
+.sff-custom-fields-container .category-fields-wrapper .category-field-name .field-name-input {
+    width: 90%;
+}
+.sff-custom-fields-container .category-fields-wrapper .field-scope-select input.invalid {
+    border: none;
+}
+.sff-custom-fields-container .category-fields-wrapper .field-scope-select.invalid .vs__dropdown-toggle {
+    border-color: #ff0000;
+}
+.category-field-filterable-na {
+    padding-top:6px;
+}
+.vs__selected-options {
+    overflow: hidden;
+    flex-wrap: nowrap;
+}

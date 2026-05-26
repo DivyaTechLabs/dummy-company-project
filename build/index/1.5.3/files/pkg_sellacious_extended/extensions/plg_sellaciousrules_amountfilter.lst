@@ -1,0 +1,5 @@
+plugins/sellaciousrules/amountfilter/forms/amountfilter.xml
+plugins/sellaciousrules/amountfilter/language/en-GB/en-GB.plg_sellaciousrules_amountfilter.ini
+plugins/sellaciousrules/amountfilter/language/en-GB/en-GB.plg_sellaciousrules_amountfilter.sys.ini
+plugins/sellaciousrules/amountfilter/amountfilter.php
+plugins/sellaciousrules/amountfilter/amountfilter.xml

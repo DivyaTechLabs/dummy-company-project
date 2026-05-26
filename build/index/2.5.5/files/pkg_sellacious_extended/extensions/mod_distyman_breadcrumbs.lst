@@ -1,0 +1,9 @@
+modules/mod_distyman_breadcrumbs/mod_distyman_breadcrumbs.php
+modules/mod_distyman_breadcrumbs/tmpl/default.php
+modules/mod_distyman_breadcrumbs/tmpl/title.php
+modules/mod_distyman_breadcrumbs/language/en-GB/en-GB.mod_distyman_breadcrumbs.ini
+modules/mod_distyman_breadcrumbs/language/en-GB/en-GB.mod_distyman_breadcrumbs.sys.ini
+modules/mod_distyman_breadcrumbs/helper.php
+modules/mod_distyman_breadcrumbs/observer.php
+media/mod_distyman_breadcrumbs/css/title.css
+modules/mod_distyman_breadcrumbs/mod_distyman_breadcrumbs.xml

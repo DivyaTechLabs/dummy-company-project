@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="params" label="COM_SELLACIOUS_FIELDSET_ADDITIONAL">
+			<field
+				type="sellacious.subform"
+				name="shipper_names"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHIPPER_NAMES_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHIPPER_NAMES_DESC"
+				layout="com_sellacious.fields.list_options.repeatable-table"
+				buttons="add,remove"
+				multiple="true"
+				required="true"
+			>
+				<form hidden="true" name="shipper_names" repeat="true">
+					<field
+						name="shipper_name"
+						type="text"
+						label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHIPPER_FIELD_NAME"
+						required="true"
+					/>
+					<field
+						name="shipper_type"
+						type="text"
+						label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHIPPER_FIELD_TYPE"
+						required="true"
+					/>
+				</form>
+			</field>
+			<field
+				name="sortable"
+				type="radioswitch"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_SORTABLE_LABEL"
+				default="1"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_SORTABLE_DESC"
+			>
+				<option value="1">JYES</option>
+				<option value="0">JNo</option>
+			</field>
+			<field
+				name="default"
+				type="text"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DEFAULT_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DEFAULT_DESC"
+				class="inputbox"
+			/>
+			<field
+				type="hidden"
+				name="validate"
+				default="shipper"
+				readonly="true"
+			/>
+		</fieldset>
+	</fields>
+</form>

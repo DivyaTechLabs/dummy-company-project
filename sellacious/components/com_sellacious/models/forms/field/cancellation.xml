@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="params" label="COM_SELLACIOUS_FIELDSET_ADDITIONAL">
+			<field
+				name="seller_uid"
+				type="userautocomplete"
+				label="COM_SELLACIOUS_FIELD_ADDITIONAL_SELLER_LABEL"
+				description="COM_SELLACIOUS_FIELD_ADDITIONAL_SELLER_DESC"
+				ajax_url="index.php?option=com_sellacious&amp;task=user.autoComplete&amp;format=json"
+				info_url="index.php?option=com_sellacious&amp;task=user.getInfoAjax&amp;format=json"
+				group="seller"
+				class="w100p"
+				limit="20"
+				hint="COM_SELLACIOUS_FIELD_ADDITIONAL_OPTION_SELECT_SELLER"
+				default="0"
+			>
+				<option value="0" class="red">COM_SELLACIOUS_FIELD_SELLER_OPTION_SITE_WIDE</option>
+			</field>
+			<field
+				name="rma_show_after_filled_by_approver"
+				type="radioswitch"
+				label="COM_SELLACIOUS_FIELD_ADDITIONAL_RMA_SHOW_AFTER_FILLED_BY_APPROVER_LABEL"
+				description="COM_SELLACIOUS_FIELD_ADDITIONAL_RMA_SHOW_AFTER_FILLED_BY_APPROVER_DESC"
+				default="0"
+			/>
+		</fieldset>
+	</fields>
+</form>

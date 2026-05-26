@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="filter">
+		<field
+			name="search"
+			type="text"
+			label="COM_SELLACIOUS_SEARCH_IN_CATEGORIES"
+			hint="JSEARCH_FILTER"
+			class="js-stools-search-string inputbox form-control"
+		/>
+		<field
+			name="indexability"
+			type="list"
+			label="COM_DISTYMAN_SEO_URLS_FILTER_SELECT_INDEXABILITY"
+			filter=""
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_INDEXABILITY</option>
+			<option value="0">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_INDEXABILITY_INDEXABLE</option>
+			<option value="1">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_INDEXABILITY_NONINDEXABLE</option>
+		</field>
+		<field
+			name="canonical"
+			type="list"
+			label="COM_DISTYMAN_SEO_URLS_FILTER_SELECT_CANONICAL"
+			filter=""
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_CANONICAL</option>
+			<option value="0">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_CANONICAL_OPTION_SELF_CANONICAL</option>
+			<option value="1">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_CANONICAL_OPTION_NON_SELF_CANONICAL</option>
+		</field>
+		<field
+			name="paginated"
+			type="list"
+			label="COM_DISTYMAN_SEO_URLS_FILTER_SELECT_PAGINATED"
+			filter=""
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_PAGINATED</option>
+			<option value="1">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_PAGINATED_OPTION_PAGINATED</option>
+			<option value="0">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_PAGINATED_OPTION_NOT_PAGINATED</option>
+		</field>
+		<field
+			name="expired"
+			type="list"
+			label="COM_DISTYMAN_SEO_URLS_FILTER_SELECT_EXPIRED"
+			onchange="this.form.submit();"
+			class="inputbox"
+			default="0"
+		>
+			<option value="2">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_EXPIRED</option>
+			<option value="1">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_EXPIRED_OPTION_EXPIRED</option>
+			<option value="0">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_EXPIRED_OPTION_NOT_EXPIRED</option>
+		</field>
+		<field
+			name="context"
+			type="distymanseo.contexts"
+			label="COM_DISTYMAN_SEO_URLS_FILTER_SELECT_PAGE_TYPE"
+			filter=""
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_PAGE_TYPE</option>
+		</field>
+		<field
+			name="is_home"
+			type="list"
+			label="COM_DISTYMAN_SEO_URLS_FILTER_SELECT_IS_HOME"
+			filter=""
+			onchange="this.form.submit();"
+			class="inputbox"
+		>
+			<option value="">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_IS_HOME</option>
+			<option value="1">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_IS_HOME_OPTION_HOME</option>
+		</field>
+		<field
+			name="sitemap"
+			type="distymanseo.sitemapfiles"
+			label="COM_DISTYMAN_SEO_URLS_FILTER_SELECT_SITEMAP_FILE"
+			filter=""
+			onchange="this.form.submit();"
+			class="inputbox"
+			default="all"
+		>
+			<option value="all">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_SITEMAP_FILE</option>
+			<option value="0">COM_DISTYMAN_SEO_URLS_FILTER_SELECT_SITEMAP_FILE_OPTION</option>
+		</field>
+	</fields>
+	<fields name="list">
+		<field
+			name="fullordering"
+			type="groupedList"
+			label="JGLOBAL_SORT_BY"
+			description="JGLOBAL_SORT_BY"
+			onchange="this.form.submit();"
+			default="record_id ASC"
+		>
+			<option value="">JGLOBAL_SORT_BY</option>
+			<group name="ASC" label="COM_SELLACIOUS_SORT_ASCENDING">
+				<option value="noindex ASC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_NOINDEX_ASC</option>
+				<option value="canonical ASC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_CANONICAL_ASC</option>
+				<option value="paginated ASC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_PAGINATED_ASC</option>
+				<option value="updated_at ASC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_UPDATED_AT_ASC</option>
+				<option value="created_at ASC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_CREATED_AT_ASC</option>
+				<option value="expired ASC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_EXPIRED_ASC</option>
+				<option value="expired_at ASC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_EXPIRED_AT_ASC</option>
+			</group>
+			<group name="DESC" label="COM_SELLACIOUS_SORT_DESCENDING">
+				<option value="noindex DESC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_NOINDEX_DESC</option>
+				<option value="canonical DESC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_CANONICAL_DESC</option>
+				<option value="paginated DESC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_PAGINATED_DESC</option>
+				<option value="updated_at DESC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_UPDATED_AT_DESC</option>
+				<option value="created_at DESC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_CREATED_AT_DESC</option>
+				<option value="expired DESC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_EXPIRED_DESC</option>
+				<option value="expired_at DESC">COM_DISTYMAN_SEO_URLS_FILTER_ORDERING_OPTION_EXPIRED_AT_DESC</option>
+			</group>
+		</field>
+		<field
+			name="limit"
+			type="limitbox"
+			label="JGLOBAL_LIMIT"
+			description="JGLOBAL_LIMIT"
+			class="input-mini"
+			default="25"
+			onchange="this.form.submit();"
+		/>
+	</fields>
+</form>

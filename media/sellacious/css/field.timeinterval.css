@@ -1,0 +1,22 @@
+.timeinterval-wrapper .v-select {
+	margin-left: 80px;
+	width: 120px;
+}
+
+.timeinterval-wrapper .v-select .vs__dropdown-toggle {
+	padding-bottom: 1px;
+	border-radius: 0 2px 2px 0;
+	background: #ffffff;
+	border: 1px solid #e2e5ec;
+}
+
+.timeinterval-wrapper .v-select .vs__dropdown-toggle .vs__clear,
+.timeinterval-wrapper .v-select .vs__dropdown-toggle .vs__open-indicator {
+	transform: scale(0.75);
+}
+
+/* Below is a hack to avoid showing selected value and clear/chevron icon */
+.timeinterval-wrapper .v-select .vs__clear {
+	display: none;
+}
+

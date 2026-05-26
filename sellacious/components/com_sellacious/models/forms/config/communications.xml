@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="com_sellacious">
+		<fieldset name="communication" label="COM_SELLACIOUS_CONFIG_FIELDSET_COMMUNICATIONS_LABEL">
+			<field
+				name="smtp_fallback_credentials_url"
+				type="text"
+				label="COM_SELLACIOUS_CONFIG_FIELD_COMMUNICATIONS_SMTP_CRED_URL_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_COMMUNICATIONS_SMTP_CRED_URL_DESC"
+				class="inputbox medium-input"
+			/>
+		</fieldset>
+	</fields>
+</form>

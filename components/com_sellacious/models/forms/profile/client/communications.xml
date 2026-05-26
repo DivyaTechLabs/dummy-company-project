@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="client">
+		<fieldset name="communications" label="COM_SELLACIOUS_PROFILE_FIELDSET_COMMUNICATIONS">
+			<fields name="params">
+				<field
+					name="team_emails"
+					type="sellacious.emails"
+					label="COM_SELLACIOUS_PROFILE_FIELD_TEAM_EMAILS_LABEL"
+					description="COM_SELLACIOUS_PROFILE_FIELD_TEAM_EMAILS_DESC"
+					class="inputbox medium-input"
+				/>
+			</fields>
+		</fieldset>
+	</fields>
+</form>

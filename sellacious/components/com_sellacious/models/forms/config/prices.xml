@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="com_sellacious">
+		<fieldset name="com_sellacious_price" label="COM_SELLACIOUS_CONFIG_FIELDSET_PRICE_LABEL">
+			<field
+				name="product_price_display_pages"
+				type="checkboxes"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_PRICE_DISPLAY_PAGES_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_PRICE_DISPLAY_PAGES_DESC"
+			>
+				<option value="categories">COM_SELLACIOUS_CONFIG_FIELD_PAGE_CHOICE_CATEGORIES</option>
+				<option value="products">COM_SELLACIOUS_CONFIG_FIELD_PAGE_CHOICE_PRODUCTS</option>
+				<option value="product">COM_SELLACIOUS_CONFIG_FIELD_PAGE_CHOICE_PRODUCT</option>
+				<option value="product_modal">COM_SELLACIOUS_CONFIG_FIELD_PAGE_CHOICE_PRODUCT_MODAL</option>
+			</field>
+			<field
+				name="pricing_types"
+				type="priceType"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRICING_TYPE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRICING_TYPE_DESC"
+				multiple="true"
+				vertical="true"
+				buttons="no"
+				use_global="false"
+			/>
+			<field
+				name="product_price_display"
+				type="list"
+				default="2"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_PRICE_DISPLAY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_PRICE_DISPLAY_DESC"
+				showon="com_sellacious.pricing_types:basic[OR]com_sellacious.pricing_types:dynamic"
+			>
+				<option value="1">COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_PRICE_DISPLAY_CHOICE_PRICE_ONLY</option>
+				<option value="2">COM_SELLACIOUS_CONFIG_FIELD_PRODUCT_PRICE_DISPLAY_CHOICE_WITH_LIST_PRICE</option>
+			</field>
+			<field
+				type="fieldgroup"
+				name="prices_fieldgroup_dynamic"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_PRICES_SUBSET_DYNAMIC_LABEL"
+				showon="com_sellacious.pricing_types:dynamic"
+			/>
+			<field
+				name="dynamic_prices_display_type"
+				type="list"
+				default="1"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_DISPLAY_TYPE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_DISPLAY_TYPE_DESC"
+				showon="com_sellacious.pricing_types:dynamic"
+			>
+				<option value="1">COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_DISPLAY_TYPE_CHOICE_SHOW_QTY_RANGES</option>
+				<option value="2">COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_DISPLAY_TYPE_CHOICE_MIN_QTY_ONLY</option>
+				<option value="3">COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_DISPLAY_TYPE_CHOICE_MAX_QTY_ONLY</option>
+			</field>
+			<field
+				name="dynamic_prices_sort_qty_min"
+				type="radioswitch"
+				default="0"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_SORT_QTY_MIN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_SORT_QTY_MIN_DESC"
+				showon="com_sellacious.pricing_types:dynamic"
+			/>
+			<field
+				name="dynamic_prices_hide_fallback"
+				type="radioswitch"
+				default="0"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_HIDE_FALLBACK_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_HIDE_FALLBACK_DESC"
+				showon="com_sellacious.pricing_types:dynamic"
+			/>
+			<field
+				name="dynamic_prices_use_qty_min"
+				type="radioswitch"
+				default="0"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_USE_QTY_MIN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_USE_QTY_MIN_DESC"
+				showon="com_sellacious.pricing_types:dynamic"
+			/>
+			<field
+				name="dynamic_prices_bulk_pricing_label"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_BULK_PRICING_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_BULK_PRICING_DESC"
+				type="text"
+				default=""
+				class="inputbox medium-input"
+			/>
+			<field
+				name="dynamic_prices_show_login_alert"
+				type="radioswitch"
+				default="1"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_SHOW_LOGIN_ALERT_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DYNAMIC_PRICES_SHOW_LOGIN_ALERT_DESC"
+				showon="com_sellacious.pricing_types:dynamic"
+			/>
+			<field
+				name="hide_public_price_from_user"
+				type="radioswitch"
+				default="1"
+				label="COM_SELLACIOUS_CONFIG_FIELD_HIDE_PUBLIC_PRICE_FROM_USER_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_HIDE_PUBLIC_PRICE_FROM_USER_DESC"
+				showon="com_sellacious.pricing_types:dynamic"
+			/>
+		</fieldset>
+	</fields>
+</form>

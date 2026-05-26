@@ -1,0 +1,87 @@
+<?php
+/**
+ * @version     2.6.2
+ * @package     sellacious
+ *
+ * @copyright   Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.
+ * @license     GNU General Public License version 2 or later; see LICENSE.txt
+ * @author      Aditya Chakraborty <hello@codeacious.tech> - https://www.codeacious.tech
+ */
+// no direct access
+defined('_JEXEC') or die;
+
+/**
+ * Shop rule class Table class
+ *
+ * @since   1.7.1
+ */
+class SellaciousTableShopRuleClass extends SellaciousTable
+{
+	/**
+	 * Constructor
+	 *
+	 * @param   JDatabaseDriver  $db  A database connector object
+	 *
+	 * @since   1.7.1
+	 */
+	public function __construct(&$db)
+	{
+		parent::__construct('#__sellacious_shoprule_class', 'id', $db);
+	}
+
+	/**
+	 * Asset that the nested set data is valid.
+	 *
+	 * @return  boolean  True if the instance is sane and able to be stored in the database.
+	 *
+	 * @link    http://docs.joomla.org/JTable/check
+	 *
+	 * @since   1.2.0
+	 *
+	 * @throws  Exception
+	 * @throws  RuntimeException on database error.
+	 * @throws  UnexpectedValueException
+	 */
+	public function check()
+	{
+		$name = $this->get('title');
+
+		list($name, $alias) = $this->findGroup($name);
+
+		$this->set('title', $name);
+		$this->set('alias', $alias);
+
+		return parent::check();
+	}
+
+	/**
+	 * Find an existing group that matches the given group name ignoring any variations of same names
+	 *
+	 * @param   string  $name  The name to lookup
+	 *
+	 * @return  string[]  An array containing the group title and alias
+	 *
+	 * @since   1.7.1
+	 */
+	public function findGroup($name)
+	{
+		$alias = JFilterOutput::stringURLSafe($name);
+
+		if (trim(str_replace('-', '', $alias)) == '')
+		{
+			$alias = base64_encode(strtolower($name));
+		}
+
+		$table = self::getInstance($this->getName());
+		$k     = $this->_tbl_key;
+
+		// If this alias is already defined, use associated title itself, ignore current
+		if ($table->load(array('alias' => $alias)) && ($table->$k != $this->$k || $this->$k == 0))
+		{
+			$name  = $table->get('title');
+			$alias = $table->get('alias');
+		}
+
+		return array($name, $alias);
+	}
+}

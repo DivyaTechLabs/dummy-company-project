@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="seller">
+		<fieldset name="timings_pickup" label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELDSET_CONFIG_PICKUP">
+			<fields name="params">
+				<field
+					name="pickup_slot_settings"
+					type="fieldgroup"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELDGROUP_PICKUP_SLOT_SETTINGS_LABEL"
+					description=""
+				/>
+				<field
+					name="pickup_slot_window"
+					type="timecombo"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_PICKUP_SLOT_WINDOW_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_PICKUP_SLOT_WINDOW_DESC"
+					class="inputbox tiny-input"
+				>
+					<option value="minutes">minutes</option>
+					<option value="hours">hours</option>
+				</field>
+
+				<field
+					name="pickup_slot_pad"
+					type="timecombo"
+					label="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_PICKUP_SLOT_PAD_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSDELIVERY_FIELD_TIMINGS_PICKUP_SLOT_PAD_DESC"
+					class="inputbox tiny-input"
+				>
+					<option value="minutes">minutes</option>
+					<option value="hours">hours</option>
+				</field>
+			</fields>
+		</fieldset>
+	</fields>
+</form>

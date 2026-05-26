@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<access component="com_sellaciousdelivery">
+	<section name="component">
+		<actions name="order" title="COM_SELLACIOUSDELIVERY_ACTIONS">
+			<action name="order.list" title="COM_SELLACIOUSDELIVERY_ACTION_ORDER_LIST_LABEL" description="COM_SELLACIOUSDELIVERY_ACTION_ORDER_LIST_DESC"/>
+			<action name="order.list.own" title="COM_SELLACIOUSDELIVERY_ACTION_ORDER_LIST_OWN_LABEL" description="COM_SELLACIOUSDELIVERY_ACTION_ORDER_LIST_OWN_DESC"/>
+		</actions>
+	</section>
+</access>

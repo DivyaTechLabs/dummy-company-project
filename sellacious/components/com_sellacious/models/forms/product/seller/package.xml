@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="seller" label="COM_SELLACIOUS_PRODUCT_FIELDSET_SELLER">
+		<fields name="seller">
+			<field
+				name="listing_type"
+				type="ListingType"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_LISTING_TYPE_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_LISTING_TYPE_DESC"
+				required="true"
+			/>
+			<field
+				name="item_condition"
+				type="ListingType"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_ITEM_CONDITION_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_ITEM_CONDITION_DESC"
+				context="item_condition"
+			/>
+			<field
+				name="whats_in_box"
+				type="textarea"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_WHATS_IN_BOX_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_WHATS_IN_BOX_SELLER_DESC"
+				class="textarea medium-input"
+				filter="string"
+				rows="5"
+			/>
+		</fields>
+	</fieldset>
+</form>

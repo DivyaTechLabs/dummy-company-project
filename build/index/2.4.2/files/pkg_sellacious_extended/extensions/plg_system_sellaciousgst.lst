@@ -1,0 +1,12 @@
+plugins/system/sellaciousgst/sellaciousgst.php
+plugins/system/sellaciousgst/language/en-GB/en-GB.plg_system_sellaciousgst.ini
+plugins/system/sellaciousgst/language/en-GB/en-GB.plg_system_sellaciousgst.sys.ini
+plugins/system/sellaciousgst/forms/buyer.xml
+plugins/system/sellaciousgst/forms/product.xml
+plugins/system/sellaciousgst/forms/seller.xml
+plugins/system/sellaciousgst/forms/template.xml
+plugins/system/sellaciousgst/tables/productgst.php
+plugins/system/sellaciousgst/tables/sellergst.php
+plugins/system/sellaciousgst/sql/plg_system_sellaciousgst.install.mysqli.sql
+plugins/system/sellaciousgst/sql/plg_system_sellaciousgst.uninstall.mysqli.sql
+plugins/system/sellaciousgst/sellaciousgst.xml

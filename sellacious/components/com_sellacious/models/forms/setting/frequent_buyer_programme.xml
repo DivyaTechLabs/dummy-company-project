@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset
+		name="view_fbp_general"
+		label="COM_SELLACIOUS_SETTING_FIELDSET_VIEW_FREQUENT_BUYER_PROGRAMME_GENERAL_LABEL">
+		<field
+			name="fbp_drawer_link"
+			type="Note"
+			heading="h4"
+			label="COM_SELLACIOUS_CONFIG_FIELD_FBP_DRAWER_LINK_LABEL"
+			description="COM_SELLACIOUS_CONFIG_FIELD_FBP_DRAWER_LINK_DESC"
+			class=""
+		/>
+		<field
+			name="fbp_drawer_heading"
+			type="text"
+			label="COM_SELLACIOUS_CONFIG_FIELD_FBP_DRAWER_HEADING_LABEL"
+			description="COM_SELLACIOUS_CONFIG_FIELD_FBP_DRAWER_HEADING_DESC"
+			default="Frequent buyer Programme"
+			filter="string"
+			class="inputbox"
+		/>
+		<field
+			name="fbp_drawer_subheading"
+			type="text"
+			label="COM_SELLACIOUS_CONFIG_FIELD_FBP_DRAWER_SUBHEADING_LABEL"
+			description="COM_SELLACIOUS_CONFIG_FIELD_FBP_DRAWER_SUBHEADING_DESC"
+			default=""
+			filter="string"
+			class="inputbox"
+		/>
+		<field
+			name="fbp_fields"
+			type="addressfields"
+			label="COM_SELLACIOUS_CONFIG_FIELD_FBP_FIELDS_LABEL"
+			description="COM_SELLACIOUS_CONFIG_FIELD_FBP_FIELDS_DESC"
+			disable_rename="true"
+			disable_drag="true"
+		>
+			<option show="2" name="company_name" type="text" context="company_name" label="COM_SELLACIOUS_FBP_FIELD_COMPANY_NAME_LABEL" class="address-company_name"/>
+			<option show="2" name="name" type="text" context="name" label="COM_SELLACIOUS_FBP_FIELD_NAME_LABEL" class="address-name"/>
+			<option show="2" name="email" type="text" context="email" label="COM_SELLACIOUS_FBP_FIELD_EMAIL_LABEL" class="address-email"/>
+			<option show="2" name="phone" type="text" context="phone" label="COM_SELLACIOUS_FBP_FIELD_PHONE_LABEL" class="address-phone"/>
+			<option show="1" name="address" type="text" context="address" label="COM_SELLACIOUS_FBP_FIELD_ADDRESS_LABEL" class="address-address"/>
+			<option show="1" name="city" type="text" context="location" label="COM_SELLACIOUS_FBP_FIELD_CITY_LABEL" class="address-city"/>
+			<option show="1" name="state_loc" type="text" context="location" label="COM_SELLACIOUS_FBP_FIELD_STATE_LOC_LABEL" class="address-state_loc"/>
+			<option show="1" name="zip" type="text" context="zip" label="COM_SELLACIOUS_FBP_FIELD_ZIP_LABEL" class="address-zip"/>
+			<option show="1" name="terms" type="text" context="terms" label="COM_SELLACIOUS_FBP_FIELD_TERMS_LABEL" class="address-terms"/>
+		</field>
+		<field
+			name="fbp_terms_title"
+			type="text"
+			label="COM_SELLACIOUS_CONFIG_FIELD_FBP_TERMS_TITLE_LABEL"
+			description="COM_SELLACIOUS_CONFIG_FIELD_FBP_TERMS_TITLE_DESC"
+			default="I've read and I agree to the Terms &amp; conditions."
+			filter="string"
+			class="inputbox"
+		/>
+		<field
+			name="fbp_terms_description"
+			type="editor"
+			label="COM_SELLACIOUS_CONFIG_FIELD_FBP_TERMS_DESCRIPTION_LABEL"
+			description="COM_SELLACIOUS_CONFIG_FIELD_FBP_TERMS_DESCRIPTION_DESC"
+			class="textarea w75p"
+			filter="raw"
+			height="250"
+		/>
+	</fieldset>
+</form>

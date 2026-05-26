@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="com_sellacious">
+		<fieldset name="com_sellacious_testmode"
+		          label="COM_SELLACIOUS_CONFIG_FIELDSET_TEST_MODE_LABEL">
+			<field
+				name="test_mode_admins"
+				type="sellacious.emails"
+				label="COM_SELLACIOUS_CONFIG_FIELD_TEST_MODE_ADMINS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_TEST_MODE_ADMINS_DESC"
+				class="inputbox medium-input"
+			/>
+		</fieldset>
+	</fields>
+</form>

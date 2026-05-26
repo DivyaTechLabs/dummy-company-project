@@ -1,0 +1,15 @@
+plugins/system/sellaciousreportscart/sellaciousreportscart.php
+plugins/system/sellaciousreportscart/language/en-GB/en-GB.plg_system_sellaciousreportscart.ini
+plugins/system/sellaciousreportscart/language/en-GB/en-GB.plg_system_sellaciousreportscart.sys.ini
+plugins/system/sellaciousreportscart/libraries/Sellacious/Report/CartReport.php
+plugins/system/sellaciousreportscart/libraries/Sellacious/Report/SellerReport.php
+plugins/system/sellaciousreportscart/manifests/cart-report.xml
+plugins/system/sellaciousreportscart/manifests/report.xsd
+plugins/system/sellaciousreportscart/manifests/seller-report.xml
+plugins/system/sellaciousreportscart/forms/filters_cart.xml
+plugins/system/sellaciousreportscart/forms/filters_seller.xml
+plugins/system/sellaciousreportscart/forms/reportfilters_cart.xml
+plugins/system/sellaciousreportscart/forms/reportfilters_seller.xml
+plugins/system/sellaciousreportscart/tmpl/summary_cart.php
+plugins/system/sellaciousreportscart/tmpl/summary_seller.php
+plugins/system/sellaciousreportscart/sellaciousreportscart.xml

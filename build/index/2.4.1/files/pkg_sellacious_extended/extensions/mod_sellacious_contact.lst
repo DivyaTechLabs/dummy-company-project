@@ -1,0 +1,6 @@
+modules/mod_sellacious_contact/mod_sellacious_contact.php
+modules/mod_sellacious_contact/language/en-GB/en-GB.mod_sellacious_contact.ini
+modules/mod_sellacious_contact/language/en-GB/en-GB.mod_sellacious_contact.sys.ini
+modules/mod_sellacious_contact/tmpl/default.php
+media/mod_sellacious_contact/css/style.css
+modules/mod_sellacious_contact/mod_sellacious_contact.xml

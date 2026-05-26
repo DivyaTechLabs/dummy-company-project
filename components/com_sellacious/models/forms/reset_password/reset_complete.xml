@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="default" label="COM_SELLACIOUS_USERS_RESET_COMPLETE_LABEL">
+		<field
+			name="password1"
+			type="password"
+			label="COM_SELLACIOUS_USERS_FIELD_RESET_PASSWORD1_LABEL"
+			description="COM_SELLACIOUS_USERS_FIELD_RESET_PASSWORD1_DESC"
+			autocomplete="off"
+			class="validate-password"
+			field="password2"
+			filter="raw"
+			message="COM_SELLACIOUS_USERS_FIELD_RESET_PASSWORD1_MESSAGE"
+			required="true"
+			size="30"
+			validate="regex"
+			regex="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$"
+			toggle_password="true"
+		/>
+		<field
+			name="password2"
+			type="password"
+			label="COM_SELLACIOUS_USERS_FIELD_RESET_PASSWORD2_LABEL"
+			description="COM_SELLACIOUS_USERS_FIELD_RESET_PASSWORD2_DESC"
+			message="COM_SELLACIOUS_USERS_FIELD_RESET_PASSWORD2_MESSAGE"
+			autocomplete="off"
+			filter="raw"
+			required="true"
+			size="30"
+			validate="equals"
+			field="password1"
+			toggle_password="true"
+		/>
+	</fieldset>
+	<fieldset name="captcha">
+		<field
+			name="captcha"
+			type="captcha"
+			label="COM_SELLACIOUS_CAPTCHA_LABEL"
+			description="COM_SELLACIOUS_CAPTCHA_DESC"
+			validate="sellaciouscaptcha"
+			hiddenLabel="true"
+		/>
+	</fieldset>
+</form>

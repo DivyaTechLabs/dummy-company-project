@@ -1,0 +1,183 @@
+[dir] .order-items .order-item .item-image span {
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+.order-items .order-item .item-image span {
+    height: 100%;
+    width: 100%;
+    display: block;
+}
+.order-items .order-item .item-image {
+    width: 100px;
+    vertical-align: middle;
+    height: 50px;
+    overflow: hidden;
+    position: relative;
+    margin-right: 5px;
+}
+[dir] .order-items .order-item .item-image {
+    background: #fff;
+    border: 3px solid #fff;
+    text-align: center;
+}
+[dir=ltr] .order-items .order-item .item-image {
+    float: left;
+}
+[dir] .order-items .order-item {
+    border: 1px solid #e8e8e8;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+.order-items .order-item {
+    font-size: 14px;
+}
+.order-items .order-item .item-title {
+    color: #222222;
+    text-decoration: none;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 150px;
+}
+.order-items .order-item .item-price {
+    font-weight: 500;
+    letter-spacing: 1px;
+    line-height: 15px;
+    height: 24px;
+    display: table;
+    width: 100%;
+}
+[dir=ltr] .order-items .order-item .item-price {
+    float: left;
+    margin: 0 3px 0 0;
+}
+.order-items .order-item .item-price .price-value{
+    color: inherit;
+}
+.order-items .order-item .order-status-date, .order-items .order-item .order-status {
+    font-weight: 500;
+    font-size: 13px;
+}
+.order-items .order-item a.order-status {
+    line-height: 15px;
+    height: 24px;
+    display: table;
+}
+.order-items .order-item a.order-status {
+    color: inherit;
+}
+.order-items .order-item a.order-status i {
+    margin-top: 3px;
+    margin-right: 3px;
+}
+.order-items .order-item .order-status-date {
+    cursor: pointer;
+}
+.ctech-wrapper .ctech-col-md-3.status-column, .ctech-wrapper .ctech-col-md-2.price-column {
+    padding-left: 0;
+}
+.btn-return-order {
+    margin-right: 5px;
+}
+.ctech-wrapper .ctech-btn-sm.more-info {
+    font-size: 13px;
+    margin-bottom: 8px;
+    vertical-align: unset;
+}
+.item-more-info, .order-items .order-item .item-price.item-more-info {
+    display: none;
+}
+
+.order-item-info.show-more .item-more-info, .order-items .order-item .order-item-info.show-more .item-price.item-more-info {
+    display: unset;
+}
+
+.order-item-info.show-more .hide-on-more {
+    display: none;
+}
+
+.shoprule-info tr:nth-child(2) td {
+    border-top: 1px solid #e8e8e8;
+}
+[dir] .shoprule-info td {
+    padding: 3px;
+}
+.ctech-wrapper .ctech-btn-outline-light.btn-return-messages, .ctech-wrapper .ctech-btn-outline-light.btn-exchange-messages, .ctech-wrapper .ctech-btn-outline-light.btn-cancellation-messages {
+    color: #212529 !important;
+    font-size: 18px;
+}
+
+#order_requests .ctech-modal .ctech-modal-header .ctech-modal-title {
+    text-transform: none;
+}
+
+#order_requests .ctech-modal .ctech-modal-body table tr td ul {
+    margin: 0;
+}
+
+.message-count {
+    font-size: 11px;
+    line-height: 10px;
+    width: 19px;
+    height: 17px;
+    text-align: center;
+    position: absolute;
+    top: -10px;
+}
+
+.btn-return-messages, .btn-exchange-messages {
+    position: relative;
+}
+
+.tooltip-alt {
+    z-index: 10000 !important;
+}
+.order-items .sortingbar {
+    margin-bottom: 10px;
+}
+.ctech-wrapper .ctech-btn-sm.request-details {
+    font-size: 18px;
+}
+.exchange-order {
+    margin: 5px 0;
+}
+.filter_request_status.nav-tabs > .active > a {
+    font-weight: bold;
+}
+.filter_request_status.nav-tabs > .active > a, .filter_request_status.nav-tabs > .active > a:hover, .nav-tabs > .active > a:focus {
+    color: #555;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-bottom-color: transparent;
+}
+.refund-tooltip .ctech-tooltip-inner {
+    background-color: #fff;
+    color: inherit;
+    max-width: unset;
+}
+.ctech-tooltip.refund-tooltip.ctech-show {
+    color: inherit;
+    opacity: 1;
+    background: #fff;
+    box-shadow: 0 6px 12px rgba(0,0,0,.175);
+    font-size: 13px;
+}
+.ctech-wrapper.refund-tooltip .ctech-table th, .ctech-wrapper.refund-tooltip .ctech-table td {
+    padding: 0.3rem 1rem;
+}
+.ctech-wrapper.refund-tooltip .ctech-table {
+    margin-bottom: 0;
+}
+.refund-tooltip .refund-total {
+    font-size: 16px;
+}
+table.refund-breakdown-table td.rbd-item span {
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    max-width: 160px;
+    display: block;
+}

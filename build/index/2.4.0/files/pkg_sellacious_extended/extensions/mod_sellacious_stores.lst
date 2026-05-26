@@ -1,0 +1,6 @@
+modules/mod_sellacious_stores/mod_sellacious_stores.php
+modules/mod_sellacious_stores/language/en-GB/en-GB.mod_sellacious_stores.ini
+modules/mod_sellacious_stores/language/en-GB/en-GB.mod_sellacious_stores.sys.ini
+modules/mod_sellacious_stores/tmpl/default.php
+media/mod_sellacious_stores/css/style.css
+modules/mod_sellacious_stores/mod_sellacious_stores.xml

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="seller" label="COM_SELLACIOUS_PRODUCT_FIELDSET_SELLER">
+		<fields name="seller">
+			<field
+				name="disable_stock"
+				type="radioswitch"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_DISABLE_STOCK_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_DISABLE_STOCK_DESC"
+				class="inputbox"
+				default="0"
+				trueValue="0"
+				falseValue="1"
+			/>
+			<field
+				name="stock"
+				type="number"
+				min="0"
+				default="10"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_STOCK_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_STOCK_DESC"
+				class="inputbox tiny-input"
+				showon="seller.disable_stock:0"
+			/>
+			<field
+				name="over_stock"
+				type="number"
+				min="0"
+				default="0"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_OVER_STOCK_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_OVER_STOCK_DESC"
+				class="inputbox tiny-input"
+				showon="seller.disable_stock:0"
+			/>
+		</fields>
+		<fields name="psx_extras">
+			<field
+				name="package"
+				type="number"
+				min="0"
+				default="0"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_PSX_EXTRAS_PACKAGE_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_PSX_EXTRAS_PACKAGE_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="date_code"
+				type="calendar"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_PSX_EXTRAS_DATE_CODE_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_PSX_EXTRAS_DATE_CODE_DESC"
+				class="inputbox calendar-input"
+				validate="datetime"
+				format="%Y-%m-%d"
+			/>
+			<field
+				name="on_order_qty"
+				type="number"
+				min="0"
+				default="0"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_PSX_EXTRAS_ON_ORDER_QTY_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_PSX_EXTRAS_ON_ORDER_QTY_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="on_order_delivery"
+				type="calendar"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_PSX_EXTRAS_ON_ORDER_DELIVERY_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_PSX_EXTRAS_ON_ORDER_DELIVERY_DESC"
+				class="inputbox calendar-input"
+				validate="datetime"
+				format="%Y-%m-%d"
+			/>
+		</fields>
+	</fieldset>
+</form>

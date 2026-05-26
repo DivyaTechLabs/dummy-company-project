@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="product" label="COM_SELLACIOUS_CATEGORY_FIELDSET_CUSTOM_FIELDS">
+		<field
+			name="global_fields"
+			type="formFields"
+			label="COM_SELLACIOUS_PRODUCT_FIELD_GLOBAL_FIELDS_LABEL"
+			description="COM_SELLACIOUS_PRODUCT_FIELD_GLOBAL_FIELDS_DESC"
+			context="product"
+			multiple="true"
+			showall="false"
+			readonly="true"
+			global="true"
+		/>
+		<field
+			name="custom_fields"
+			type="sellacious.customFields"
+			label="COM_SELLACIOUS_PRODUCT_FIELD_CUSTOM_FIELDS_LABEL"
+			description="COM_SELLACIOUS_PRODUCT_FIELD_CUSTOM_FIELDS_DESC"
+			context="product"
+			scopes="core,variant"
+			default_scope="variant"
+		/>
+	</fieldset>
+</form>

@@ -1,0 +1,4 @@
+plugins/authentication/sellacious/sellacious.php
+plugins/authentication/sellacious/language/en-GB/en-GB.plg_authentication_sellacious.ini
+plugins/authentication/sellacious/language/en-GB/en-GB.plg_authentication_sellacious.sys.ini
+plugins/authentication/sellacious/sellacious.xml

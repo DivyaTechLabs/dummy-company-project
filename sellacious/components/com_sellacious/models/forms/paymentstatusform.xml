@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<field
+		name="order_number"
+		type="text"
+		label="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_ORDER_NUMBER_LABEL"
+		description="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_ORDER_NUMBER_DESC"
+		class="inputbox order-info"
+		readonly="true"
+	/>
+	<field
+		name="grand_total"
+		type="text"
+		label="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_GRAND_TOTAL_LABEL"
+		description="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_GRAND_TOTAL_DESC"
+		class="inputbox order-info"
+		readonly="true"
+	/>
+	<field
+		name="payment_status"
+		type="radio"
+		label="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_STATUS_LABEL"
+		description="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_STATUS_DESC"
+		class="btn btn-group"
+		required="true"
+	/>
+	<fields name="payment">
+		<field
+			name="method_id"
+			type="paymentMethod"
+			label="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_METHOD_ID_LABEL"
+			description="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_METHOD_ID_DESC"
+			class="inputbox small-input"
+			active_only="false"
+			grouped="true"
+			required="true"
+		>
+			<group label="COM_SELLACIOUS_PAYMENTMETHOD_ACTIVE_LABEL">
+				<option value="0">COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_METHOD_ID_OPTION_OTHER</option>
+			</group>
+		</field>
+		<field
+			name="method_name"
+			type="text"
+			label="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_METHOD_NAME_LABEL"
+			description="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_METHOD_NAME_DESC"
+			class="inputbox"
+		/>
+		<field
+			name="transaction_id"
+			type="text"
+			label="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_TRANSACTION_ID_LABEL"
+			description="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_TRANSACTION_ID_DESC"
+			class="inputbox"
+		/>
+		<field
+			name="created"
+			type="calendar"
+			format="%Y-%m-%d %H:%M"
+			filter="user_utc"
+			label="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_CREATED_LABEL"
+			description="COM_SELLACIOUS_PAYMENTSTATUSFORM_FIELD_PAYMENT_CREATED_DESC"
+			class="inputbox calendar-input"
+		/>
+	</fields>
+	<field
+		type="hidden"
+		name="id"
+		readonly="true"
+	/>
+</form>

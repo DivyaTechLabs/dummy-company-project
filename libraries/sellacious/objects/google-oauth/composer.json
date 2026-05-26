@@ -1,0 +1,8 @@
+{
+  "name": "google/oauth",
+  "description": "Google oauth library for communicating with google apis",
+  "prefer-stable": true,
+  "require": {
+    "google/auth": "^1.26"
+  }
+}

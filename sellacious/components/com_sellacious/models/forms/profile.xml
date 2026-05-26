@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="basic" label="COM_SELLACIOUS_PROFILE_FIELDSET_BASIC">
+		<field
+			name="id"
+			type="hidden"
+			default="0"
+			readonly="true"
+		/>
+		<field
+			name="name"
+			type="text"
+			description="COM_SELLACIOUS_PROFILE_USER_FIELD_NAME_DESC"
+			label="COM_SELLACIOUS_PROFILE_USER_FIELD_NAME_LABEL"
+			class="inputbox"
+			readonly="true"
+			size="30"
+		/>
+		<field
+			name="username"
+			type="text"
+			description="COM_SELLACIOUS_PROFILE_USER_FIELD_USERNAME_DESC"
+			label="COM_SELLACIOUS_PROFILE_USER_FIELD_USERNAME_LABEL"
+			class="inputbox"
+			readonly="true"
+			size="30"
+			message="COM_SELLACIOUS_PROFILE_USER_FIELD_USERNAME_INVALID_MSG"
+		/>
+		<field
+			name="email"
+			type="email"
+			label="COM_SELLACIOUS_PROFILE_USER_FIELD_EMAIL_LABEL"
+			description="COM_SELLACIOUS_PROFILE_USER_FIELD_EMAIL_DESC"
+			autocomplete="off"
+			class="inputbox"
+			required="true"
+			size="30"
+			validate="email"
+		/>
+
+		<fields name="profile">
+			<field
+				name="mobile"
+				type="text"
+				label="COM_SELLACIOUS_PROFILE_FIELD_MOBILE_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_MOBILE_DESC"
+				message="COM_SELLACIOUS_REGISTER_UNIQUE_MOBILE_ERROR"
+				class="inputbox medium-input"
+				size="30"
+				validate="mobile"
+				unique="true"
+			/>
+		</fields>
+
+		<field
+			name="password"
+			type="password"
+			label="JGLOBAL_PASSWORD"
+			description="COM_SELLACIOUS_PROFILE_USER_FIELD_PASSWORD_DESC"
+			filter="raw"
+			class="validate-password inputbox"
+			validate="password"
+			layout="sellacious.form.field.password"
+			autocomplete="new-password"
+			size="30"
+		/>
+		<field
+			name="password2"
+			type="password"
+			label="COM_SELLACIOUS_PROFILE_USER_FIELD_PASSWORD2_LABEL"
+			description="COM_SELLACIOUS_PROFILE_USER_FIELD_PASSWORD2_DESC"
+			filter="raw"
+			class="validate-password inputbox"
+			validate="equals"
+			layout="sellacious.form.field.password"
+			autocomplete="new-password"
+			field="password"
+			size="30"
+		/>
+		<fields name="client">
+			<field
+				name="account_number"
+				type="AccountNumber"
+				description="COM_SELLACIOUS_PROFILE_USER_FIELD_ACCOUNT_NUMBER_DESC"
+				label="COM_SELLACIOUS_PROFILE_USER_FIELD_ACCOUNT_NUMBER_LABEL"
+				message="COM_SELLACIOUS_PROFILE_USER_FIELD_ACCOUNT_NUMBER_ERROR_MESSAGE"
+				class="inputbox display-inline"
+				maxlength="20"
+				size="30"
+				regex="^([A-Z0-9]){10,20}$"
+				validate="regex"
+			/>
+		</fields>
+		<field
+			name="avatar"
+			type="uploader"
+			label="COM_SELLACIOUS_PROFILE_FIELD_USER_AVATAR_LABEL"
+			description="COM_SELLACIOUS_PROFILE_FIELD_USER_AVATAR_DESC"
+			tableName="user"
+			context="avatar"
+			recordId="0"
+			uploadLimit="1"
+			maxSize="5 MB"
+			extensions="jpg,png,jpeg,gif"
+			showPublish="false"
+			showRename="true"
+			showRemove="true"
+		/>
+		<field
+			name="block"
+			type="hidden"
+			filter="unset"
+			class="btn-group"
+		/>
+	</fieldset>
+
+	<fields name="params">
+		<fieldset name="basic" label="COM_SELLACIOUS_PROFILE_FIELDSET_BASIC">
+			<field
+				name="timezone"
+				type="timezone"
+				label="COM_SELLACIOUS_PROFILE_USER_FIELD_TIMEZONE_LABEL"
+				description="COM_SELLACIOUS_PROFILE_USER_FIELD_TIMEZONE_DESC"
+				class="medium-input"
+			>
+				<option value="">JOPTION_USE_DEFAULT</option>
+			</field>
+		</fieldset>
+	</fields>
+
+	<fields name="profile">
+		<fieldset name="basic" label="COM_SELLACIOUS_PROFILE_FIELDSET_BASIC">
+			<field
+				name="website"
+				type="text"
+				label="COM_SELLACIOUS_PROFILE_FIELD_WEBSITE_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_WEBSITE_DESC"
+				class="inputbox medium-input"
+				size="60"
+				validate="url"
+			/>
+			<field
+				name="currency"
+				type="sql"
+				query="SELECT `code_3` AS `value`, CONCAT(`code_3`, ' - ', `title`) AS `currency` FROM #__sellacious_currencies WHERE `state` = 1 ORDER BY `code_3`"
+				label="COM_SELLACIOUS_PROFILE_FIELD_CURRENCY_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_CURRENCY_DESC"
+				class="medium-input"
+			>
+				<option value=""/>
+			</field>
+		</fieldset>
+	</fields>
+
+	<fields name="client">
+		<fieldset name="basic" label="COM_SELLACIOUS_PROFILE_FIELDSET_BASIC">
+			<field
+				name="category_id"
+				type="hidden"
+				readonly="true"
+			/>
+		</fieldset>
+	</fields>
+
+	<fields name="manufacturer">
+		<fieldset name="basic" label="COM_SELLACIOUS_PROFILE_FIELDSET_BASIC">
+			<field
+				name="category_id"
+				type="hidden"
+				readonly="true"
+			/>
+		</fieldset>
+	</fields>
+
+	<fields name="staff">
+		<fieldset name="basic" label="COM_SELLACIOUS_PROFILE_FIELDSET_BASIC">
+			<field
+				name="category_id"
+				type="hidden"
+				readonly="true"
+			/>
+		</fieldset>
+	</fields>
+
+	<fields name="seller">
+		<fieldset name="basic" label="COM_SELLACIOUS_PROFILE_FIELDSET_BASIC">
+			<field
+				name="category_id"
+				type="hidden"
+				readonly="true"
+			/>
+		</fieldset>
+	</fields>
+</form>

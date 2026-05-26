@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="gtm" label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_LAYOUT_SUBSET_GTM_SETTINGS_LABEL">
+		<fields name="tagmanager">
+			<field
+				id="account_id"
+				name="account_id"
+				type="ajaxselect"
+				ajax_url="index.php?option=com_distyman_seo&amp;task=gtm.accounts&amp;format=json"
+				info_url="index.php?option=com_distyman_seo&amp;task=gtm.accountInfo&amp;format=json"
+				class="small-input ajaxgtmaccounts"
+				label="COM_DISTYMAN_SEO_CONFIG_FIELD_CONNECTOR_TAG_MANAGER_ACCOUNT_LABEL"
+				description="COM_DISTYMAN_SEO_CONFIG_FIELD_CONNECTOR_TAG_MANAGER_ACCOUNT_DESC"
+				onchange="this.form.submit();"
+				js="com_distyman_seo/ajaxgtmaccounts.js"
+			/>
+			<field
+				name="container_id"
+				type="ajaxselect"
+				ajax_url="index.php?option=com_distyman_seo&amp;task=gtm.containers&amp;format=json"
+				info_url="index.php?option=com_distyman_seo&amp;task=gtm.containerInfo&amp;format=json"
+				class="small-input ajaxgtmcontainers"
+				label="COM_DISTYMAN_SEO_CONFIG_FIELD_CONNECTOR_TAG_MANAGER_CONTAINER_LABEL"
+				description="COM_DISTYMAN_SEO_CONFIG_FIELD_CONNECTOR_TAG_MANAGER_CONTAINER_DESC"
+				showon="account_id!:"
+				js="com_distyman_seo/ajaxgtmcontainers.js"
+				onchange="this.form.submit();"
+			/>
+			<field
+				name="workspace_id"
+				type="ajaxselect"
+				ajax_url="index.php?option=com_distyman_seo&amp;task=gtm.workspaces&amp;format=json"
+				info_url="index.php?option=com_distyman_seo&amp;task=gtm.workspaceInfo&amp;format=json"
+				class="small-input ajaxgtmworkspaces"
+				label="COM_DISTYMAN_SEO_CONFIG_FIELD_CONNECTOR_TAG_MANAGER_WORKSPACE_LABEL"
+				description="COM_DISTYMAN_SEO_CONFIG_FIELD_CONNECTOR_TAG_MANAGER_WORKSPACE_DESC"
+				showon="container_id!:[AND]account_id!:"
+				js="com_distyman_seo/ajaxgtmworkspaces.js"
+				onchange="this.form.submit();"
+			/>
+			<field
+				name="triggers"
+				type="gtmTriggers"
+				label="COM_DISTYMAN_SEO_CONFIG_FIELD_CONNECTOR_TAG_MANAGER_TRIGGER_LABEL"
+				description="COM_DISTYMAN_SEO_CONFIG_FIELD_CONNECTOR_TAG_MANAGER_TRIGGER_DESC"
+				showon="workspace_id!:[AND]container_id!:[AND]account_id!:"
+				class="inputbox"
+			/>
+			<field
+				name="script_delay"
+				type="number"
+				default="2000"
+				label="COM_DISTYMAN_SEO_CONFIG_FIELD_CONNECTOR_TAG_MANAGER_SCRIPT_DELAY_LABEL"
+				description="COM_DISTYMAN_SEO_CONFIG_FIELD_CONNECTOR_TAG_MANAGER_SCRIPT_DELAY_DESC"
+				class="inputbox medium-input"
+				showon="container_id!:[AND]account_id!:"
+			/>
+		</fields>
+	</fieldset>
+</form>

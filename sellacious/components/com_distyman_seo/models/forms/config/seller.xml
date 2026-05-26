@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="seo">
+        <fields name="seller">
+            <fieldset name="seller" label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_SELLER_LABEL">
+                <fields name="basic">
+                    <field
+                        type="fieldgroup"
+                        label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_SEO_SELLER_PAGE_META_LABEL"
+                    />
+                    <field
+                        name="seller_page_title"
+                        type="SortableCustomList"
+                        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_SELLER_PAGE_TITLE_LABEL"
+                        description="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_SELLER_PAGE_TITLE_DESC"
+                        optionsPath="{JPATH_SELLACIOUS}/components/com_distyman_seo/models/manifests/meta_elements_seller.xml"
+                    />
+                    <field
+                        name="seller_page_metadesc"
+                        type="SortableCustomList"
+                        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_SELLER_PAGE_METADESC_LABEL"
+                        description="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_SELLER_PAGE_METADESC_DESC"
+                        optionsPath="{JPATH_SELLACIOUS}/components/com_distyman_seo/models/manifests/meta_elements_seller.xml"
+                    />
+                    <field
+                        name="seller_page_metakey"
+                        type="SortableCustomList"
+                        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_SELLER_PAGE_METAKEY_LABEL"
+                        description="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_SELLER_PAGE_METAKEY_DESC"
+                        preview_separator=","
+                        optionsPath="{JPATH_SELLACIOUS}/components/com_distyman_seo/models/manifests/meta_elements_seller.xml"
+                    />
+                </fields>
+                <fields name="sitemaps">
+                    <field
+                        type="fieldgroup"
+                        label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_SITEMAP_CONFIG_LABEL"
+                    />
+                    <field
+                        name="file_name"
+                        type="text"
+                        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SITEMAP_FILE_NAME_LABEL"
+                        description="COM_DISTYMAN_SEO_CONFIG_FIELD_SITEMAP_FILE_NAME_DESC"
+                        class="inputbox medium-input"
+                        disabled="true"
+                        default="sitemap_sellers_#.xml"
+                        showon="seo.sitemaps.enable_sitemap:1"
+                    />
+                </fields>
+                <fields name="crawler"></fields>
+            </fieldset>
+        </fields>
+    </fields>
+</form>

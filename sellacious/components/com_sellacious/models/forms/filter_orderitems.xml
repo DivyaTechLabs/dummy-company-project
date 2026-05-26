@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="filter">
+		<field
+			name="search"
+			type="text"
+			label="COM_SELLACIOUS_SEARCH_IN_PROFILES"
+			hint="JSEARCH_FILTER"
+			class="js-stools-search-string inputbox form-control"
+		/>
+	</fields>
+
+	<fields name="list">
+		<field
+			name="fullordering"
+			type="ListViewElements"
+			label="JGLOBAL_SORT_BY"
+			description="JGLOBAL_SORT_BY"
+			onchange="this.form.submit();"
+			default="a.created DESC"
+			class="inputbox"
+			grouped="true"
+			sortable="true"
+			multiple="false"
+			classIdentifier="order_items_config"
+			manifestPath="components/com_sellacious/models/manifests/orderitems-config-listviewtable.xml"
+		>
+			<option value="">JGLOBAL_SORT_BY</option>
+			<group name="ASC" label="COM_SELLACIOUS_SORT_ASCENDING"></group>
+			<group name="DESC" label="COM_SELLACIOUS_SORT_DESCENDING"></group>
+		</field>
+	</fields>
+</form>

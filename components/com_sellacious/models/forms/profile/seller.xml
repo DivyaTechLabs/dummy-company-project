@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="seller">
+		<fieldset name="seller" label="COM_SELLACIOUS_PROFILE_FIELDSET_SELLER">
+			<field
+				name="id"
+				type="hidden"
+			/>
+			<field
+				name="category_id"
+				type="hidden"
+				readonly="true"
+			/>
+			<field
+				name="title"
+				type="text"
+				label="COM_SELLACIOUS_PROFILE_FIELD_SELLER_NAME_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_SELLER_NAME_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="alias"
+				type="text"
+				label="COM_SELLACIOUS_PROFILE_FIELD_SELLER_ALIAS_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_SELLER_ALIAS_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="store_name"
+				type="text"
+				label="COM_SELLACIOUS_PROFILE_FIELD_STORE_NAME_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_STORE_NAME_DESC"
+				class="inputbox medium-input"
+			/>
+			<field
+				name="store_description"
+				type="editor"
+				label="COM_SELLACIOUS_PROFILE_FIELD_STORE_DESCRIPTION_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_STORE_DESCRIPTION_DESC"
+				rows="10"
+				height="300"
+				filter="raw"
+				class="inputbox"
+			/>
+			<field
+				name="store_address"
+				type="textarea"
+				label="COM_SELLACIOUS_PROFILE_FIELD_STORE_ADDRESS_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_STORE_ADDRESS_DESC"
+				class="textarea medium-input"
+				rows="6"
+			/>
+			<field
+				name="currency"
+				type="sql"
+				query="SELECT `code_3` AS `value`, CONCAT(`code_3`, ' - ', `title`) AS `currency` FROM #__sellacious_currencies WHERE `state` = 1 ORDER BY `code_3`"
+				label="COM_SELLACIOUS_PROFILE_FIELD_CURRENCY_LISTING_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_CURRENCY_LISTING_DESC"
+				class="medium-input"
+			>
+				<option value=""/>
+			</field>
+			<field
+				name="store_location"
+				type="text"
+				label="COM_SELLACIOUS_PROFILE_FIELD_SELLER_STORE_LOCATION_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_SELLER_STORE_LOCATION_DESC"
+				class="inputbox medium-input"
+				filter="string"
+			/>
+		</fieldset>
+		<fieldset name="timings" label="COM_SELLACIOUS_USER_FIELDSET_TIMINGS">
+			<fields name="params">
+				<field
+				name="show_store_availability"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_TIMINGS_SHOW_STORE_AVAILABILITY_LABEL"
+				description="COM_SELLACIOUS_CONFIG_TIMINGS_SHOW_STORE_AVAILABILITY_DESC"
+				class="btn-group btn-group-yesno"
+				default="1"
+				>
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field
+					name="show_store_timings"
+					type="radio"
+					label="COM_SELLACIOUS_CONFIG_TIMINGS_SHOW_STORE_TIMINGS_LABEL"
+					description="COM_SELLACIOUS_CONFIG_TIMINGS_SHOW_STORE_TIMINGS_DESC"
+					class="btn-group btn-group-yesno"
+					default="1"
+				>
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+			</fields>
+			<fields name="seller_timings">
+				<field
+					name="timings"
+					type="timings"
+					label="COM_SELLACIOUS_USER_FIELD_SELLER_TIMINGS_LABEL"
+					description="COM_SELLACIOUS_USER_FIELD_SELLER_TIMINGS_DESC"
+					fullwidth="true"
+				/>
+			</fields>
+		</fieldset>
+	</fields>
+</form>

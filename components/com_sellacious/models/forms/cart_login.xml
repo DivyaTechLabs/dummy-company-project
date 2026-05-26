@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="login">
+		<field
+			id="login_email"
+			name="email"
+			type="email"
+			label="COM_SELLACIOUS_CART_AIO_CHECKOUT_INPUT_EMAIL"
+			description=""
+			hint="COM_SELLACIOUS_CART_AIO_CHECKOUT_INPUT_EMAIL"
+			class="input-inline ctech-text-left"
+			labelclass="label-inline hidden-phone"
+			fieldtype="email"
+			validate="email"
+			validDomains="com_users.domains"
+		/>
+	</fieldset>
+	<fieldset name="security">
+		<fields name="cart_login">
+			<field
+				name="captcha"
+				type="captcha"
+				validate="sellaciouscaptcha"
+				label=""
+				description=""
+				message="COM_SELLACIOUS_SECURITY_FIELD_CAPTCHA_MESSAGE"
+			/>
+		</fields>
+	</fieldset>
+</form>

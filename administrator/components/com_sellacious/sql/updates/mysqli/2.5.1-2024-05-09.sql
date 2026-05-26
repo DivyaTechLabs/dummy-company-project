@@ -1,0 +1,2 @@
+-- We have commented this version query because hard coded 81, 82 id were causing conflicts and it was only deployed on one site yet
+-- @See 2.5.2-2024-05-17.sql

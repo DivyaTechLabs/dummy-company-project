@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="delivery">
+		<fields name="delivery">
+			<field
+				name="delivery_date"
+				type="DeliveryDatePicker"
+				label="PLG_SYSTEM_SELLACIOUSDELIVERY_DELIVERY_FIELD_DELIVERY_DATE_LABEL"
+				description="PLG_SYSTEM_SELLACIOUSDELIVERY_DELIVERY_FIELD_DELIVERY_DATE_DESC"
+				size="20"
+				required="true"
+			/>
+			<field
+				name="delivery_slot"
+				type="list"
+				class="delivery_slot"
+				label=""
+				required="true"
+			>
+				<option value="">PLG_SYSTEM_SELLACIOUSDELIVERY_SELECT_DELIVERY_SLOT</option>
+			</field>
+			<field
+				name="today_until_note"
+				type="note"
+				class="alert alert-info"
+				heading="b"
+			/>
+		</fields>
+	</fieldset>
+</form>

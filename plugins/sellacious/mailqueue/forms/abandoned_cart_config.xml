@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="com_sellacious">
+        <fieldset name="plg_sellacious_mailqueue" label="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELDSET_CONFIG">
+            <field
+                    name="cron"
+                    type="radio"
+                    class="btn-group btn-group-yesno"
+                    label="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELD_CRON_LABEL"
+                    description="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELD_CRON_DESC"
+                    default="1"
+            >
+                <option value="1">PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELD_CRON_OPTION_CRON</option>
+                <option value="0">PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELD_CRON_OPTION_PAGE</option>
+            </field>
+            <field
+                    type="note"
+                    heading="p"
+                    class="alert alert-info"
+                    label="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELD_CRON_KEY_MESSAGE"
+            />
+            <field
+                    name="cron_key"
+                    type="text"
+                    label="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELD_CRON_KEY_LABEL"
+                    description="PLG_SELLACIOUS_MAILQUEUE_ABANDONED_CART_NOTIFICATION_FIELD_CRON_KEY_DESC"
+                    default=""
+                    class="inputbox"
+            />
+        </fieldset>
+    </fields>
+</form>

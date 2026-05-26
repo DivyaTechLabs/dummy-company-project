@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema attributeFormDefault="unqualified"
+           elementFormDefault="qualified"
+           targetNamespace="urn:joomla.org"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="elementtable" type="elementTable"/>
+	<xs:complexType name="elementTable">
+		<xs:sequence>
+			<xs:element type="xs:string" name="context"/>
+			<xs:element type="optionsType" name="options"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="optionsType">
+		<xs:sequence>
+			<xs:element type="optionType" name="option" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:simpleType name="isDefault" final="restriction">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="0"/>
+			<xs:enumeration value="1"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:complexType name="optionType">
+		<xs:complexContent>
+			<xs:extension base="xs:string">
+				<xs:attribute type="xs:string" name="value" use="required"/>
+				<xs:attribute type="xs:string" name="label" default=""/>
+				<xs:attribute type="xs:string" name="title" default=""/>
+				<xs:attribute type="isDefault" name="is_default" default="1"/>
+				<xs:attribute type="xs:string" name="example" default=""/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+</xs:schema>

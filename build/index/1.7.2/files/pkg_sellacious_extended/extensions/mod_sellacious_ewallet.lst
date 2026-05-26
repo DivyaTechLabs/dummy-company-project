@@ -1,0 +1,6 @@
+modules/mod_sellacious_ewallet/mod_sellacious_ewallet.php
+modules/mod_sellacious_ewallet/language/en-GB/en-GB.mod_sellacious_ewallet.ini
+modules/mod_sellacious_ewallet/language/en-GB/en-GB.mod_sellacious_ewallet.sys.ini
+modules/mod_sellacious_ewallet/tmpl/default.php
+media/mod_sellacious_ewallet/css/style.css
+modules/mod_sellacious_ewallet/mod_sellacious_ewallet.xml

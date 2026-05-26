@@ -1,0 +1,5 @@
+plugins/sellaciouspayment/ewallet/forms/ewallet.xml
+plugins/sellaciouspayment/ewallet/language/en-GB/en-GB.plg_sellaciouspayment_ewallet.ini
+plugins/sellaciouspayment/ewallet/language/en-GB/en-GB.plg_sellaciouspayment_ewallet.sys.ini
+plugins/sellaciouspayment/ewallet/ewallet.php
+plugins/sellaciouspayment/ewallet/ewallet.xml

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.0" type="plugin" method="upgrade" group="system">
+	<name>PLG_SYSTEM_SELLACIOUSFOREX</name>
+	<author>Izhar Aazmi</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>(C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU/GPL V2+</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<description>PLG_SYSTEM_SELLACIOUSFOREX_DESCRIPTION</description>
+	<files>
+		<folder>language</folder>
+		<filename plugin="sellaciousforex">sellaciousforex.php</filename>
+	</files>
+	<config>
+		<fields name="plg_system_sellaciousforex">
+			<fieldset name="plg_system_sellaciousforex" label="PLG_SYSTEM_SELLACIOUSFOREX_FIELDSET_CONFIG">
+				<field
+					name="cron"
+					type="radioswitch"
+					label="PLG_SYSTEM_SELLACIOUSFOREX_FIELD_CRON_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSFOREX_FIELD_CRON_DESC"
+					class="btn-group btn-group-yesno"
+					default="0"
+				>
+					<option value="1">JENABLED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+				<field
+					type="note"
+					heading="p"
+					class="alert alert-info"
+					label="PLG_SYSTEM_SELLACIOUSFOREX_FIELD_CRON_KEY_MESSAGE"
+				/>
+				<field
+					name="cron_key"
+					type="text"
+					label="PLG_SYSTEM_SELLACIOUSFOREX_FIELD_CRON_KEY_LABEL"
+					description="PLG_SYSTEM_SELLACIOUSFOREX_FIELD_CRON_KEY_DESC"
+					default=""
+					class="inputbox"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+	<updateservers>
+		<server type="extension" name="Sellacious Updates - plg_system_sellaciousforex">https://www.sellacious.com/release/updates/v1.6/plg_system_sellaciousforex.xml</server>
+	</updateservers>
+</extension>

@@ -1,0 +1,7 @@
+plugins/system/sellaciousproductnotification/forms/approval.xml
+plugins/system/sellaciousproductnotification/forms/notification.xml
+plugins/system/sellaciousproductnotification/forms/status.xml
+plugins/system/sellaciousproductnotification/language/en-GB/en-GB.plg_system_sellaciousproductnotification.ini
+plugins/system/sellaciousproductnotification/language/en-GB/en-GB.plg_system_sellaciousproductnotification.sys.ini
+plugins/system/sellaciousproductnotification/sellaciousproductnotification.php
+plugins/system/sellaciousproductnotification/sellaciousproductnotification.xml

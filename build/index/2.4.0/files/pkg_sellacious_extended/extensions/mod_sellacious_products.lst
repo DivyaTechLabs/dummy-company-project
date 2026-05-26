@@ -1,0 +1,7 @@
+modules/mod_sellacious_products/mod_sellacious_products.php
+modules/mod_sellacious_products/helper.php
+modules/mod_sellacious_products/language/en-GB/en-GB.mod_sellacious_products.ini
+modules/mod_sellacious_products/language/en-GB/en-GB.mod_sellacious_products.sys.ini
+modules/mod_sellacious_products/tmpl/default.php
+media/mod_sellacious_products/css/style.css
+modules/mod_sellacious_products/mod_sellacious_products.xml

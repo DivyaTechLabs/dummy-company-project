@@ -1,0 +1,342 @@
+.mod-sellacious-filters .clear-filters {
+	font-size: 12px;
+	font-weight: bold;
+	float: right;
+	cursor: pointer;
+}
+.mod-sellacious-filters .mod-filter-section {
+	border-radius: 0;
+	width: 100%;
+	display: block;
+	margin: 2px 0 4px 0;
+}
+.mod-sellacious-filters .mod-filter-section .toggler {
+	width: 10px;
+	display: inline-block;
+	cursor: pointer;
+}
+.mod-sellacious-filters .filter-search-field {
+	display: flex;
+}
+.mod-sellacious-filters .filter-search-field > input {
+	border-radius: 0;
+	border: 1px solid #cecece;
+	padding: 4px 4px;
+	margin-bottom: 0;
+	height: 32px;
+	box-sizing: border-box;
+	width: 100%;
+}
+.mod-sellacious-filters .filter-search-field > button {
+	border-radius: 0;
+	border: 1px solid #dedede;
+	height: 32px;
+	padding: 2px 8px;
+}
+.mod-sellacious-filters .filter-title {
+	line-height: 16px;
+	font-size: 14px;
+	color: #212121;
+	border: 0;
+	padding: 5px;
+	background: #dedede;
+	user-select: none;
+}
+.mod-sellacious-filters .filter-title .show-all-btn {
+	border-radius: 0;
+	font-size: 9px;
+	font-weight: bold;
+	padding: 3px;
+	float: right;
+	display: block;
+	margin-top: -2px;
+}
+.mod-sellacious-filters .filter-element-body {
+	border: 1px solid #f0f0f0;
+	background-color: #f6f6f6;
+}
+.mod-sellacious-filters .filter-element-body > ul {
+	margin-bottom: 6px;
+	max-height: 175px;
+	overflow-x: scroll;
+}
+.mod-sellacious-filters .filter-element-body ul {
+	list-style: none;
+	margin-left: 8px;
+	margin-top: 3px;
+	margin-bottom: 3px;
+}
+.mod-sellacious-filters .filter-element-body ul .expand-icon {
+	font-size: 10px;
+	width: 16px;
+	color: #6c6c6c;
+	cursor: pointer;
+	user-select: none;
+}
+.mod-sellacious-filters .filter-element-body ul li ul {
+	list-style: none;
+	margin-left: 16px;
+}
+.mod-sellacious-filters .filter-element-body ul li a {
+	font-size: 13px;
+	display: inline;
+	line-height: 20px;
+	text-decoration: none;
+	color: #4e4d4d;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	padding: 0;
+}
+.mod-sellacious-filters .filter-element-body ul li a:hover {
+	-webkit-box-shadow: none;
+	-moz-box-shadow: none;
+	color: #242323;
+	box-shadow: none;
+}
+.mod-sellacious-filters .filter-element-body ul li .list-item {
+	font-size: 13px;
+	display: inline;
+	line-height: 20px;
+	text-decoration: none;
+	color: #4e4d4d;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.mod-sellacious-filters .filter-element-body ul.suggest-list {
+	background: #ffffff;
+	border: 1px solid #c5c3c3;
+	margin: -3px 4px 3px 5px;
+	padding: 2px 8px;
+	max-height: 150px;
+	overflow-y: auto;
+}
+.mod-sellacious-filters .filter-element-body ul.suggest-list li.suggest-option {
+	line-height: 24px;
+	border-bottom: 1px solid #dedede;
+}
+.mod-sellacious-filters .filter-element-body ul.suggest-list li.suggest-option.active {
+	background: #eeeeee;
+}
+.mod-sellacious-filters .filter-element-body input[type="radio"] {
+	margin: -2px 3px 0 0;
+}
+.mod-sellacious-filters .filter-element-body input[type="text"] {
+	font-size: 13px;
+	height: 32px;
+}
+.mod-sellacious-filters .filter-element-body input[type="checkbox"] {
+	margin: -2px 3px 0 0;
+}
+.mod-sellacious-filters .filter-element-body .filter-element-lookup {
+	width: 100%;
+	height: 32px;
+	padding: 2px 3px 3px 2px;
+}
+.mod-sellacious-filters .filter-element-body .filter-element-lookup > input[type="text"] {
+	border: 1px #dedede solid;
+	position: relative;
+	left: 1px;
+	right: 1px;
+	height: 28px;
+	width: 100%;
+}
+.mod-sellacious-filters .filter-snap-in {
+	display: block;
+	border-top: 1px solid #ececec;
+}
+.mod-sellacious-filters label.radio {
+	color: #757575;
+	width: 100%;
+}
+.mod-sellacious-filters label.radio input {
+	position: unset;
+}
+.mod-sellacious-filters input[type="number"].slider-filter-text {
+	padding: 4px;
+	height: 25px;
+	width: 54px;
+	margin-top: 5px;
+}
+[dir=ltr] .mod-sellacious-filters label.radio input {
+	margin: 0 6px 0 0;
+}
+[dir=ltr] .mod-sellacious-filters .filter-snap-in .radio {
+	padding-left: 0;
+}
+[dir=ltr] .mod-sellacious-filters .filter-snap-in .checkbox {
+	padding-left: 0;
+}
+[dir=rtl] .mod-sellacious-filters label.radio input {
+	margin: 0 0 0 6px;
+}
+[dir=rtl] .mod-sellacious-filters .filter-snap-in .radio {
+	padding-right: 0;
+}
+[dir=rtl] .mod-sellacious-filters .filter-snap-in .checkbox {
+	padding-right: 0;
+}
+@media (max-width: 767px) {
+	.mod-sellacious-filters {
+		padding: 2px;
+		margin-bottom: 10px;
+	}
+	.mod-sellacious-filters .filter-head {
+		margin: 0;
+	}
+	.mod-sellacious-filters .filter-snap-in {
+		margin: 8px 0;
+	}
+}
+@media (min-width: 992px) {
+	.mod-sellacious-filters {
+		display: block;
+	}
+	.mod-sellacious-filters .filter-head {
+		display: none;
+	}
+}
+@media (max-width: 991px) and (min-width: 768px) {
+	.mod-sellacious-filters {
+		width: 60vw !important;
+	}
+}
+@media (max-width: 991px) {
+	.mod-sellacious-filters {
+		position: fixed;
+		top: 0;
+		transition: 0.5s;
+		z-index: 1000;
+		height: 100vh;
+		background: #ffffff;
+	}
+	.mod-sellacious-filters .sellacious-filters-wrapper {
+		overflow-y: auto;
+		overflow-x: hidden;
+		height: calc(60vh);
+		position: relative;
+		padding: 10px 20px;
+	}
+	[dir=ltr] .mod-sellacious-filters {
+		right: 0;
+		transform: translateX(100%);
+	}
+	[dir=ltr] .filter-backdrop {
+		left: 0;
+		right: 0;
+	}
+	[dir=ltr] .filter-backdrop.hide-backdrop {
+		-webkit-transform: translateX(-100%);
+		-moz-transform: translateX(-100%);
+		-ms-transform: translateX(-100%);
+		-o-transform: translateX(-100%);
+		transform: translateX(-100%);
+	}
+	[dir=rtl] .mod-sellacious-filters {
+		left: 0;
+		transform: translateX(-100%);
+	}
+	[dir=rtl] .filter-backdrop {
+		right: 0;
+		left: 0;
+	}
+	[dir=rtl] .filter-backdrop.hide-backdrop {
+		-webkit-transform: translateX(100%);
+		-moz-transform: translateX(100%);
+		-ms-transform: translateX(100%);
+		-o-transform: translateX(100%);
+		transform: translateX(100%);
+	}
+	.mod-sellacious-filters.push-done {
+		height: calc(70vh);
+	}
+	.mod-sellacious-filters.push-done .sellacious-filters-wrapper {
+		height: calc(30vh);
+	}
+	.mod-sellacious-filters.slide {
+		display: block;
+		-webkit-transform: translateX(0%);
+		-moz-transform: translateX(0%);
+		-ms-transform: translateX(0%);
+		-o-transform: translateX(0%);
+		transform: translateX(0%);
+	}
+	.filter-backdrop {
+		overflow: hidden;
+		top: 0;
+		bottom: 0;
+		position: fixed;
+		height: 100%;
+		width: 100vw;
+		-webkit-transform: translateX(0%);
+		-moz-transform: translateX(0%);
+		-ms-transform: translateX(0%);
+		-o-transform: translateX(0%);
+		-moz-transition: transform 0.5s;
+		-ms-transition: transform 0.5s;
+		-o-transition: transform 0.5s;
+		transition: transform 0.5s;
+		z-index: 999;
+		background: rgba(0,0,0,0.36);
+		border: 0;
+		transform: translateX(0%);
+		-webkit-transition: transform 0.5s;
+	}
+	.close-filters {
+		padding: 10px;
+		border-bottom: 1px solid #ececec;
+	}
+	#filters-close {
+		font-size: 20px;
+	}
+}
+@media (max-width: 768px) {
+	.mod-sellacious-filters {
+		width: 98vw !important;
+	}
+}
+
+ul.select2-choices {
+	padding-right: 30px !important;
+}
+
+ul.select2-choices:before {
+	content: "";
+	position: absolute;
+	right: 5px;
+	top: 50%;
+	transform: translateY(-50%);
+	border-top: 4px solid #8a8a8a;
+	border-left: 4px solid transparent;
+	border-right: 4px solid transparent;
+	border-bottom: 0;
+	z-index: 99;
+}
+
+ul.select2-choices:after {
+	display: inline-block;
+	width: 18px;
+	content: '';
+	height: 100%;
+	position: absolute;
+	right: 0;
+	top: 0;
+	border-left: 1px solid #dfdfdf;
+	border-radius: 0 4px 4px 0;
+	background-clip: padding-box;
+	background: #ccc;
+	background-image: -webkit-linear-gradient(center bottom, #ccc 0%, #eee 60%);
+	background-image: -moz-linear-gradient(center bottom, #ccc 0%, #eee 60%);
+	background-image: linear-gradient(to top, #ccc 0%, #eee 60%);
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr = '#eeeeee', endColorstr = '#cccccc', GradientType = 0);
+}
+
+.select2-dropdown-open ul.select2-choices:before {
+	border-top: 0;
+	border-bottom: 4px solid #8a8a8a;
+}
+
+.select2-dropdown-open ul.select2-choices:after {
+	background: transparent;
+}

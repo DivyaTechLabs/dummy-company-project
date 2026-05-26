@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="params" label="COM_SELLACIOUS_FIELDSET_ADDITIONAL">
+			<field
+				name="min"
+				type="number"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_MINIMUM_VALUE_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_MINIMUM_VALUE_DESC"
+				message="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_MINIMUM_VALUE_MSG"
+				validate="number"
+				class="inputbox"
+			/>
+			<field
+				name="max"
+				type="number"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_MAXIMUM_VALUE_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_MAXIMUM_VALUE_DESC"
+				message="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_MAXIMUM_VALUE_MSG"
+				validate="number"
+				class="inputbox"
+			/>
+			<field
+				name="step"
+				type="number"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_STEPVALUE_LABEL"
+				min="1"
+				default="1"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_STEPVALUE_DESC"
+				message="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_STEPVALUE_MSG"
+				validate="number"
+				class="inputbox"
+			/>
+			<field
+				name="default"
+				type="number"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DEFAULT_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DEFAULT_DESC"
+				message="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DEFAULT_MSG"
+				validate="number"
+				class="inputbox"
+			/>
+			<field
+				name="readonly"
+				type="radioswitch"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_READ_ONLY_LABEL"
+				default="false"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_READ_ONLY_DESC"
+			>
+				<option value="true">JYes</option>
+				<option value="false">JNo</option>
+			</field>
+			<field
+				name="disabled"
+				type="radioswitch"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DISABLED_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DISABLED_DESC"
+				default="false"
+			>
+				<option value="true">JYes</option>
+				<option value="false">JNo</option>
+			</field>
+			<field
+				name="fieldgroup_filterable"
+				type="fieldgroup"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_FIELDGROUP_FILTERABLE"
+				showon=".filterable:1"
+			/>
+			<field
+				name="filter_type"
+				type="radio"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_FILTER_TYPE_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_FILTER_TYPE_DESC"
+				default="checkboxes"
+				showon=".filterable:1"
+			>
+				<option value="checkboxes">PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_FILTER_TYPE_OPTION_CHECKBOXES</option>
+				<option value="slider">PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_FILTER_TYPE_OPTION_SLIDER</option>
+			</field>
+			<field
+				name="sortable"
+				type="radioswitch"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_SORTABLE_NUMERIC_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_SORTABLE_NUMERIC_DESC"
+				default="0"
+				showon=".filterable:1[AND]filter_type:checkboxes"
+			/>
+			<field
+				name="filter_slider_step"
+				type="number"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_FILTER_SLIDER_STEP_LABEL"
+				min="0"
+				default="1"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_FILTER_SLIDER_STEP_DESC"
+				message="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_FILTER_SLIDER_STEP_MSG"
+				validate="number"
+				class="inputbox"
+				showon=".filterable:1[AND]filter_type:slider"
+			/>
+			<field
+				name="fieldgroup_display"
+				type="fieldgroup"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_OPTIONS_FIELDGROUP_DISPLAY"
+			/>
+			<field
+				name="decimal_separator"
+				type="text"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DECIMAL_SEPARATOR_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DECIMAL_SEPARATOR_DESC"
+				class="inputbox inputbox-small"
+				maxlength="1"
+			/>
+			<field
+				name="thousand_separator"
+				type="text"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_THOUSAND_SEPARATOR_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_THOUSAND_SEPARATOR_DESC"
+				class="inputbox inputbox-small"
+				maxlength="1"
+			/>
+			<field
+				name="decimal_display"
+				type="radio"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHOW_DECIMALS_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHOW_DECIMALS_DESC"
+				default="default"
+			>
+				<option value="default">PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHOW_DECIMALS_OPTION_DEFAULT</option>
+				<option value="as_set">PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_SHOW_DECIMALS_OPTION_AS_SET</option>
+			</field>
+			<field
+				name="decimal_places"
+				type="integer"
+				first="0"
+				last="6"
+				step="1"
+				label="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DECIMAL_PLACES_LABEL"
+				description="PLG_SELLACIOUS_FIELDTYPEFORMS_ATTRIBUTE_DECIMAL_PLACES_DESC"
+				class="inputbox"
+				default="0"
+				showon="decimal_display:as_set"
+			/>
+		</fieldset>
+	</fields>
+</form>

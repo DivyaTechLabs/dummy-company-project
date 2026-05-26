@@ -1,0 +1,8 @@
+plugins/system/sellaciousproductredirect/sellaciousproductredirect.php
+plugins/system/sellaciousproductredirect/language/en-GB/en-GB.plg_system_sellaciousproductredirect.ini
+plugins/system/sellaciousproductredirect/language/en-GB/en-GB.plg_system_sellaciousproductredirect.sys.ini
+plugins/system/sellaciousproductredirect/forms/product.xml
+plugins/system/sellaciousproductredirect/forms/variant.xml
+media/plg_system_sellaciousproductredirect/js/product.js
+media/plg_system_sellaciousproductredirect/js/variant.js
+plugins/system/sellaciousproductredirect/sellaciousproductredirect.xml

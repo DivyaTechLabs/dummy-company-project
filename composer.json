@@ -1,0 +1,19 @@
+{
+  "name": "codeacioustech/sellacious",
+  "description": "Professional eCommerce & Marketplace Software",
+  "license": "GPL-2.0-or-later",
+  "require-dev": {
+    "phpcompatibility/php-compatibility": "*"
+  },
+  "require": {
+    "google/auth": "^1.26"
+  },
+  "prefer-stable": true,
+  "scripts": {
+    "post-install-cmd": "\"vendor/bin/phpcs\" --config-set cache true",
+    "post-update-cmd" : "\"vendor/bin/phpcs\" --config-set cache true"
+  },
+  "require": {
+    "google/auth": "^1.26"
+  }
+}

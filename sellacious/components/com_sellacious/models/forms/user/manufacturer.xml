@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="manufacturer">
+		<fieldset name="manufacturer" label="COM_SELLACIOUS_PROFILE_FIELDSET_MANUFACTURER">
+			<field
+				name="id"
+				type="hidden"
+			/>
+			<field
+				name="title"
+				type="text"
+				label="COM_SELLACIOUS_PROFILE_FIELD_MFR_COMPANY_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_MFR_COMPANY_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="code"
+				type="text"
+				label="COM_SELLACIOUS_PROFILE_FIELD_MFR_CODE_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_MFR_CODE_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="alias"
+				type="text"
+				label="COM_SELLACIOUS_PROFILE_FIELD_MFR_ALIAS_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_MFR_ALIAS_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="state"
+				type="radio"
+				class="btn-group"
+				default="1"
+				label="COM_SELLACIOUS_PROFILE_FIELD_MFR_HIDE_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_MFR_HIDE_DESC"
+			>
+				<option value="0">JHIDE</option>
+				<option value="1">JSHOW</option>
+			</field>
+			<field
+				name="logo"
+				type="uploader"
+				label="COM_SELLACIOUS_PROFILE_FIELD_MFR_LOGO_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_MFR_LOGO_DESC"
+				tableName="manufacturers"
+				context="logo"
+				recordId="0"
+				uploadLimit="1"
+				maxSize="5 MB"
+				extensions="jpg,png,jpeg,gif"
+				showPublish="false"
+				showRename="true"
+				showRemove="true"
+			/>
+			<field
+				name="description"
+				type="editor"
+				label="COM_SELLACIOUS_PROFILE_FIELD_MFR_DESCRIPTION_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_MFR_DESCRIPTION_DESC"
+				rows="10"
+				height="300"
+				filter="raw"
+				class="inputbox"
+			/>
+			<field
+				name="address"
+				type="textarea"
+				label="COM_SELLACIOUS_PROFILE_FIELD_MFR_ADDRESS_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_MFR_ADDRESS_DESC"
+				class="inputbox"
+				rows="6"
+			/>
+			<field
+				name="is_featured"
+				type="radioswitch"
+				label="COM_SELLACIOUS_PROFILE_FIELD_MFR_FEATURED_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_MFR_FEATURED_DESC"
+				default="0"
+			/>
+		</fieldset>
+	</fields>
+</form>

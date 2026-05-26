@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="default_pricing_types"
+			label="COM_SELLACIOUS_CONFIG_FIELDSET_PRICE_LABEL">
+			<field
+				name="pricing_types"
+				type="priceType"
+				label="COM_SELLACIOUS_CONFIG_FIELD_PRICING_TYPE_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_PRICING_TYPE_DESC"
+				multiple="true"
+				vertical="true"
+				buttons="no"
+				use_global="true"
+			/>
+
+			<field
+				name="enable_random_pricing"
+				type="radioswitch"
+				label="COM_SELLACIOUS_CONFIG_FIELD_ENABLE_RANDOM_WHEN_NO_PRICING_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_ENABLE_RANDOM_WHEN_NO_PRICING_DESC"
+				default="0"
+			/>
+
+			<field
+				name="random_price_min"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_PRICE_MIN_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_PRICE_MIN_DESC"
+				class="inputbox small-input"
+				default="1"
+				min="0"
+				validate="number"
+				showon="enable_random_pricing:1"
+				required="true"
+			/>
+
+			<field
+				name="random_price_max"
+				type="number"
+				label="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_PRICE_MAX_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_RANDOM_PRICE_MAX_DESC"
+				class="inputbox small-input"
+				default="1000"
+				min="0"
+				validate="number"
+				showon="enable_random_pricing:1"
+				required="true"
+			/>
+		</fieldset>
+	</fields>
+</form>

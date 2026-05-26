@@ -1,0 +1,9 @@
+plugins/system/sellaciousreportsdelivery/sellaciousreportsdelivery.php
+plugins/system/sellaciousreportsdelivery/language/en-GB/en-GB.plg_system_sellaciousreportsdelivery.ini
+plugins/system/sellaciousreportsdelivery/language/en-GB/en-GB.plg_system_sellaciousreportsdelivery.sys.ini
+plugins/system/sellaciousreportsdelivery/libraries/Sellacious/Report/SlotReport.php
+plugins/system/sellaciousreportsdelivery/manifests/report.xsd
+plugins/system/sellaciousreportsdelivery/manifests/slot-report.xml
+plugins/system/sellaciousreportsdelivery/forms/filters_slot.xml
+plugins/system/sellaciousreportsdelivery/forms/reportfilters_slot.xml
+plugins/system/sellaciousreportsdelivery/sellaciousreportsdelivery.xml

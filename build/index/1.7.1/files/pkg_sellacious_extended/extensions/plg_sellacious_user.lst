@@ -1,0 +1,5 @@
+plugins/sellacious/user/forms/user_registration.xml
+plugins/sellacious/user/language/en-GB/en-GB.plg_sellacious_user.ini
+plugins/sellacious/user/language/en-GB/en-GB.plg_sellacious_user.sys.ini
+plugins/sellacious/user/user.php
+plugins/sellacious/user/user.xml

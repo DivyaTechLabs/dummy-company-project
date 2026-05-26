@@ -1,0 +1,313 @@
+.ctech-wrapper .ctech-modal.ctech-show#modal-fbp-accountrequest{
+    /* Higher z-index applied to display modal above livechat plugin */
+    z-index: 3000000000;
+}
+
+.ctech-wrapper #modal-fbp-accountrequest .ctech-modal-body .req-subheading {
+    margin-top: 7px;
+    margin-bottom: 0;
+}
+
+#modal-fbp-accountrequest.fbp-animate-slide-up .ctech-modal-content {
+    position: relative;
+    animation: fbp_animate_slide_up 0.7s;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest {
+    overflow-y: auto;
+    left: unset;
+    right: 0;
+    width: 60%;
+    top: 0;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest .ctech-modal-dialog.ctech-modal-lg {
+    max-width: unset;
+    margin: 0;
+    min-height: 100%;
+    align-items: unset;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest .ctech-modal-dialog.ctech-modal-lg .ctech-modal-content {
+    border: 0;
+    border-radius: 0;
+    height: auto;
+}
+
+.ctech-wrapper .ctech-modal-backdrop.ctech-show {
+    opacity: 0.75;
+}
+
+.ctech-wrapper #modal-fbp-accountrequest .ctech-modal-body {
+    padding: 20px;
+}
+
+.ctech-wrapper .request-ctechmodal-close {
+    right: 100%;
+    position: fixed;
+    top: 4px;
+    left: unset;
+    z-index: 1021;
+    border-radius: 0px;
+    height: 28px;
+    width: 28px;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    margin: -4px 1px;
+    background: rgb(255, 255, 255);
+    display: block;
+    padding: 0px;
+    line-height: 1.5;
+    border: none;
+    text-align: center;
+}
+
+.request-modal .fbp-close {
+    display: none;
+}
+
+.request-completed-title {
+    margin-top: 20px;
+}
+
+/* AJAX loader */
+#modal-fbp-accountrequest .fbp-ajax-loader,
+#modal-fbp-accountrequest .fbp-ajax-loader:after{
+    position: absolute;
+    top: 1px;
+    bottom: 1px;
+}
+
+[dir] #modal-fbp-accountrequest .fbp-ajax-loader, [dir] #modal-fbp-accountrequest .fbp-ajax-loader:after{
+    border-radius: 5px;
+}
+
+[dir=ltr] #modal-fbp-accountrequest .fbp-ajax-loader, [dir=ltr] #modal-fbp-accountrequest .fbp-ajax-loader:after {
+    right: 1px;
+    left: 1px;
+}
+
+[dir=rtl] #modal-fbp-accountrequest .fbp-ajax-loader, [dir=rtl] #modal-fbp-accountrequest .fbp-ajax-loader:after{
+    left: 1px;
+    right: 1px;
+}
+
+#modal-fbp-accountrequest .fbp-ajax-loader{
+    z-index: 100;
+    display: none;
+}
+
+#modal-fbp-accountrequest .fbp-ajax-loader:after{
+    z-index: 101;
+    content: ' ';
+    opacity: 0.5;
+}
+
+[dir] #modal-fbp-accountrequest .fbp-ajax-loader:after {
+    background: #cccccc;
+}
+
+#modal-fbp-accountrequest .fbp-ajax-loader:before {
+    z-index: 102;
+    position: absolute;
+    top: 50%;
+    font-family: 'Font Awesome 5 Free';
+    content: "\f110";
+    font-size: 4em;
+    font-weight: 900;
+}
+
+[dir=ltr] #modal-fbp-accountrequest .fbp-ajax-loader:before {
+    left: 50%;
+    -ms-transform: translateX(-50%) translateY(-50%);
+    -moz-transform: translateX(-50%) translateY(-50%);
+    -webkit-transform: translateX(-50%) translateY(-50%);
+    transform: translateX(-50%) translateY(-50%);
+    animation: fa-spin 1.5s infinite linear;
+}
+
+[dir=rtl] #modal-fbp-accountrequest .fbp-ajax-loader:before {
+    right: 50%;
+    -ms-transform: translateX(50%) translateY(-50%);
+    -moz-transform: translateX(50%) translateY(-50%);
+    -webkit-transform: translateX(50%) translateY(-50%);
+    transform: translateX(50%) translateY(-50%);
+    animation: fa-spin 1.5s infinite linear;
+}
+
+#modal-fbp-accountrequest .ajax-running .fbp-ajax-loader {
+    display: block;
+}
+/* End AJAX loader */
+
+.request-message-container .alert {
+    padding: 8px 35px 8px 14px;
+}
+
+.request-message-container .alert .close {
+    font-size: 16px;
+    border: none;
+    position: relative;
+    top: -5px;
+    right: -10px;
+    background: none;
+    float: right;
+    color: #000;
+    opacity: 0.2;
+    text-shadow: 0 1px 0 #ffffff;
+}
+
+.request-message-container .alert-heading {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.ctech-modal .req-modal-body .sella-msg-box.alert,
+.iframe-wrapper .req-modal-body .sella-msg-box.alert {
+    font-size: 13px;
+    padding: 0;
+    background: none;
+    border: none;
+    color: #ff0000;
+}
+
+.ctech-modal .req-modal-body .sella-msg-box.alert.fade.in:not(.show),
+.iframe-wrapper .req-modal-body .sella-msg-box.alert.fade.in:not(.show) {
+    opacity: 1;
+}
+
+.ctech-modal .req-modal-body .sella-msg-box.alert .close,
+.iframe-wrapper .req-modal-body .sella-msg-box.alert .close {
+    display: none;
+}
+
+.req-modal-body .subform-repeatable table.table tbody tr td:first-child,
+.req-modal-body .subform-repeatable table.table thead tr th:first-child {
+    padding-left: 0;
+}
+
+.ctech-wrapper .req-header .ctech-row {
+    margin: 0;
+}
+
+.ctech-modal .req-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.ctech-modal .req-header .req-header-body {
+    position: relative;
+    padding: 10px 17px;
+    background: #fff;
+    z-index: 1;
+}
+
+.req-header .req-header-body h2.req-modal-title {
+    margin-bottom: 0;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest .req-form-body {
+    margin-top: 60px;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest .has-subheading .req-form-body {
+    margin-top: 75px;
+}
+
+body.ctech-modal-open {
+    /* Prevent scrolling in parent window when modal is open */
+    overflow: hidden;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest textarea {
+    margin-bottom: 10px;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest .request-form .field-usertermsagreement.layout-lighbox {
+    margin-top: 15px;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest #jform_terms-lbl {
+    margin-top: 7px;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest .request-modal .ctech-btn.fbp-submit {
+    font-size: 18px;
+    font-weight: 600;
+    padding: 8px 16px;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest .field-terms .ctech-form-group .ctech-col-form-label {
+    width: 160px;
+}
+
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest .field-terms .ctech-form-group .ctech-col-form-label,
+.ctech-wrapper .ctech-modal#modal-fbp-accountrequest .field-terms .ctech-form-group .ctech-col-form-label + .ctech-col-form-input {
+    float: left;
+}
+
+@media (max-width: 767px) {
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest {
+        width: 100%;
+    }
+
+    .ctech-modal .req-modal-body .req-header-left {
+        width: 85%;
+    }
+
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest .request-modal .ctech-btn.ctech-btn-sm.fbp-close {
+        display: inline-block;
+        font-size: 20px !important;
+        padding: 1px 10px !important;
+        border-radius: 0.2rem
+    }
+
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest .req-form-body {
+        margin-top: 90px;
+    }
+
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest .has-subheading .req-form-body {
+        margin-top: 120px;
+    }
+
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest .ctech-col-form-label + .ctech-col-form-input,
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest .ctech-col-form-label + .ctech-col-form-input {
+        float: initial;
+    }
+
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest .ctech-col-form-label + .ctech-col-form-input,
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest .ctech-col-form-label + .ctech-col-form-input {
+        width: 100%;
+    }
+
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest .request-modal .ctech-btn.fbp-submit {
+        width: 100%;
+    }
+
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest .request-modal .fbp-btn-grp {
+        position: fixed;
+        bottom: 0;
+        right: 0;
+        z-index: 3;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .ctech-wrapper .ctech-modal#modal-fbp-accountrequest .request-modal.req-modal-body {
+        margin-bottom: 45px;
+    }
+}
+
+@keyframes fbp_animate_slide_up {
+    from {
+        bottom: -300px;
+        opacity: 0;
+    }
+
+    to {
+        bottom: 0;
+        opacity: 1;
+    }
+}

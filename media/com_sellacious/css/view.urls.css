@@ -1,0 +1,7 @@
+td.sef-url {
+    min-width: 500px;
+}
+
+td.sef-url a {
+    text-wrap: normal;
+}

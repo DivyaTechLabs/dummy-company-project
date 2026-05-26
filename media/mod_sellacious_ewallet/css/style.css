@@ -1,0 +1,16 @@
+/**
+ * @version     2.6.2
+ * @package     Sellacious E-Wallet Module
+ *
+ * @copyright   Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.
+ * @license     GNU General Public License version 2 or later; see LICENSE.txt
+ * @author      Mohd Kareemuddin <hello@codeacious.tech> - https://www.codeacious.tech
+ */
+
+.mod-sellacious-wallet .mod-ewallet-container .ewallet-balance {
+	max-width: 300px;
+	background: #e6e6e6;
+	padding: 8px 10px;
+	display: inline-block;
+	margin: 0 0 10px;
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.0" method="upgrade">
+	<name>com_distyman_maintenance</name>
+	<author>Izhar Aazmi</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>SPL Sellacious Private License; see https://www.sellacious.com/spl.html</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<description>COM_DISTYMAN_MAINTENANCE_DESCRIPTION</description>
+	<scriptfile>install.php</scriptfile>
+	<files folder="site">
+		<filename>distyman_maintenance.php</filename>
+	</files>
+	<administration>
+		<files folder="administrator">
+			<folder>language</folder>
+			<filename>distyman_maintenance.php</filename>
+		</files>
+	</administration>
+	<sellacious>
+		<files folder="sellacious">
+			<folder>controllers</folder>
+			<folder>language</folder>
+			<folder>layouts</folder>
+			<folder>models</folder>
+			<folder>views</folder>
+			<filename>config.xml</filename>
+			<filename>controller.php</filename>
+			<filename>distyman_maintenance.php</filename>
+			<filename>menu.xml</filename>
+			<filename>observer.php</filename>
+		</files>
+	</sellacious>
+</extension>

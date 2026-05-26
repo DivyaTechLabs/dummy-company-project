@@ -1,0 +1,6 @@
+plugins/sellaciousrules/client/forms/client.xml
+plugins/sellaciousrules/client/forms/paymentmethod.xml
+plugins/sellaciousrules/client/language/en-GB/en-GB.plg_sellaciousrules_client.ini
+plugins/sellaciousrules/client/language/en-GB/en-GB.plg_sellaciousrules_client.sys.ini
+plugins/sellaciousrules/client/client.php
+plugins/sellaciousrules/client/client.xml

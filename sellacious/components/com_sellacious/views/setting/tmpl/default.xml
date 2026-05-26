@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<layout title="COM_SELLACIOUS_SETTING_VIEW_DEFAULT_TITLE">
+		<message>
+			<![CDATA[COM_SELLACIOUS_SETTING_VIEW_DEFAULT_DESC]]>
+		</message>
+	</layout>
+	<fieldset name="request">
+		<fields name="request">
+			<field
+				name="subcontext"
+				type="list"
+				label="COM_SELLACIOUS_SETTING_VIEW_SUBCONTEXT_LABEL"
+				class="inputbox w100p"
+				default="listviews"
+			>
+				<option value="listviews">COM_SELLACIOUS_SETTING_VIEW_SUBCONTEXT_OPTION_LISTVIEWS</option>
+				<option value="security">COM_SELLACIOUS_SETTING_VIEW_SUBCONTEXT_OPTION_SECURITY</option>
+				<option value="frequent_buyer_programme">COM_SELLACIOUS_SETTING_VIEW_SUBCONTEXT_OPTION_FREQUENT_BUYER_PROGRAMME</option>
+			</field>
+		</fields>
+	</fieldset>
+</metadata>

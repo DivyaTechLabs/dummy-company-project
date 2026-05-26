@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.1" method="upgrade" client="sellacious">
+	<name>COM_DISTYMAN_CLOUDFLARE</name>
+	<author>Ruchit Parikh</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>(C) 2012-2023 Bhartiy Web Technologies. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>info@bhartiy.com</authorEmail>
+	<authorUrl>www.bhartiy.com</authorUrl>
+	<version>2.6.2</version>
+	<description>COM_DISTYMAN_CLOUDFLARE_XML_DESCRIPTION</description>
+	<scriptfile>script.php</scriptfile>
+	<administration>
+		<files folder="administrator">
+			<folder>language</folder>
+		</files>
+	</administration>
+	<sellacious>
+		<files folder="sellacious">
+			<filename>controller.php</filename>
+			<filename>observer.php</filename>
+			<filename>distyman_cloudflare.php</filename>
+			<folder>controllers</folder>
+			<folder>language</folder>
+			<folder>models</folder>
+			<folder>libraries</folder>
+			<folder>layouts</folder>
+		</files>
+	</sellacious>
+</extension>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="sitemaps">
+        <field
+            name="disabled_message"
+            type="Note"
+            label=""
+            description="COM_DISTYMAN_SEO_CONFIG_NOTE_SITEMAP_IS_DISABLED"
+            showon="seo.sitemaps.enable_sitemap:0"
+            class="alert alert-warning"
+        />
+        <field
+            name="priority"
+            type="list"
+            label="COM_DISTYMAN_SEO_CONFIG_FIELD_PRIORITY_PAGE_1_LABEL"
+            description="COM_DISTYMAN_SEO_CONFIG_FIELD_PRIORITY_PAGE_1_DESC"
+            class="inputbox medium-input"
+            default="0.9"
+            showon="seo.sitemaps.enable_sitemap:1"
+        >
+            <option value="0.1">0.1</option>
+            <option value="0.2">0.2</option>
+            <option value="0.3">0.3</option>
+            <option value="0.4">0.4</option>
+            <option value="0.5">0.5</option>
+            <option value="0.6">0.6</option>
+            <option value="0.7">0.7</option>
+            <option value="0.8">0.8</option>
+            <option value="0.9">0.9</option>
+            <option value="1.0">1.0</option>
+        </field>
+        <field
+            name="priority_page_2"
+            type="list"
+            label="COM_DISTYMAN_SEO_CONFIG_FIELD_PRIORITY_PAGE_2_LABEL"
+            description="COM_DISTYMAN_SEO_CONFIG_FIELD_PRIORITY_PAGE_2_DESC"
+            class="inputbox medium-input"
+            default="0.8"
+            showon="seo.sitemaps.enable_sitemap:1"
+        >
+            <option value="0.1">0.1</option>
+            <option value="0.2">0.2</option>
+            <option value="0.3">0.3</option>
+            <option value="0.4">0.4</option>
+            <option value="0.5">0.5</option>
+            <option value="0.6">0.6</option>
+            <option value="0.7">0.7</option>
+            <option value="0.8">0.8</option>
+            <option value="0.9">0.9</option>
+            <option value="1.0">1.0</option>
+        </field>
+        <field
+            name="change_frequency"
+            type="list"
+            label="COM_DISTYMAN_SEO_CONFIG_FIELD_CHANGE_FREQUENCY_LABEL"
+            description="COM_DISTYMAN_SEO_CONFIG_FIELD_CHANGE_FREQUENCY_DESC"
+            class="inputbox medium-input"
+            default="daily"
+            showon="seo.sitemaps.enable_sitemap:1"
+        >
+            <option value="always">COM_DISTYMAN_SEO_CONFIG_FIELD_CHANGE_FREQUENCY_OPTION_ALWAYS</option>
+            <option value="hourly">COM_DISTYMAN_SEO_CONFIG_FIELD_CHANGE_FREQUENCY_OPTION_HOURLY</option>
+            <option value="daily">COM_DISTYMAN_SEO_CONFIG_FIELD_CHANGE_FREQUENCY_OPTION_DAILY</option>
+            <option value="weekly">COM_DISTYMAN_SEO_CONFIG_FIELD_CHANGE_FREQUENCY_OPTION_WEEKLY</option>
+            <option value="monthly">COM_DISTYMAN_SEO_CONFIG_FIELD_CHANGE_FREQUENCY_OPTION_MONTHLY</option>
+            <option value="yearly">COM_DISTYMAN_SEO_CONFIG_FIELD_CHANGE_FREQUENCY_OPTION_YEARLY</option>
+        </field>
+        <field
+            name="last_modification_date"
+            type="text"
+            label="COM_DISTYMAN_SEO_CONFIG_FIELD_LAST_MODIFICATION_DATE_LABEL"
+            description="COM_DISTYMAN_SEO_CONFIG_FIELD_LAST_MODIFICATION_DATE_DESC"
+            class="inputbox medium-input"
+            disabled="true"
+            default="Auto Detect"
+            showon="seo.sitemaps.enable_sitemap:1"
+        />
+        <field
+            name="url_in_sitemap"
+            type="list"
+            label="COM_DISTYMAN_SEO_CONFIG_FIELD_URLS_IN_SITEMAP_LABEL"
+            description="COM_DISTYMAN_SEO_CONFIG_FIELD_URLS_IN_SITEMAP_DESC"
+            class="inputbox medium-input"
+            default="canonical"
+            showon="seo.sitemaps.enable_sitemap:1"
+        >
+            <option value="canonical">COM_DISTYMAN_SEO_CONFIG_FIELD_URLS_IN_SITEMAP_OPTION_ONLY_CANONICAL_URLS
+            </option>
+            <option value="all">COM_DISTYMAN_SEO_CONFIG_FIELD_URLS_IN_SITEMAP_OPTION_ALL_URLS</option>
+        </field>
+        <field
+            name="media_in_sitemap"
+            type="text"
+            label="COM_DISTYMAN_SEO_CONFIG_FIELD_MEDIA_IN_SITEMAP_LABEL"
+            description="COM_DISTYMAN_SEO_CONFIG_FIELD_MEDIA_IN_SITEMAP_DESC"
+            class="inputbox medium-input"
+            disabled="true"
+            default="Exclude"
+            showon="seo.sitemaps.enable_sitemap:1"
+        />
+        <field
+            name="exclude_urls"
+            type="textarea"
+            label="COM_DISTYMAN_SEO_CONFIG_FIELD_EXCLUDE_URLS_LABEL"
+            description="COM_DISTYMAN_SEO_CONFIG_FIELD_EXCLUDE_URLS_DESC"
+            class="inputbox medium-input"
+            showon="seo.sitemaps.enable_sitemap:1"
+        />
+    </fields>
+</form>

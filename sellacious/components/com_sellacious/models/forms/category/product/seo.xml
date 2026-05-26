@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="seo" label="COM_SELLACIOUS_CATEGORY_FIELDSET_SEO">
+		<fields name="params">
+			<field
+				name="metakey"
+				type="tagsInputText"
+				label="COM_SELLACIOUS_CATEGORY_FIELD_METAKEY_LABEL"
+				description="COM_SELLACIOUS_CATEGORY_FIELD_METAKEY_DESC"
+				class="inputbox"
+			/>
+			<field
+				name="metadesc"
+				type="textarea"
+				rows="6"
+				label="COM_SELLACIOUS_CATEGORY_FIELD_METADESC_LABEL"
+				description="COM_SELLACIOUS_CATEGORY_FIELD_METADESC_DESC"
+				class="textarea inputbox"
+			/>
+			<field
+				type="fieldgroup"
+				label="COM_SELLACIOUS_CONFIG_FIELDSET_SEO_NOFOLLOW_LABEL"
+			/>
+			<field
+				name="nofollow_product_links"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCT_LINKS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCT_LINKS_DESC"
+				class="btn-group btn-group-yesno"
+				default="-1"
+			>
+				<option value="-1">COM_SELLACIOUS_FIELD_FIELD_GLOBAL_LABEL</option>
+				<option value="1">JENABLED</option>
+				<option value="0">JDISABLED</option>
+			</field>
+			<field
+				name="nofollow_products_metatag"
+				type="list"
+				label="COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCTS_METATAG_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCTS_METATAG_DESC"
+				default="global"
+			>
+				<option value="global">COM_SELLACIOUS_FIELD_FIELD_GLOBAL_LABEL</option>
+				<option value="disabled">COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCTS_METATAG_OPTION_INDEX_FOLLOW</option>
+				<option value="index,nofollow">COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCTS_METATAG_OPTION_INDEX_NOFOLLOW</option>
+				<option value="noindex,follow">COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCTS_METATAG_OPTION_NOINDEX_FOLLOW</option>
+				<option value="noindex,nofollow">COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCTS_METATAG_OPTION_NOINDEX_NOFOLLOW</option>
+			</field>
+			<field
+				name="disallow_products_links"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DISALLOW_PRODUCTS_LINKS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DISALLOW_PRODUCTS_LINKS_DESC"
+				class="btn-group btn-group-yesno"
+				default="-1"
+			>
+				<option value="-1">COM_SELLACIOUS_FIELD_FIELD_GLOBAL_LABEL</option>
+				<option value="1">JENABLED</option>
+				<option value="0">JDISABLED</option>
+			</field>
+			<field
+				name="nofollow_category_links"
+				type="radio"
+				label="COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_CATEGORY_LINKS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_CATEGORY_LINKS_DESC"
+				class="btn-group btn-group-yesno"
+				default="-1"
+			>
+				<option value="-1">COM_SELLACIOUS_FIELD_FIELD_GLOBAL_LABEL</option>
+				<option value="1">JENABLED</option>
+				<option value="0">JDISABLED</option>
+			</field>
+			<field
+				name="nofollow_categories_metatag"
+				type="list"
+				label="COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_CATEGORIES_METATAG_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_CATEGORIES_METATAG_DESC"
+				default="global"
+			>
+				<option value="global">COM_SELLACIOUS_FIELD_FIELD_GLOBAL_LABEL</option>
+				<option value="disabled">COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCTS_METATAG_OPTION_INDEX_FOLLOW</option>
+				<option value="index,nofollow">COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCTS_METATAG_OPTION_INDEX_NOFOLLOW</option>
+				<option value="noindex,follow">COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCTS_METATAG_OPTION_NOINDEX_FOLLOW</option>
+				<option value="noindex,nofollow">COM_SELLACIOUS_CONFIG_FIELD_NOFOLLOW_PRODUCTS_METATAG_OPTION_NOINDEX_NOFOLLOW</option>
+			</field>
+			<field
+				name="disallow_categories_links"
+				type="radio"
+				multiple="true"
+				label="COM_SELLACIOUS_CONFIG_FIELD_DISALLOW_CATEGORIES_LINKS_LABEL"
+				description="COM_SELLACIOUS_CONFIG_FIELD_DISALLOW_CATEGORIES_LINKS_DESC"
+				class="btn-group btn-group-yesno"
+				default="-1"
+			>
+				<option value="-1">COM_SELLACIOUS_FIELD_FIELD_GLOBAL_LABEL</option>
+				<option value="1">JENABLED</option>
+				<option value="0">JDISABLED</option>
+			</field>
+		</fields>
+	</fieldset>
+</form>

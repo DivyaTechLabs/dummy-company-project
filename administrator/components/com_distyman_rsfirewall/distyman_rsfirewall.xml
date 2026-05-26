@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.1" method="upgrade" client="sellacious">
+	<name>com_distyman_rsfirewall</name>
+	<author>Aditya Chakraborty</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<description>COM_DISTYMAN_RSFIREWALL_XML_DESCRIPTION</description>
+	<scriptfile>script.php</scriptfile>
+	<media folder="media" destination="com_distyman_rsfirewall">
+		<folder>js</folder>
+	</media>
+	<administration>
+		<files folder="administrator">
+			<folder>language</folder>
+		</files>
+	</administration>
+	<sellacious>
+		<files folder="sellacious">
+			<filename>controller.php</filename>
+			<filename>observer.php</filename>
+			<filename>distyman_rsfirewall.php</filename>
+			<folder>controllers</folder>
+			<folder>language</folder>
+			<folder>layouts</folder>
+			<folder>libraries</folder>
+			<folder>models</folder>
+			<folder>views</folder>
+		</files>
+	</sellacious>
+</extension>

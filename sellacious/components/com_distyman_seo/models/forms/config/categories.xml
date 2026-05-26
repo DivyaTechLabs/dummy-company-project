@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="seo">
+        <fields name="categories">
+            <fieldset name="categories" label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_ALL_CATEGORIES_LABEL">
+                <fields name="sitemaps">
+                    <field
+                        type="fieldgroup"
+                        label="COM_DISTYMAN_SEO_CONFIG_FIELDSET_SITEMAP_CONFIG_LABEL"
+                    />
+                    <field
+                        name="file_name"
+                        type="text"
+                        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SITEMAP_FILE_NAME_LABEL"
+                        description="COM_DISTYMAN_SEO_CONFIG_FIELD_SITEMAP_FILE_NAME_DESC"
+                        class="inputbox medium-input"
+                        disabled="true"
+                        default="sitemap_categories_#.xml"
+                        showon="seo.sitemaps.enable_sitemap:1"
+                    />
+                </fields>
+                <fields name="crawler"></fields>
+            </fieldset>
+        </fields>
+    </fields>
+</form>

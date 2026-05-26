@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="basic">
+		<fields name="approval_fields">
+			<field
+				name="account_number"
+				type="AccountNumber"
+				description="COM_SELLACIOUS_ACCOUNT_REQUEST_FIELD_ACCOUNT_NUMBER_DESC"
+				label="COM_SELLACIOUS_ACCOUNT_REQUEST_FIELD_ACCOUNT_NUMBER_LABEL"
+				message="COM_SELLACIOUS_ACCOUNT_REQUEST_FIELD_ACCOUNT_NUMBER_ERROR_MESSAGE"
+				class="inputbox display-inline"
+				maxlength="20"
+				size="30"
+				regex="^([A-Z0-9]){10,20}$"
+				validate="regex"
+			/>
+			<field
+				name="category_id"
+				type="categoryList"
+				label="COM_SELLACIOUS_PROFILE_FIELD_CLIENT_CATEGORY_LABEL"
+				description="COM_SELLACIOUS_PROFILE_FIELD_CLIENT_CATEGORY_DESC"
+				group="client"
+				class="inputbox medium-input"
+				show_all="true"
+			/>
+		</fields>
+		<field
+			type="hidden"
+			name="name"
+			default=""
+			readonly="true"
+		/>
+		<field
+			type="hidden"
+			name="email"
+			default=""
+			readonly="true"
+		/>
+	</fieldset>
+</form>

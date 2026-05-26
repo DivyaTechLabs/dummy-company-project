@@ -1,0 +1,33 @@
+<form>
+	<fieldset name="prices" label="COM_SELLACIOUS_PRODUCT_FIELDSET_PRICES">
+		<fields name="seller">
+			<field
+				type="fieldgroup"
+				label="COM_SELLACIOUS_PRICE_HANDLER_FIELDGROUP_QUERYFORM_LABEL"
+			/>
+			<field
+				name="query_form_global"
+				type="formFields"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_QUERY_FORM_GLOBAL_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_QUERY_FORM_GLOBAL_DESC"
+				class="inputbox w100p"
+				context="queryform"
+				multiple="true"
+				readonly="true"
+				global="true"
+			/>
+			<field
+				name="query_form"
+				type="formfieldsautocomplete"
+				label="COM_SELLACIOUS_PRODUCT_FIELD_QUERY_FORM_LABEL"
+				description="COM_SELLACIOUS_PRODUCT_FIELD_QUERY_FORM_DESC"
+				class="small-input"
+				context="queryform"
+				multiple="true"
+				ajax_url="index.php?option=com_sellacious&amp;task=field.autoComplete&amp;format=json"
+				info_url="index.php?option=com_sellacious&amp;task=field.getInfoAjax&amp;format=json"
+				limit="20"
+			/>
+		</fields>
+	</fieldset>
+</form>

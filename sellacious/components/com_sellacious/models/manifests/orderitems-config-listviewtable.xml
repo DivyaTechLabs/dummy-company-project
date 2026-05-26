@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<listtable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xmlns="urn:joomla.org"
+           xsi:schemaLocation="urn:joomla.org listviewtable.xsd">
+	<tableType>orderitems</tableType>
+	<elements>
+		<element label="COM_SELLACIOUS_ORDER_ITEM_TITLE" value="product_title" sort_field="a.product_title"
+		         enabled="true" sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_LISTING_TYPE"
+		         sort_field="a.product_listing_type" value="listing_type" sortable="true" enabled="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_SELLER" value="seller" sortable="false"
+		         enabled="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_MANUFACTURER" value="manufacturer"
+		         sortable="false" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_QUANTITY" value="quantity" enabled="true"
+		         sort_field="a.quantity" sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_STATUS" value="status" sortable="false"
+		         enabled="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_LIST_PRICE" value="list_price"
+		         enabled="true"
+		         sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_SALES_PRICE" sort_field="a.basic_price"
+		         enabled="true"
+		         value="sales_price" sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_SHIPPING_RULE" sort_field="a.shipping_rule"
+		         enabled="true"
+		         value="shipping_rule" sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_SHIPPING_COST"
+		         sort_field="a.shipping_amount" value="shipping_cost" sortable="true" enabled="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_TAX_AMOUNT" sort_field="a.tax_amount"
+		         enabled="true"
+		         value="tax_amount" sortable="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_DISCOUNT_AMOUNT"
+		         sort_field="a.discount_amount" value="discount_amount" sortable="true" enabled="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_TOTAL" sort_field="a.sub_total"
+		         value="grand_total" sortable="true" enabled="true" type="column"/>
+		<element label="COM_SELLACIOUS_CONFIG_ORDERS_ITEM_FORM_FIELDS_OPTION_RESTORE_STOCK" value="restore_stock_button"
+		         sortable="false" type="column"/>
+	</elements>
+</listtable>

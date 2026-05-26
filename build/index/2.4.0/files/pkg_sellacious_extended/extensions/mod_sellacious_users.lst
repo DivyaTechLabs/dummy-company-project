@@ -1,0 +1,7 @@
+modules/mod_sellacious_users/mod_sellacious_users.php
+modules/mod_sellacious_users/helper.php
+modules/mod_sellacious_users/language/en-GB/en-GB.mod_sellacious_users.ini
+modules/mod_sellacious_users/language/en-GB/en-GB.mod_sellacious_users.sys.ini
+modules/mod_sellacious_users/tmpl/default.php
+media/mod_sellacious_users/css/users.css
+modules/mod_sellacious_users/mod_sellacious_users.xml

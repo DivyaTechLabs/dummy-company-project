@@ -1,0 +1,22 @@
+[
+	{
+		"app": "categories",
+		"source": "public/categories/js/main.js",
+		"destination":"../media/com_sellacious/js/fe.view.categories.svelte.js"
+	},
+	{
+		"app": "categories",
+		"source": "public/categories/css/main.css",
+		"destination":"../media/com_sellacious/css/fe.view.categories.svelte.css"
+	},
+	{
+		"app": "manufacturers",
+		"source": "public/manufacturers/js/main.js",
+		"destination":"../media/com_sellacious/js/fe.view.manufacturers.svelte.js"
+	},
+	{
+		"app": "manufacturers",
+		"source": "public/manufacturers/css/main.css",
+		"destination":"../media/com_sellacious/css/fe.view.manufacturers.svelte.css"
+	}
+]

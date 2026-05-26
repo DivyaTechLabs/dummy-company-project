@@ -1,0 +1,40 @@
+.terms-n-conditions {
+    padding: 15px;
+    margin: 15px;
+    border: 1px solid #c0c0c0;
+    overflow-y: auto;
+    height: 400px;
+}
+
+.checkbox input[type="checkbox"]#user_agreement {
+    display: inline-block;
+    width: auto;
+}
+
+.agreement {
+    margin: 15px;
+}
+
+.agreement label.checkbox span {
+    font-weight: bold;
+    margin-top: 2px;
+    float: left;
+}
+
+.btn-group.user-agree {
+    margin-top: 20px;
+}
+
+.btn-group.user-agree .btn {
+    padding: 4px 25px;
+    font-size: 15px;
+    height: 35px;
+}
+
+.btn-group.user-agree .btn i {
+    margin-right: 8px;
+}
+
+.btn-group.user-agree .btn i:before {
+    color: #fff;
+}

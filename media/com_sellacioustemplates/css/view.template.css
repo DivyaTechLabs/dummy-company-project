@@ -1,0 +1,16 @@
+.template-short-codes.table > tbody > tr > th, .template-short-codes.table > tbody > tr > td {
+    border: none;
+}
+
+.template-short-codes.table > tbody > tr > th.template-variable {
+    width: 39% !important;
+}
+
+.template-short-codes.table > tbody > tr > th.template-variable > pre {
+    text-align: left !important;
+    background: none;
+    border: none;
+    font-weight: bold;
+    font-family: inherit;
+    font-size: 13px;
+}

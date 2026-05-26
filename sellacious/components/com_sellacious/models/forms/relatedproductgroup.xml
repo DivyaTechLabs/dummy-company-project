@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="basic" label="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELDSET_BASIC">
+		<field
+			name="id"
+			type="hidden"
+			default="0"
+		/>
+		<field
+			name="seller_uid"
+			type="userautocomplete"
+			label="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_SELLER_LABEL"
+			description="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_SELLER_DESC"
+			default="0"
+			class="small-input"
+			ajax_url="index.php?option=com_sellacious&amp;task=user.autoComplete&amp;format=json"
+			info_url="index.php?option=com_sellacious&amp;task=user.getInfoAjax&amp;format=json"
+			group="seller"
+			limit="20"
+		>
+			<option value="0" class="red">COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_SELLER_OPTION_SITE_WIDE</option>
+		</field>
+		<field
+			name="title"
+			type="text"
+			label="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_TITLE_LABEL"
+			description="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_TITLE_DESC"
+			class="inputbox form-control"
+			size="40"
+			required="true"
+		 />
+		<field
+			name="alias"
+			type="text"
+			label="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_ALIAS_LABEL"
+			description="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_ALIAS_DESC"
+			class="inputbox form-control"
+			size="40"
+		/>
+		<field
+			name="state"
+			type="radioswitch"
+			label="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_STATUS_LABEL"
+			description="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_STATUS_DESC"
+			required="true"
+			default="1"
+		/>
+		<field
+			name="is_collection"
+			type="radioswitch"
+			label="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_IS_COLLECTION_LABEL"
+			description="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_IS_COLLECTION_DESC"
+			default="0"
+		/>
+		<field
+			name="label_as_related"
+			type="text"
+			label="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_LABEL_AS_RELATED_LABEL"
+			description="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_LABEL_AS_RELATED_DESC"
+			class="inputbox form-control"
+			size="40"
+			showon="is_collection:0"
+		/>
+		<field
+			name="label_for_related"
+			type="text"
+			label="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_LABEL_FOR_RELATED_LABEL"
+			description="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_LABEL_FOR_RELATED_DESC"
+			class="inputbox form-control"
+			size="40"
+			showon="is_collection:0"
+		/>
+		<field
+			name="description"
+			type="editor"
+			label="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_DESCRIPTION_LABEL"
+			description="COM_SELLACIOUS_RELATEDPRODUCTGROUP_FIELD_DESCRIPTION_DESC"
+			rows="10"
+			height="300"
+			filter="raw"
+			class="inputbox"
+		/>
+	</fieldset>
+</form>

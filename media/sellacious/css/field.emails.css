@@ -1,0 +1,44 @@
+.email-user-container {
+    width: 100%;
+    max-width: 350px;
+    float: left;
+}
+
+.email-user-container table {
+    width: 100%;
+}
+
+.email-user-container thead th {
+    background: #e2e5ec;
+    color: #333333;
+    padding: 5px;
+}
+
+.email-user-container td {
+    border-top: 1px solid #e2e5ec;
+    border-bottom: 1px solid #e2e5ec;
+    border-left: 0;
+    border-right: 0;
+    padding: 2px;
+}
+
+.email-user-container td:first-child {
+    border-left: 1px solid #e2e5ec;
+}
+
+.email-user-container td:last-child {
+    border-right: 1px solid #e2e5ec;
+}
+
+.email-user-container input {
+    width: 100%;
+    border: 1px solid #cecece;
+    border-radius: 0;
+    padding: 4px 5px;
+}
+
+.email-user-container button {
+    border: none;
+    border-radius: 1px;
+    padding: 5px 8px;
+}

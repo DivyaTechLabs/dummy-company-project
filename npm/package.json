@@ -1,0 +1,25 @@
+{
+	"name": "sellacious-svelte",
+	"version": "1.0.0",
+	"private": true,
+	"scripts": {
+		"build": "rollup -c",
+		"dev": "rollup -c -w",
+		"publish": "node publish.js publish.map.json",
+		"start": "sirv public --no-clear"
+	},
+	"type": "module",
+	"dependencies": {
+		"@rollup/plugin-commonjs": "^25.0.7",
+		"@rollup/plugin-json": "^6.1.0",
+		"@rollup/plugin-node-resolve": "^15.2.3",
+		"@rollup/plugin-terser": "^0.4.4",
+		"less": "^4.2.0",
+		"less-loader": "^12.2.0",
+		"rollup-plugin-css-only": "^4.5.2",
+		"rollup-plugin-livereload": "^2.0.5",
+		"rollup-plugin-svelte": "^7.2.0",
+		"svelte": "^4.2.12",
+		"svelte-preprocess-less": "^0.4.0"
+	}
+}

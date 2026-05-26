@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.1" method="upgrade" client="sellacious">
+	<name>com_sellacioustemplates</name>
+	<author>Aditya Chakraborty</author>
+	<creationDate>July 17, 2025</creationDate>
+	<copyright>Copyright (C) 2012-2025 Codeacious Technologies Pvt Ltd. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>hello@codeacious.tech</authorEmail>
+	<authorUrl>https://www.codeacious.tech</authorUrl>
+	<version>2.6.2</version>
+	<scriptfile>script.php</scriptfile>
+	<description>COM_SELLACIOUSTEMPLATES_XML_DESCRIPTION</description>
+	<sellacious>
+		<files folder="sellacious">
+			<filename>sellacioustemplates.php</filename>
+			<filename>config.xml</filename>
+			<filename>access.xml</filename>
+			<filename>controller.php</filename>
+			<folder>controllers</folder>
+			<folder>models</folder>
+			<folder>tables</folder>
+			<folder>views</folder>
+			<folder>layouts</folder>
+			<folder>language</folder>
+		</files>
+	</sellacious>
+	<media folder="media" destination="com_sellacioustemplates">
+		<folder>css</folder>
+		<folder>js</folder>
+		<folder>images</folder>
+	</media>
+	<administration>
+		<files folder="administrator">
+			<folder>language</folder>
+			<folder>schema</folder>
+		</files>
+	</administration>
+</extension>

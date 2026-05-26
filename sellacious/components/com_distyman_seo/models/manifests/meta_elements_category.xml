@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<elementtable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xmlns="urn:joomla.org"
+              xsi:schemaLocation="urn:joomla.org metatagtable.xsd">
+	<context>category</context>
+	<options>
+		<option value="shop_name" label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_PAGE_OPTION_SHOP_NAME"
+		        example="com_sellacious.shop_name"/>
+		<option value="category_name" example="Dell"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_CATEGORY_PAGE_OPTION_CATEGORY_NAME"/>
+		<option value="parent_category" example="Laptops"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_CATEGORY_PAGE_OPTION_PARENT_CATEGORY"/>
+		<option value="root_category" example="Computers and Accessories"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_CATEGORY_PAGE_OPTION_ROOT_CATEGORY"/>
+		<option value="total_products" example="15"
+		        label="COM_DISTYMAN_SEO_CONFIG_FIELD_SEO_CATEGORY_PAGE_OPTION_TOTAL_PRODUCTS"/>
+	</options>
+</elementtable>

@@ -1,0 +1,8 @@
+plugins/sellacious/mailqueue/forms/client_authorised.xml
+plugins/sellacious/mailqueue/forms/message.xml
+plugins/sellacious/mailqueue/forms/seller.xml
+plugins/sellacious/mailqueue/forms/transaction.xml
+plugins/sellacious/mailqueue/language/en-GB/en-GB.plg_sellacious_mailqueue.ini
+plugins/sellacious/mailqueue/language/en-GB/en-GB.plg_sellacious_mailqueue.sys.ini
+plugins/sellacious/mailqueue/mailqueue.php
+plugins/sellacious/mailqueue/mailqueue.xml

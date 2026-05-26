@@ -1,0 +1,138 @@
+{
+  "analytics": {
+    "google_analytics": "1",
+    "ga_code": "",
+    "ga_script": "",
+    "facebook_pixel": "1",
+    "fb_pixel_code": "",
+    "fb_pixel_script": "",
+    "order_success_script": "",
+    "order_failure_script": "",
+    "misc_script": ""
+  },
+  "nofollow": {
+    "disallow_products_links": "0"
+  },
+  "sitemaps": {
+    "enable_sitemap": 1,
+    "page_types": [
+      "homepage",
+      "static_pages",
+      "search_page",
+      "all_manufacturers",
+      "all_categories",
+      "manufacturer",
+      "category",
+      "product",
+      "variant"
+    ],
+    "max_urls_per_file": "5000"
+  },
+  "category": {
+    "basic": {
+      "category_page_title_suffix": ""
+    },
+    "sitemaps": {
+      "priority": "0.9",
+      "priority_page_2": "0.8",
+      "change_frequency": "daily",
+      "url_in_sitemap": "canonical",
+      "exclude_urls": ""
+    },
+    "crawler": {
+      "robot_settings": "index, follow"
+    }
+  },
+  "categories": {
+    "sitemaps": {
+      "priority": "0.8",
+      "change_frequency": "daily",
+      "url_in_sitemap": "canonical"
+    },
+    "crawler": {
+      "robot_settings": "index, follow"
+    }
+  },
+  "manufacturer": {
+    "basic": {
+      "mfr_page_title_suffix": ""
+    },
+    "sitemaps": {
+      "priority": "0.8",
+      "priority_page_2": "0.7",
+      "change_frequency": "daily",
+      "url_in_sitemap": "canonical",
+      "exclude_urls": ""
+    },
+    "crawler": {
+      "robot_settings": "index, follow"
+    }
+  },
+  "manufacturers": {
+    "sitemaps": {
+      "priority": "0.8",
+      "change_frequency": "daily",
+      "url_in_sitemap": "canonical"
+    },
+    "crawler": {
+      "robot_settings": "index, follow"
+    }
+  },
+  "product": {
+    "basic": {
+      "product_page_title_stock_suffix": "",
+      "product_page_title_suffix": ""
+    },
+    "sitemaps": {
+      "priority": "1.0",
+      "change_frequency": "daily",
+      "url_in_sitemap": "canonical",
+      "exclude_urls": ""
+    },
+    "crawler": {
+      "robot_settings": "index, follow"
+    }
+  },
+  "variant": {
+    "sitemaps": {
+      "priority": "0.9",
+      "change_frequency": "always",
+      "url_in_sitemap": "canonical",
+      "exclude_urls": ""
+    },
+    "crawler": {
+      "robot_settings": "index, follow"
+    }
+  },
+  "statics": {
+    "sitemaps": {
+      "priority": "0.7",
+      "change_frequency": "monthly",
+      "url_in_sitemap": "canonical",
+      "exclude_urls": ""
+    },
+    "crawler": {
+      "robot_settings": "index, follow"
+    }
+  },
+  "homepage": {
+    "sitemaps": {
+      "priority": "1.0",
+      "change_frequency": "weekly",
+      "url_in_sitemap": "canonical"
+    },
+    "crawler": {
+      "robot_settings": "index, follow"
+    }
+  },
+  "product_search": {
+    "sitemaps": {
+      "priority": "0.7",
+      "change_frequency": "monthly",
+      "url_in_sitemap": "canonical"
+    },
+    "crawler": {
+      "robot_settings": "index, follow"
+    }
+  }
+}

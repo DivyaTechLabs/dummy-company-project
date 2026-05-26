@@ -1,0 +1,5 @@
+plugins/system/sellaciousmailer/tmpl/footer.php
+plugins/system/sellaciousmailer/language/en-GB/en-GB.plg_system_sellaciousmailer.ini
+plugins/system/sellaciousmailer/language/en-GB/en-GB.plg_system_sellaciousmailer.sys.ini
+plugins/system/sellaciousmailer/sellaciousmailer.php
+plugins/system/sellaciousmailer/sellaciousmailer.xml
